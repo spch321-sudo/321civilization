@@ -17,7 +17,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta property="og:title" content="321人类文明史">
 <meta property="og:image" content="../img/cover-sc.jpg">
-<link rel="stylesheet" href="../spk.css?v=1.3.202612221121">
+<link rel="stylesheet" href="../spk.css?v=1.3.202612221129">
 <style>
 :root{--bg:#faf6ee;--card:#fff;--ink:#2b2118;--sub:#7a6a58;--line:#e6dcc8;--navy:#0c1a46;--gold:#b8860b;
 --s:#b8860b;--c:#1f6fb5;--leaf:#2f7d4f;--fs:19px;
@@ -86,6 +86,7 @@ summary{font-weight:700;color:var(--gold);min-height:40px;display:flex;align-ite
 .gb span{display:block;font-weight:700}.gb small{display:block;color:var(--sub);font-size:.72em;line-height:1.4}
 .gb.w{grid-column:1/3;display:flex;align-items:center;gap:14px;text-align:left;border-left:8px solid var(--gold)}
 .hero{position:relative;border-radius:16px;overflow:hidden;background:#0c1a46;color:#fff}
+.qo{display:block;width:100%;text-align:left;border:2px solid var(--line);background:var(--card);color:var(--ink);border-radius:12px;padding:12px 14px;margin:8px 0;min-height:52px;font:inherit}.qo.ok{border-color:#1e8a5a;background:#d9f2e4;color:#123}.qo.no{border-color:#b3324a;background:#f9dfe4;color:#123}
 .bdg{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:10px 0}.bdg div{text-align:center;padding:8px 2px;border-radius:12px;border:1px solid var(--line,#ddd);opacity:.42}.bdg div.on{opacity:1;border-color:var(--gold,#c9a227);background:rgba(201,162,39,.1)}.bdg i{display:block;font-style:normal;font-size:1.6em;line-height:1.3}.bdg b{display:block;font-size:.78em;line-height:1.25}.bdg small{font-size:.7em;opacity:.75}
 .hero img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
 .hero div{padding:10px 16px 14px;font-size:.92em;color:#f0d68a}
@@ -125,11 +126,11 @@ body.dark .ms[class*=hl-]{color:#1a1a1a}
 </div>
 <div id="ov" onclick="if(event.target===this)shut()"><div id="sheet"></div></div>
 <div id="toast"></div>
-<script src="../tts321.js?v=1.3.202612221121"></script>
-<script src="../bgm321.js?v=1.3.202612221121"></script>
+<script src="../tts321.js?v=1.3.202612221129"></script>
+<script src="../bgm321.js?v=1.3.202612221129"></script>
 <script>
 "use strict";
-var APPVER='1.3.202612221121',KEY='cv321',APPNAME='321人类文明史';
+var APPVER='1.3.202612221129',KEY='cv321',APPNAME='321人类文明史';
 var CFG={tts:'https://azure-tts.spch321.workers.dev',bible:'https://spch321-sudo.github.io/bible/',hist:'https://spch321-sudo.github.io/321history/',world:'https://spch321-sudo.github.io/321worldhistory/'};
 var KN={s:'救恩主轴',c:'人类文明'};
 var TG={'经':['圣经记载','t1'],'史':['历史事实','t2'],'思':['信仰省思','t3'],'考':['传说待考','t4']};
@@ -246,15 +247,32 @@ function vUnit(){var id=arg,en=+id.split('-')[0];
  (u.lines||[]).forEach(function(n){var L=lineOf(n);if(L)rel+='<button class="chip" style="--k:var(--leaf)" onclick="go(\'line\','+n+')">'+L.ic+' '+esc(L.t)+'</button> '});
  if(rel)h+='<h3>连到文明树</h3>'+rel;
  h+=notesBox(u);
- h+='<div class="acts"><button class="btn'+(ST.done[dk]?' o':' g')+'" onclick="done1()">'+(ST.done[dk]?'✓ 已经读过':'读完了，打个勾')+'</button><button class="btn o" onclick="shareDoc()">分享给小家</button></div>';
+ h+='<div class="acts"><button class="btn'+(ST.done[dk]?' o':' g')+'" onclick="done1()">'+(ST.done[dk]?'✓ 已经读过':'读完了，打个勾')+'</button><button class="btn o" onclick="shareDoc()">分享给小家</button>'+(u.q&&u.q.length?'<button class="btn" onclick="quiz()">'+((ST.quiz||{})[u.id]!=null?'小测验（上次 '+ST.quiz[u.id]+' / 5）':'小测验 5 题')+'</button>':'')+'</div>';
  h+='<div class="acts">'+(ix>0?'<button class="btn o" onclick="go(\'u\',\''+us[ix-1].id+'\')">‹ 上一篇</button>':'')+(ix<us.length-1?'<button class="btn" onclick="go(\'u\',\''+us[ix+1].id+'\')">下一篇：'+esc(us[ix+1].t)+' ›</button>':'<button class="btn" onclick="go(\'era\','+en+')">回到这个时代</button>')+'</div></div>';
  app.innerHTML=h;wrapMs();paintHl()}
+/* ── 小测验 ── */
+var QZ=null;
+function quiz(){var u=DOC&&DOC.o;if(!u||!u.q||!u.q.length)return;stopSpeak();QZ={i:0,ok:0,n:u.q.length};qShow()}
+function qShow(){var u=DOC.o,q=u.q[QZ.i],o=[[q[1],1],[q[2],0],[q[3],0]],j,k,t;
+ for(j=o.length-1;j>0;j--){k=Math.floor(Math.random()*(j+1));t=o[j];o[j]=o[k];o[k]=t}
+ QZ.o=o;QZ.done=0;
+ sheet('<button class="x" onclick="shut()">✕</button><div class="sub">小测验 · 第 '+(QZ.i+1)+' / '+QZ.n+' 题</div><h3 style="margin:8px 0 12px">'+esc(q[0])+'</h3>'+o.map(function(x,ix){return '<button class="qo" id="qo'+ix+'" onclick="qPick('+ix+')">'+esc(x[0])+'</button>'}).join('')+'<div id="qnx"></div>')}
+function qPick(ix){if(QZ.done)return;QZ.done=1;var i,good=QZ.o[ix][1];if(good)QZ.ok++;
+ for(i=0;i<QZ.o.length;i++){if(QZ.o[i][1])$('qo'+i).className='qo ok';else if(i===ix)$('qo'+i).className='qo no'}
+ $('qnx').innerHTML='<p style="font-weight:700;color:'+(good?'#1e8a5a':'#b3324a')+'">'+(good?'答对了！':'正确答案已经用绿色标出来。')+'</p><div class="acts"><button class="btn g" onclick="qNext()">'+(QZ.i+1<QZ.n?'下一题':'看结果')+'</button></div>'}
+function qNext(){QZ.i++;if(QZ.i<QZ.n){qShow();return}
+ var u=DOC.o,pass=QZ.ok>=QZ.n-1,b0={},nb=[];badges().forEach(function(x){b0[x.k]=x.ok});
+ if(!ST.quiz)ST.quiz={};if(ST.quiz[u.id]==null||QZ.ok>ST.quiz[u.id])ST.quiz[u.id]=QZ.ok;if(pass&&!ST.done['u'+u.id])ST.done['u'+u.id]=Date.now();save();
+ badges().forEach(function(x){if(x.ok&&!b0[x.k])nb.push(x)});
+ sheet('<button class="x" onclick="shut();vUnit()">✕</button><div style="text-align:center"><div style="font-size:64px">'+(pass?'🏅':'📖')+'</div><h3>答对 '+QZ.ok+' / '+QZ.n+' 题</h3><p>'+(pass?'通过了！这一篇你读进去了。':'再读一遍故事，然后再试一次，一定可以。')+'</p>'+(nb.length?'<p style="font-weight:700;color:var(--gold)">得着奖章：'+nb.map(function(x){return x.ic+' '+esc(x.t)}).join('、')+'</p>':'')+'<div class="acts" style="justify-content:center">'+(pass?'':'<button class="btn" onclick="quiz()">再试一次</button>')+'<button class="btn g" onclick="shut();vUnit()">好</button></div></div>')}
+function qPassed(id){return (ST.quiz||{})[id]!=null&&ST.quiz[id]>=4}
 function badges(){var b=[],du=0,dc=0;
  META.eras.forEach(function(E){var us=META.units.filter(function(u){return u.e===E.n}),n=us.filter(function(u){return ST.done['u'+u.id]}).length;du+=n;b.push({k:'e'+E.n,ic:'📜',t:E.t,d:'读完第 '+E.n+' 个时代的故事',n:n,m:us.length})});
  META.lines.forEach(function(L){var cs=META.cards.filter(function(c){return c.l===L.n}),n=cs.filter(function(c){return ST.done['c'+c.id]}).length;dc+=n;b.push({k:'l'+L.n,ic:L.ic,t:L.t,d:'读完这条文明线的发明卡',n:n,m:cs.length})});
  b.unshift({k:'s1',ic:'🌱',t:'起步',d:'读完头一篇',n:Math.min(1,du+dc),m:1});
  b.push({k:'au',ic:'🌊',t:'走完长河',d:'一百二十篇故事全部读完',n:du,m:META.units.length});
  b.push({k:'ac',ic:'🌳',t:'文明树',d:'一百四十四张发明卡全部读完',n:dc,m:META.cards.length});
+ var qp=META.units.filter(function(u){return qPassed(u.id)}).length;b.push({k:'q30',ic:'🎯',t:'用心读',d:'三十篇小测验通过',n:Math.min(qp,30),m:30});b.push({k:'qall',ic:'🏅',t:'融会贯通',d:'一百二十篇小测验全部通过',n:qp,m:META.units.length});
  b.push({k:'all',ic:'👑',t:'得胜者',d:'故事和发明卡全部读完',n:du+dc,m:META.units.length+META.cards.length});
  b.forEach(function(x){x.ok=x.m>0&&x.n>=x.m});return b}
 function badgeBox(){var b=badges(),got=b.filter(function(x){return x.ok}).length;
@@ -361,7 +379,7 @@ function doSearch(){var q=$('q').value.replace(/^\s+|\s+$/g,''),h='';if(!q){$('s
 /* ── 我的 ── */
 function vMe(){var tu=META.units.length,du=META.units.filter(function(u){return ST.done['u'+u.id]}).length,tc=META.cards.length,dc=META.cards.filter(function(c){return ST.done['c'+c.id]}).length,hs=[],id,s;
  for(id in ST.hl)for(s in ST.hl[id])hs.push({id:id,s:s,r:ST.hl[id][s]});hs.sort(function(a,b){return b.r.at-a.r.at});
- var h='<div class="card"><h3>我的进度</h3>故事已读 '+du+' / '+tu+' 篇；发明卡已读 '+dc+' / '+tc+' 张。</div>';
+ var h='<div class="card"><h3>我的进度</h3>故事已读 '+du+' / '+tu+' 篇；发明卡已读 '+dc+' / '+tc+' 张；小测验通过 '+META.units.filter(function(u){return qPassed(u.id)}).length+' / '+tu+' 篇。</div>';
  h+=badgeBox();
  h+='<div class="card"><h3>我的领受（'+hs.length+'）</h3>'+(hs.length?hs.slice(0,80).map(function(x){return '<blockquote onclick="go(\''+x.id.charAt(0)+'\',\''+x.id.slice(1)+'\')"><span class="hl-'+x.r.c+'" style="color:#222">'+esc(x.r.t)+'</span>'+(x.r.n?'<br>✎ '+esc(x.r.n):'')+'<small>'+esc(x.r.u)+'</small></blockquote>'}).join('')+'<div class="acts"><button class="btn o" onclick="expHl()">汇出我的领受</button></div>':'<span class="sub">读故事或发明卡的时候，点任何一句就可以画线、写下领受。</span>')+'</div>';
  h+='<div class="card"><h3>设置</h3><p>字的大小</p><div class="chips">'+['标准','大','特大'].map(function(t,i){return '<button class="chip'+((ST.fs||0)===i?' on':'')+'" onclick="ST.fs='+i+';save();skin();vMe()">'+t+'</button>'}).join('')+'</div><p>画面</p><div class="chips"><button class="chip'+(!ST.dark?' on':'')+'" onclick="ST.dark=0;save();skin();vMe()">浅色</button><button class="chip'+(ST.dark?' on':'')+'" onclick="ST.dark=1;save();skin();vMe()">深色</button></div><p>朗读的声音</p><div class="chips">'+[['xc','晓辰'],['tw','云哲'],['cn','云帆']].map(function(v){return '<button class="chip'+(ST.tts.voice===v[0]?' on':'')+'" onclick="stopSpeak();ST.tts.voice=\''+v[0]+'\';save();vMe()">'+v[1]+'</button>'}).join('')+'</div><p>朗读的速度</p><div class="chips">'+[[-2,'慢'],[0,'适中'],[2,'快']].map(function(v){return '<button class="chip'+(ST.tts.rate===v[0]?' on':'')+'" onclick="ST.tts.rate='+v[0]+';save();vMe()">'+v[1]+'</button>'}).join('')+'</div><div class="acts"><button class="btn o" onclick="bgm()">🎵 朗读背景音乐</button></div></div>';

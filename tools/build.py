@@ -112,12 +112,24 @@ def ex_all(o, keys):
         o[k] = [expand(x) for x in o[k]] if isinstance(o[k], list) else expand(o[k])
 
 # ── 故事 ──
+QUIZ = {}
+for f in sorted(glob.glob(ROOT + '/src/quiz*.txt')):
+    cur = None
+    for ln in open(f, encoding='utf-8'):
+        ln = ln.strip()
+        if not ln or ln.startswith('# '): continue
+        if ln.startswith('##'): cur = ln[2:].strip(); QUIZ[cur] = []; continue
+        p = [x.strip() for x in ln.split('|')]
+        if len(p) != 4 or len(set(p[1:])) != 3: print('!! 題目格式', cur, ln)
+        QUIZ[cur].append(p)
 UKEYS = ['story', 'world', 'god', 'civ', 'word', 'light', 'practice', 'ask', 'pray']
 units_idx = []; by_era = {}
 for f in sorted(glob.glob(ROOT + '/src/u*.json')):
     en = int(re.search(r'u(\d+)', os.path.basename(f)).group(1))
     for u in json.load(open(f, encoding='utf-8')):
         ex_all(u, UKEYS)
+        u['q'] = QUIZ.get(u['id'], [])
+        if QUIZ and len(u['q']) != 5: print('!! 題數不是五題', u['id'], len(u['q']))
         u['refs'] = [k for k in (getref(r) for r in u['refs']) if k]
         if len(u['discuss']) != 3: print('!! 討論題不是三題', u['id'])
         n = sum(len(x) for x in u['story']) + sum(len(u[k]) for k in ('world', 'god', 'civ', 'word', 'light'))

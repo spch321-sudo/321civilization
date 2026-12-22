@@ -4,8 +4,8 @@
 CODE = [
  ("grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:10px 0}", "grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:10px 0}"),
  ("var s=ev.y<0?'主前 '+(-ev.y):(ev.y<1000?'主後 '+ev.y:''+ev.y);return (ev.c?'約':'')+s+' 年'}", "var s=ev.y<0?(-ev.y)+' BC':(ev.y<1000?'AD '+ev.y:''+ev.y);return (ev.c?'c. ':'')+s}"),
- ("return (ev.c?'約':'')+(ev.y<0?'前 '+(-ev.y):(ev.y<1000?'後 '+ev.y:ev.y))}", "return (ev.c?'c. ':'')+(ev.y<0?(-ev.y)+' BC':(ev.y<1000?'AD '+ev.y:ev.y))}"),
- ("ev.e===1?'太初':'將來'", "ev.e===1?'In the beginning':'To come'"),
+ ("return (ev.c?'約':'')+(ev.y<0?'主前 '+(-ev.y):(ev.y<1000?'主後 '+ev.y:ev.y))}", "return (ev.c?'c. ':'')+(ev.y<0?(-ev.y)+' BC':(ev.y<1000?'AD '+ev.y:ev.y))}"),
+ ("return ev.e===1?(ev.t.indexOf('神創造天地')===0?'起初':'上古'):'將來'}", "return ev.e===1?(ev.t.indexOf('God creates')===0?'In the beginning':'Earliest times'):'To come'}"),
  ("function myl(y){return y==null?'':(y<0?'主前 '+(-y)+' 年':'主後 '+y+' 年')}", "function myl(y){return y==null?'':(y<0?(-y)+' BC':(y<1000?'AD '+y:''+y))}"),
  ("(p[6]<0?'約 ':'')+myl(p[6])", "(p[6]<0?'c. ':'')+myl(p[6])"),
  ("'（和合本）　<a", "' (WEB)　<a"),

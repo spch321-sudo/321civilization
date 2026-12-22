@@ -17,7 +17,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta property="og:title" content="321人類文明史">
 <meta property="og:image" content="img/cover.jpg">
-<link rel="stylesheet" href="spk.css?v=1.1.202612220837">
+<link rel="stylesheet" href="spk.css?v=1.2.202612220845">
 <style>
 :root{--bg:#faf6ee;--card:#fff;--ink:#2b2118;--sub:#7a6a58;--line:#e6dcc8;--navy:#0c1a46;--gold:#b8860b;
 --s:#b8860b;--c:#1f6fb5;--leaf:#2f7d4f;--fs:19px;
@@ -124,11 +124,11 @@ body.dark .ms[class*=hl-]{color:#1a1a1a}
 </div>
 <div id="ov" onclick="if(event.target===this)shut()"><div id="sheet"></div></div>
 <div id="toast"></div>
-<script src="tts321.js?v=1.1.202612220837"></script>
-<script src="bgm321.js?v=1.1.202612220837"></script>
+<script src="tts321.js?v=1.2.202612220845"></script>
+<script src="bgm321.js?v=1.2.202612220845"></script>
 <script>
 "use strict";
-var APPVER='1.1.202612220837',KEY='cv321',APPNAME='321人類文明史';
+var APPVER='1.2.202612220845',KEY='cv321',APPNAME='321人類文明史';
 var CFG={tts:'https://azure-tts.spch321.workers.dev',bible:'https://spch321-sudo.github.io/bible/',hist:'https://spch321-sudo.github.io/321history/',world:'https://spch321-sudo.github.io/321worldhistory/'};
 var KN={s:'救恩主軸',c:'人類文明'};
 var TG={'經':['聖經記載','t1'],'史':['歷史事實','t2'],'思':['信仰省思','t3'],'考':['傳說待考','t4']};
@@ -175,7 +175,7 @@ function vHome(){var u=todayUnit(),dn=META.units.filter(function(x){return ST.do
  h+='</div>';
  h+='<div class="card"><h3>一事三看</h3>每一個故事、每一項發明，我們都問三個問題：<div class="cmp"><div style="--k:var(--c)"><i>人做了什麼</i>發明怎樣出現，帶來什麼祝福，又有什麼陰影。</div><div style="--k:var(--s)"><i>神做了什麼</i>神怎樣藉著它保守人、預備福音、建立祂的國。</div><div style="--k:var(--leaf)"><i>我怎樣回應</i>放下自己，作忠心的管家，讓耶穌得著一切的榮耀。</div></div></div>';
  h+='<div class="card"><h3>這棵樹怎麼看</h3>人類文明像一棵大樹：樹根是神的創造，樹幹是神的救恩，枝子是人的發明與成就。枝子離了樹幹，再茂盛也要枯乾。'+verseBox('創 1:28')+'</div>';
- h+='<div class="card sub">目前上線：第 1 個時代「起初」與第 6 個時代「基督與初代教會」各十篇故事，以及「文字與傳播」文明線十二張發明卡。其餘的時代與文明線會陸續加上。</div>';
+ h+='<div class="card sub">目前上線的故事，在「時代」分頁裡標著篇數；另有「文字與傳播」文明線十二張發明卡。其餘的時代與文明線會陸續加上。</div>';
  app.innerHTML=h}
 /* ── 長河 ── */
 function evBtn(ev){var g=ev.g?' lk':'';return '<button class="ev k'+ev.k+g+'" id="ev'+ev.id+'" onclick="showEv('+ev.id+')"><i>'+ys(ev)+'</i>'+esc(ev.t)+(ev.g?' ›':'')+'</button>'}

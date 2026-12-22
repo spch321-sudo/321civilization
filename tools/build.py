@@ -188,9 +188,31 @@ json.dump(events, open(ROOT + '/data/events.json', 'w', encoding='utf-8'), ensur
 json.dump(VERSES, open(ROOT + '/data/verses.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 open(ROOT + '/version.json', 'w').write('{"v":"%s"}' % VER)
 tpl = open(ROOT + '/tools/index.html', encoding='utf-8').read().replace('@@VER@@', VER)
-open(ROOT + '/index.html', 'w', encoding='utf-8').write(tpl)
+open(ROOT + '/index.html', 'w', encoding='utf-8').write(tpl.replace('@@LANGBTN@@', '简').replace('@@LANGURL@@', 'sc/'))
 dfiles = ''.join("'data/%s'," % os.path.basename(f) for f in sorted(glob.glob(ROOT + '/data/[ul]*.json')))
 open(ROOT + '/sw.js', 'w', encoding='utf-8').write(open(ROOT + '/tools/sw.js', encoding='utf-8').read().replace('@@VER@@', VER).replace('@@DFILES@@', dfiles))
+# ── 簡體版：整份資料與介面只轉字（tools/sc321.py），放在 sc/ ──
+try:
+    sys.path.insert(0, ROOT + '/tools'); import sc321 as cc
+    os.makedirs(ROOT + '/sc/data', exist_ok=True)
+    for f in sorted(glob.glob(ROOT + '/data/*.json')):
+        txt = cc.convert(open(f, encoding='utf-8').read()); json.loads(txt)
+        open(ROOT + '/sc/data/' + os.path.basename(f), 'w', encoding='utf-8').write(txt)
+    h = cc.convert(tpl).replace('@@LANGBTN@@', '繁').replace('@@LANGURL@@', '../')
+    for x, y in [('lang="zh-TW"', 'lang="zh-CN"'), ('href="favicon.png"', 'href="../favicon.png"'), ('href="apple-touch-icon.png"', 'href="../apple-touch-icon.png"'),
+                 ('href="spk.css', 'href="../spk.css'), ('src="tts321.js', 'src="../tts321.js'), ('src="bgm321.js', 'src="../bgm321.js'),
+                 ('img/cover.jpg', '../img/cover.jpg'), ("icon:'icon-512.png'", "icon:'../icon-512.png'"), ("'version.json?t='", "'../version.json?t='"),
+                 ("register('sw.js')", "register('../sw.js')"), ("REF321.init({lang:'tc'})", "REF321.init({lang:'sc'})"), ("script:'tc'", "script:'sc'"), ("lang:'zh-TW'", "lang:'zh-CN'")]:
+        if x not in h: print('!! 簡體版樣板找不到', x)
+        h = h.replace(x, y)
+    open(ROOT + '/sc/index.html', 'w', encoding='utf-8').write(h)
+    man = json.load(open(ROOT + '/manifest.json', encoding='utf-8'))
+    man.update({'name': '321人类文明史', 'short_name': '321文明史', 'description': cc.convert(man.get('description', '')), 'lang': 'zh-CN', 'start_url': './index.html', 'scope': './'})
+    for ic in man['icons']: ic['src'] = '../' + ic['src'].replace('../', '')
+    json.dump(man, open(ROOT + '/sc/manifest.json', 'w', encoding='utf-8'), ensure_ascii=False)
+    print('簡體版 已產生')
+except ImportError:
+    print('!! 沒有 opencc，略過簡體版（pip install opencc-python-reimplemented）')
 print('版本', VER, '故事', len(units_idx), '發明卡', len(cards_idx), '長河', len(events), '經文', len(VERSES))
 print('外殼大小', os.path.getsize(ROOT + '/index.html'), 'bytes')
 if BAD: print('!! 取不到的出處：', sorted(set(BAD)))

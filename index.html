@@ -17,7 +17,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta property="og:title" content="321人類文明史">
 <meta property="og:image" content="img/cover.jpg">
-<link rel="stylesheet" href="spk.css?v=1.2.202612221007">
+<link rel="stylesheet" href="spk.css?v=1.3.202612221016">
 <style>
 :root{--bg:#faf6ee;--card:#fff;--ink:#2b2118;--sub:#7a6a58;--line:#e6dcc8;--navy:#0c1a46;--gold:#b8860b;
 --s:#b8860b;--c:#1f6fb5;--leaf:#2f7d4f;--fs:19px;
@@ -86,6 +86,7 @@ summary{font-weight:700;color:var(--gold);min-height:40px;display:flex;align-ite
 .gb span{display:block;font-weight:700}.gb small{display:block;color:var(--sub);font-size:.72em;line-height:1.4}
 .gb.w{grid-column:1/3;display:flex;align-items:center;gap:14px;text-align:left;border-left:8px solid var(--gold)}
 .hero{position:relative;border-radius:16px;overflow:hidden;background:#0c1a46;color:#fff}
+.bdg{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:10px 0}.bdg div{text-align:center;padding:8px 2px;border-radius:12px;border:1px solid var(--line,#ddd);opacity:.42}.bdg div.on{opacity:1;border-color:var(--gold,#c9a227);background:rgba(201,162,39,.1)}.bdg i{display:block;font-style:normal;font-size:1.6em;line-height:1.3}.bdg b{display:block;font-size:.78em;line-height:1.25}.bdg small{font-size:.7em;opacity:.75}
 .hero img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
 .hero div{padding:10px 16px 14px;font-size:.92em;color:#f0d68a}
 .tree{background:linear-gradient(#e9f3ff,#f4efe0);border-radius:16px;border:2px solid var(--line)}
@@ -113,7 +114,7 @@ body.dark .ms[class*=hl-]{color:#1a1a1a}
 </style>
 </head>
 <body>
-<div id="top"><h1 id="ttl">321人類文明史</h1><button onclick="go('search')" aria-label="搜尋">🔍</button><button onclick="fsz()" aria-label="字級">Aa</button></div>
+<div id="top"><h1 id="ttl">321人類文明史</h1><button onclick="go('search')" aria-label="搜尋">🔍</button><button onclick="fsz()" aria-label="字級">Aa</button><button onclick="swLang()" aria-label="繁簡切換">简</button></div>
 <div id="app"></div>
 <div id="nav">
 <button data-t="home" onclick="go('home')"><b>🏠</b>首頁</button>
@@ -124,11 +125,11 @@ body.dark .ms[class*=hl-]{color:#1a1a1a}
 </div>
 <div id="ov" onclick="if(event.target===this)shut()"><div id="sheet"></div></div>
 <div id="toast"></div>
-<script src="tts321.js?v=1.2.202612221007"></script>
-<script src="bgm321.js?v=1.2.202612221007"></script>
+<script src="tts321.js?v=1.3.202612221016"></script>
+<script src="bgm321.js?v=1.3.202612221016"></script>
 <script>
 "use strict";
-var APPVER='1.2.202612221007',KEY='cv321',APPNAME='321人類文明史';
+var APPVER='1.3.202612221016',KEY='cv321',APPNAME='321人類文明史';
 var CFG={tts:'https://azure-tts.spch321.workers.dev',bible:'https://spch321-sudo.github.io/bible/',hist:'https://spch321-sudo.github.io/321history/',world:'https://spch321-sudo.github.io/321worldhistory/'};
 var KN={s:'救恩主軸',c:'人類文明'};
 var TG={'經':['聖經記載','t1'],'史':['歷史事實','t2'],'思':['信仰省思','t3'],'考':['傳說待考','t4']};
@@ -248,7 +249,17 @@ function vUnit(){var id=arg,en=+id.split('-')[0];
  h+='<div class="acts"><button class="btn'+(ST.done[dk]?' o':' g')+'" onclick="done1()">'+(ST.done[dk]?'✓ 已經讀過':'讀完了，打個勾')+'</button><button class="btn o" onclick="shareDoc()">分享給小家</button></div>';
  h+='<div class="acts">'+(ix>0?'<button class="btn o" onclick="go(\'u\',\''+us[ix-1].id+'\')">‹ 上一篇</button>':'')+(ix<us.length-1?'<button class="btn" onclick="go(\'u\',\''+us[ix+1].id+'\')">下一篇：'+esc(us[ix+1].t)+' ›</button>':'<button class="btn" onclick="go(\'era\','+en+')">回到這個時代</button>')+'</div></div>';
  app.innerHTML=h;wrapMs();paintHl()}
-function done1(){var k=DOC.key;ST.done[k]=ST.done[k]?0:Date.now();save();var y=window.pageYOffset;(DOC.kind==='u'?vUnit:vCard)();window.scrollTo(0,y)}
+function badges(){var b=[],du=0,dc=0;
+ META.eras.forEach(function(E){var us=META.units.filter(function(u){return u.e===E.n}),n=us.filter(function(u){return ST.done['u'+u.id]}).length;du+=n;b.push({k:'e'+E.n,ic:'📜',t:E.t,d:'讀完第 '+E.n+' 個時代的故事',n:n,m:us.length})});
+ META.lines.forEach(function(L){var cs=META.cards.filter(function(c){return c.l===L.n}),n=cs.filter(function(c){return ST.done['c'+c.id]}).length;dc+=n;b.push({k:'l'+L.n,ic:L.ic,t:L.t,d:'讀完這條文明線的發明卡',n:n,m:cs.length})});
+ b.unshift({k:'s1',ic:'🌱',t:'起步',d:'讀完頭一篇',n:Math.min(1,du+dc),m:1});
+ b.push({k:'au',ic:'🌊',t:'走完長河',d:'一百二十篇故事全部讀完',n:du,m:META.units.length});
+ b.push({k:'ac',ic:'🌳',t:'文明樹',d:'一百四十四張發明卡全部讀完',n:dc,m:META.cards.length});
+ b.push({k:'all',ic:'👑',t:'得勝者',d:'故事和發明卡全部讀完',n:du+dc,m:META.units.length+META.cards.length});
+ b.forEach(function(x){x.ok=x.m>0&&x.n>=x.m});return b}
+function badgeBox(){var b=badges(),got=b.filter(function(x){return x.ok}).length;
+ return '<div class="card"><h3>讀書獎章（'+got+' / '+b.length+'）</h3><div class="bdg">'+b.map(function(x){return '<div class="'+(x.ok?'on':'')+'" title="'+esc(x.d)+'"><i>'+x.ic+'</i><b>'+esc(x.t)+'</b><small>'+(x.ok?'已得著':x.n+' / '+x.m)+'</small></div>'}).join('')+'</div><div class="sub">每讀完一個時代、一條文明線，就得一枚。獎章是記念神的恩典，不是比較誰讀得多。</div></div>'}
+function done1(){var k=DOC.key,b0={},nb=[];badges().forEach(function(x){b0[x.k]=x.ok});ST.done[k]=ST.done[k]?0:Date.now();save();badges().forEach(function(x){if(x.ok&&!b0[x.k])nb.push(x)});var y=window.pageYOffset;(DOC.kind==='u'?vUnit:vCard)();window.scrollTo(0,y);if(nb.length)toast('得著獎章：'+nb.map(function(x){return x.ic+' '+x.t}).join('、'))}
 function shareDoc(){var o=DOC.o,t='【'+APPNAME+'】'+o.t+'\n'+o.one+'\n\n';
  if(DOC.kind==='u')t+='小家分享：\n'+o.discuss.map(function(q,i){return (i+1)+'. '+q}).join('\n')+'\n\n無己操練：'+o.practice;
  else t+='作好管家：'+o.steward;
@@ -351,6 +362,7 @@ function doSearch(){var q=$('q').value.replace(/^\s+|\s+$/g,''),h='';if(!q){$('s
 function vMe(){var tu=META.units.length,du=META.units.filter(function(u){return ST.done['u'+u.id]}).length,tc=META.cards.length,dc=META.cards.filter(function(c){return ST.done['c'+c.id]}).length,hs=[],id,s;
  for(id in ST.hl)for(s in ST.hl[id])hs.push({id:id,s:s,r:ST.hl[id][s]});hs.sort(function(a,b){return b.r.at-a.r.at});
  var h='<div class="card"><h3>我的進度</h3>故事已讀 '+du+' / '+tu+' 篇；發明卡已讀 '+dc+' / '+tc+' 張。</div>';
+ h+=badgeBox();
  h+='<div class="card"><h3>我的領受（'+hs.length+'）</h3>'+(hs.length?hs.slice(0,80).map(function(x){return '<blockquote onclick="go(\''+x.id.charAt(0)+'\',\''+x.id.slice(1)+'\')"><span class="hl-'+x.r.c+'" style="color:#222">'+esc(x.r.t)+'</span>'+(x.r.n?'<br>✎ '+esc(x.r.n):'')+'<small>'+esc(x.r.u)+'</small></blockquote>'}).join('')+'<div class="acts"><button class="btn o" onclick="expHl()">匯出我的領受</button></div>':'<span class="sub">讀故事或發明卡的時候，點任何一句就可以畫線、寫下領受。</span>')+'</div>';
  h+='<div class="card"><h3>設定</h3><p>字的大小</p><div class="chips">'+['標準','大','特大'].map(function(t,i){return '<button class="chip'+((ST.fs||0)===i?' on':'')+'" onclick="ST.fs='+i+';save();skin();vMe()">'+t+'</button>'}).join('')+'</div><p>畫面</p><div class="chips"><button class="chip'+(!ST.dark?' on':'')+'" onclick="ST.dark=0;save();skin();vMe()">淺色</button><button class="chip'+(ST.dark?' on':'')+'" onclick="ST.dark=1;save();skin();vMe()">深色</button></div><p>朗讀的聲音</p><div class="chips">'+[['xc','曉辰'],['tw','雲哲'],['cn','雲帆']].map(function(v){return '<button class="chip'+(ST.tts.voice===v[0]?' on':'')+'" onclick="stopSpeak();ST.tts.voice=\''+v[0]+'\';save();vMe()">'+v[1]+'</button>'}).join('')+'</div><p>朗讀的速度</p><div class="chips">'+[[-2,'慢'],[0,'適中'],[2,'快']].map(function(v){return '<button class="chip'+(ST.tts.rate===v[0]?' on':'')+'" onclick="ST.tts.rate='+v[0]+';save();vMe()">'+v[1]+'</button>'}).join('')+'</div><div class="acts"><button class="btn o" onclick="bgm()">🎵 朗讀背景音樂</button></div></div>';
  h+='<div class="card"><h3>相關的 App</h3><div class="acts"><a class="btn o" href="'+CFG.world+'" target="_blank" rel="noopener">321世界歷史</a><a class="btn o" href="'+CFG.hist+'" target="_blank" rel="noopener">321教會歷史</a><a class="btn o" href="'+CFG.bible+'" target="_blank" rel="noopener">321互動聖經</a></div></div>';
@@ -359,6 +371,7 @@ function vMe(){var tu=META.units.length,du=META.units.filter(function(u){return 
 function expHl(){var out=APPNAME+' · 我的領受\n\n',id,s,r;for(id in ST.hl)for(s in ST.hl[id]){r=ST.hl[id][s];out+='【'+r.u+'】'+r.t+(r.n?'\n　✎ '+r.n:'')+'\n\n'}
  if(navigator.share)navigator.share({title:'我的領受',text:out}).catch(function(){});else if(navigator.clipboard)navigator.clipboard.writeText(out).then(function(){toast('已複製')});else toast('這台裝置不支援分享')}
 /* ── 自動更新（防迴圈）── */
+function swLang(){location.href='sc/index.html'+(location.hash||'')}
 function chkUpd(manual){var x=new XMLHttpRequest();x.open('GET','version.json?t='+Date.now());x.onload=function(){var v='';try{v=JSON.parse(x.responseText).v}catch(e){}
  if(!v){if(manual)toast('現在連不上，稍後再試');return}
  if(v===APPVER){if(manual)toast('已經是最新版');return}

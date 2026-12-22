@@ -97,6 +97,7 @@ Galen practices and writes|
 Love in a time of plague|
 The great persecution under Diocletian|
 The Edict of Milan|Everyone may worship freely.
+Charlemagne orders schools at every monastery|
 Sunday becomes a day of rest|
 The Council of Nicaea|The church confesses that Jesus Christ is of one being with the Father.
 Basil takes in the sick|His buildings outside Caesarea are seen by many as the beginning of the hospital.
@@ -113,7 +114,6 @@ The Church of the East reaches Chang’an|As far as we know, the first time the 
 Al-Khwarizmi’s algebra|The words “algebra” and “algorithm” both come from him.
 Cyril makes an alphabet for the Slavs|
 The earliest dated printed book|
-Charlemagne orders schools at every monastery|
 Guido’s staff notation|From now on music could be written down exactly.
 Bi Sheng invents movable type|
 East and West divide|
@@ -165,6 +165,7 @@ Watt improves the steam engine|
 Raikes starts Sunday schools|
 William Carey and the start of modern missions|
 Jenner tries cowpox vaccination|
+Ford’s assembly line|
 Robert Morrison arrives in Canton|
 Britain abolishes the slave trade|Wilberforce and his friends had worked for twenty years.
 The first public railway opens|
@@ -187,7 +188,6 @@ Bell patents the telephone|
 Edison’s electric light|
 The Wright brothers fly|
 The Edinburgh Missionary Conference|
-Ford’s assembly line|
 The Chinese Union Version Bible is published|
 Fleming discovers penicillin|
 Wycliffe Bible translation work begins|

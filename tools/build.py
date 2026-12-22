@@ -197,6 +197,29 @@ meta = {'v': VER, 'eras': [{'n': n, 't': t, 'yr': yr, 'one': one, 's': s, 'c': c
         'lines': lines, 'units': units_idx, 'cards': cards_idx}
 json.dump(meta, open(ROOT + '/data/meta.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 json.dump(events, open(ROOT + '/data/events.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+# ── 地圖 ──
+import math
+sys.path.insert(0, ROOT + '/src'); import maps_src as MS
+MLAND = json.load(open(ROOT + '/src/mapland.json'))
+MAPS = []
+for m in MS.M:
+    w_, s_, e_, n_ = m['bb']; c_ = math.cos(math.radians((s_ + n_) / 2)); k_ = 600.0 / ((e_ - w_) * c_)
+    def pj(lon, lat, w_=w_, n_=n_, c_=c_, k_=k_): return [round((lon - w_) * c_ * k_, 1), round((n_ - lat) * k_, 1)]
+    def ll(q): return MS.P[q][1:] if isinstance(q, str) else q
+    def path(seq, pj=pj, ll=ll): return 'M' + 'L'.join('%s,%s' % tuple(pj(*ll(q))) for q in seq)
+    pts = []
+    for q, a, note, ref, yr in m['pts']:
+        x, y = pj(*MS.P[q][1:]); rk = getref(ref) if ref else ''
+        pts.append([x, y, MS.P[q][0], a, note, rk or '', yr])
+    for u in m['us']:
+        if u not in uids: print('!! 地圖找不到故事', m['id'], u)
+    for c in m.get('cs', []):
+        if c not in cids: print('!! 地圖找不到發明卡', m['id'], c)
+    MAPS.append({'id': m['id'], 'g': m['g'], 't': m['t'], 'one': m['one'], 'h': round((n_ - s_) * k_), 'land': MLAND[m['id']],
+                 'rv': [path(r) for r in m['rivers']], 'lb': [[t] + pj(a, b) for t, a, b in m['labels']],
+                 'rt': [[l, nm, path(seq), d] for l, nm, seq, d in m['routes']],
+                 'pts': pts, 'us': m['us'], 'cs': m.get('cs', []), 'tip': m.get('tip', ''), 'big': 1 if m.get('big') else 0})
+json.dump(MAPS, open(ROOT + '/data/maps.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 json.dump(VERSES, open(ROOT + '/data/verses.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 open(ROOT + '/version.json', 'w').write('{"v":"%s"}' % VER)
 tpl = open(ROOT + '/tools/index.html', encoding='utf-8').read().replace('@@VER@@', VER)

@@ -17,7 +17,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta property="og:title" content="321人类文明史">
 <meta property="og:image" content="../img/cover-sc.jpg">
-<link rel="stylesheet" href="../spk.css?v=1.3.202612221133">
+<link rel="stylesheet" href="../spk.css?v=1.4.202612221206">
 <style>
 :root{--bg:#faf6ee;--card:#fff;--ink:#2b2118;--sub:#7a6a58;--line:#e6dcc8;--navy:#0c1a46;--gold:#b8860b;
 --s:#b8860b;--c:#1f6fb5;--leaf:#2f7d4f;--fs:19px;
@@ -87,6 +87,9 @@ summary{font-weight:700;color:var(--gold);min-height:40px;display:flex;align-ite
 .gb.w{grid-column:1/3;display:flex;align-items:center;gap:14px;text-align:left;border-left:8px solid var(--gold)}
 .hero{position:relative;border-radius:16px;overflow:hidden;background:#0c1a46;color:#fff}
 .qo{display:block;width:100%;text-align:left;border:2px solid var(--line);background:var(--card);color:var(--ink);border-radius:12px;padding:12px 14px;margin:8px 0;min-height:52px;font:inherit}.qo.ok{border-color:#1e8a5a;background:#d9f2e4;color:#123}.qo.no{border-color:#b3324a;background:#f9dfe4;color:#123}
+.mapw{border:2px solid var(--line);border-radius:14px;overflow:auto;-webkit-overflow-scrolling:touch;background:#cfe3ee}.mapw svg{display:block;width:100%;height:auto}.mapw.zm svg{width:220%}.mapw.zm{max-height:70vh}
+.mapw text{font-family:inherit;paint-order:stroke;stroke:#fff;stroke-width:4px;stroke-linejoin:round}.mapw .pn{font-size:16px;font-weight:700;fill:#1b2140}.mapw .ar{font-size:14px;fill:#6b7f8f;stroke-width:3px;font-style:italic}.mapw .nb{font-size:12px;font-weight:700;fill:#fff;stroke:none}.mapw g.pt{cursor:pointer}.mapw g.pt circle{fill:#0c1a46;stroke:#fff;stroke-width:2}.mapw g.pt.on circle{fill:#b8860b;stroke:#fff;stroke-width:3}
+.mst{display:flex;gap:10px;align-items:flex-start;width:100%;text-align:left;border:0;border-bottom:1px dashed var(--line);background:none;color:inherit;padding:10px 2px;font:inherit}.mst i{flex:0 0 30px;height:30px;line-height:30px;border-radius:50%;background:#0c1a46;color:#fff;text-align:center;font-style:normal;font-weight:700}.mst.on i{background:var(--gold)}.mst.on b{color:var(--gold)}
 .bdg{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:10px 0}.bdg div{text-align:center;padding:8px 2px;border-radius:12px;border:1px solid var(--line,#ddd);opacity:.42}.bdg div.on{opacity:1;border-color:var(--gold,#c9a227);background:rgba(201,162,39,.1)}.bdg i{display:block;font-style:normal;font-size:1.6em;line-height:1.3}.bdg b{display:block;font-size:.78em;line-height:1.25}.bdg small{font-size:.7em;opacity:.75}
 .hero img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
 .hero div{padding:10px 16px 14px;font-size:.92em;color:#f0d68a}
@@ -126,11 +129,11 @@ body.dark .ms[class*=hl-]{color:#1a1a1a}
 </div>
 <div id="ov" onclick="if(event.target===this)shut()"><div id="sheet"></div></div>
 <div id="toast"></div>
-<script src="../tts321.js?v=1.3.202612221133"></script>
-<script src="../bgm321.js?v=1.3.202612221133"></script>
+<script src="../tts321.js?v=1.4.202612221206"></script>
+<script src="../bgm321.js?v=1.4.202612221206"></script>
 <script>
 "use strict";
-var APPVER='1.3.202612221133',KEY='cv321',APPNAME='321人类文明史';
+var APPVER='1.4.202612221206',KEY='cv321',APPNAME='321人类文明史';
 var CFG={tts:'https://azure-tts.spch321.workers.dev',bible:'https://spch321-sudo.github.io/bible/',hist:'https://spch321-sudo.github.io/321history/',world:'https://spch321-sudo.github.io/321worldhistory/'};
 var KN={s:'救恩主轴',c:'人类文明'};
 var TG={'经':['圣经记载','t1'],'史':['历史事实','t2'],'思':['信仰省思','t3'],'考':['传说待考','t4']};
@@ -150,10 +153,10 @@ function ys(ev){if(ev.y==null)return ev.e===1?'太初':'将来';return (ev.c?'�
 /* ── 路由 ── */
 function go(t,a){stopSpeak();location.hash='#/'+t+(a!=null?'/'+a:'')}
 function route(){var h=(location.hash||'#/home').replace(/^#\//,'').split('/');cur=h[0]||'home';arg=h[1]||'';
- var bs=$('nav').getElementsByTagName('button'),i,tab={era:'eras',u:'eras',line:'tree',c:'tree',search:'home'}[cur]||cur;
+ var bs=$('nav').getElementsByTagName('button'),i,tab={era:'eras',u:'eras',line:'tree',c:'tree',search:'home',maps:'home',map:'home'}[cur]||cur;
  for(i=0;i<bs.length;i++)bs[i].className=bs[i].getAttribute('data-t')===tab?'on':'';
  shut();window.scrollTo(0,0);
- ({home:vHome,river:vRiver,eras:vEras,era:vEra,u:vUnit,tree:vTree,line:vLine,c:vCard,me:vMe,search:vSearch}[cur]||vHome)()}
+ ({home:vHome,river:vRiver,eras:vEras,era:vEra,u:vUnit,tree:vTree,line:vLine,c:vCard,me:vMe,search:vSearch,maps:vMaps,map:vMap}[cur]||vHome)()}
 window.addEventListener('hashchange',route);
 function sheet(h){$('sheet').innerHTML=h;$('ov').className='on'}
 function shut(){$('ov').className=''}
@@ -173,6 +176,7 @@ function vHome(){var u=todayUnit(),dn=META.units.filter(function(x){return ST.do
  h+='<button class="gb" onclick="go(\'river\')"><b>🌊</b><span>时代长河</span><small>左看救恩，右看文明</small></button>';
  h+='<button class="gb" onclick="go(\'tree\')"><b>🌳</b><span>文明大树</span><small>十二条文明线</small></button>';
  h+='<button class="gb" onclick="go(\'eras\')"><b>📜</b><span>十二个时代</span><small>已读 '+dn+' / '+META.units.length+' 篇</small></button>';
+ h+='<button class="gb" onclick="go(\'maps\')"><b>🗺️</b><span>历史地图</span><small>十张地图，跟着走一遍</small></button>';
  h+='<button class="gb" onclick="go(\'me\')"><b>✎</b><span>我的领受</span><small>画线与笔记 '+hn+' 则</small></button>';
  h+='</div>';
  h+='<div class="card"><h3>一事三看</h3>每一个故事、每一项发明，我们都问三个问题：<div class="cmp"><div style="--k:var(--c)"><i>人做了什么</i>发明怎样出现，带来什么祝福，又有什么阴影。</div><div style="--k:var(--s)"><i>神做了什么</i>神怎样借着它保守人、预备福音、建立祂的国。</div><div style="--k:var(--leaf)"><i>我怎样回应</i>放下自己，作忠心的管家，让耶稣得着一切的荣耀。</div></div></div>';
@@ -250,6 +254,35 @@ function vUnit(){var id=arg,en=+id.split('-')[0];
  h+='<div class="acts"><button class="btn'+(ST.done[dk]?' o':' g')+'" onclick="done1()">'+(ST.done[dk]?'✓ 已经读过':'读完了，打个勾')+'</button><button class="btn o" onclick="shareDoc()">分享给小家</button>'+(u.q&&u.q.length?'<button class="btn" onclick="quiz()">'+((ST.quiz||{})[u.id]!=null?'小测验（上次 '+ST.quiz[u.id]+' / 5）':'小测验 5 题')+'</button>':'')+'</div>';
  h+='<div class="acts">'+(ix>0?'<button class="btn o" onclick="go(\'u\',\''+us[ix-1].id+'\')">‹ 上一篇</button>':'')+(ix<us.length-1?'<button class="btn" onclick="go(\'u\',\''+us[ix+1].id+'\')">下一篇：'+esc(us[ix+1].t)+' ›</button>':'<button class="btn" onclick="go(\'era\','+en+')">回到这个时代</button>')+'</div></div>';
  app.innerHTML=h;wrapMs();paintHl()}
+/* ── 历史地图 ── */
+var MAPS=null,MCUR=null,MSEL=0;
+function myl(y){return y==null?'':(y<0?'主前 '+(-y)+' 年':'主后 '+y+' 年')}
+function mapsLoad(cb){if(MAPS){cb();return}app.innerHTML='<p class="sub">载入中…</p>';getj('data/maps.json',function(d){if(!d){app.innerHTML='<div class="card">地图还没有下载到，请连上网络再试一次。</div>';return}MAPS=d;cb()})}
+function vMaps(){mapsLoad(function(){var h='<div class="card"><h3>历史地图</h3>故事和发明都发生在真实的地方。照着数字一站一站点下去，就知道它们走了多远。</div>',g='';
+ MAPS.forEach(function(m){if(m.g!==g){g=m.g;h+='<h3>'+esc(g)+'</h3>'}h+='<button class="ec" style="border-left-color:var(--gold)" onclick="go(\'map\',\''+m.id+'\')"><em>'+m.pts.length+' 站</em><b>'+esc(m.t)+'</b><span>'+esc(m.one)+'</span></button>'});
+ app.innerHTML=h+'<div class="acts"><button class="btn o" onclick="go(\'home\')">‹ 回到首页</button></div>';window.scrollTo(0,0)})}
+function mapSvg(m){var o='<svg viewBox="0 0 600 '+m.h+'" xmlns="http://www.w3.org/2000/svg"><defs><marker id="arw" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M1,1L9,5L1,9z" fill="#333"/></marker></defs><rect width="600" height="'+m.h+'" fill="#cfe3ee"/><path d="'+m.land+'" fill="#f3ead2" stroke="#c4b48a" stroke-width="1" fill-rule="evenodd"/>';
+ m.rv.forEach(function(d){o+='<path d="'+d+'" fill="none" stroke="#7fb2d6" stroke-width="2.5" stroke-linejoin="round"/>'});
+ m.lb.forEach(function(b){o+='<text class="ar" text-anchor="middle" x="'+b[1]+'" y="'+b[2]+'">'+esc(b[0])+'</text>'});
+ m.rt.forEach(function(r){o+='<path d="'+r[2]+'" fill="none" style="stroke:var(--'+r[0]+')" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-mid="url(#arw)"'+(r[3]?' stroke-dasharray="9 7"':'')+' opacity=".9"/>'});
+ m.pts.forEach(function(p,i){var a=p[3],dx=a==='r'?15:a==='l'?-15:0,dy=a==='t'?-16:a==='b'?27:5,an=a==='r'?'start':a==='l'?'end':'middle';
+  o+='<g class="pt" id="mp'+i+'" onclick="mapSel('+i+')"><circle cx="'+p[0]+'" cy="'+p[1]+'" r="11"/><text class="nb" text-anchor="middle" x="'+p[0]+'" y="'+(p[1]+4.5)+'">'+(i+1)+'</text>'+(m.big?'':'<text class="pn" text-anchor="'+an+'" x="'+(p[0]+dx)+'" y="'+(p[1]+dy)+'">'+esc(p[2])+'</text>')+'</g>'});
+ return o+'</svg>'}
+function vMap(){mapsLoad(function(){var m=null,i;for(i=0;i<MAPS.length;i++)if(MAPS[i].id===arg)m=MAPS[i];if(!m){go('maps');return}MCUR=m;MSEL=0;
+ var h='<div class="sub">历史地图 · '+esc(m.g)+'</div><h2 style="margin:4px 0">'+esc(m.t)+'</h2><p style="color:var(--gold);font-weight:700;margin:0 0 10px">'+esc(m.one)+'</p>';
+ h+='<div class="mapw" id="mapw">'+mapSvg(m)+'</div><div class="acts"><button class="btn o" id="mzb" onclick="mapZoom()">🔍 放大地图</button><button class="btn o" onclick="mapSel(MSEL-1)">‹ 上一站</button><button class="btn g" onclick="mapSel(MSEL+1)">下一站 ›</button></div>';
+ var lg=m.rt.filter(function(r){return r[1]});if(lg.length>1)h+='<div class="sub">'+lg.map(function(r){return '<span style="display:inline-block;margin-right:12px"><span style="display:inline-block;width:22px;height:0;border-top:4px '+(r[3]?'dashed':'solid')+' var(--'+r[0]+');vertical-align:middle"></span> '+esc(r[1])+'</span>'}).join('')+'</div>';
+ h+='<div class="card" id="mdet"></div><div class="card"><h3>每一站</h3>'+m.pts.map(function(p,i){return '<button class="mst" id="ms'+i+'" onclick="mapSel('+i+',1)"><i>'+(i+1)+'</i><span><b>'+esc(p[2])+'</b>'+(p[6]!=null?' <small class="sub">'+myl(p[6])+'</small>':'')+'</span></button>'}).join('')+'</div>';
+ if(m.tip)h+='<div class="card sub">💡 '+esc(m.tip)+'</div>';
+ if(m.us.length)h+='<h3>相关的故事</h3>'+m.us.map(function(id){var u=UIX[id];return u?'<button class="ec" onclick="go(\'u\',\''+id+'\')"><small>'+esc(era(u.e).t)+'</small><b>'+esc(u.t)+'</b></button>':''}).join('');
+ if(m.cs.length)h+='<h3>相关的发明卡</h3>'+m.cs.map(function(id){var c=CIX[id];return c?cardBtn(c):''}).join('');
+ app.innerHTML=h+'<div class="acts"><button class="btn o" onclick="go(\'maps\')">‹ 全部地图</button></div>';window.scrollTo(0,0);mapSel(0)})}
+function mapZoom(){var w=$('mapw'),z=w.className.indexOf('zm')<0;w.className='mapw'+(z?' zm':'');$('mzb').innerHTML=z?'🔍 缩小地图':'🔍 放大地图';mapCenter()}
+function mapCenter(){var w=$('mapw'),p=MCUR.pts[MSEL];if(w.className.indexOf('zm')<0)return;var sc=w.scrollWidth/600;w.scrollLeft=p[0]*sc-w.clientWidth/2;w.scrollTop=p[1]*sc-w.clientHeight/2}
+function mapSel(i,up){var m=MCUR,n=m.pts.length,j,p;if(i<0)i=n-1;if(i>=n)i=0;MSEL=i;p=m.pts[i];
+ for(j=0;j<n;j++){$('mp'+j).setAttribute('class','pt'+(j===i?' on':''));$('ms'+j).className='mst'+(j===i?' on':'')}
+ $('mdet').innerHTML='<div class="sub" style="font-weight:700;color:var(--gold)">第 '+(i+1)+' 站，共 '+n+' 站'+(p[6]!=null?' · '+(p[6]<0?'约 ':'')+myl(p[6]):'')+'</div><h3>'+esc(p[2])+'</h3>'+(p[4]?'<p>'+esc(p[4])+'</p>':'')+(p[5]?verseBox(p[5]):'');
+ mapCenter();if(up){var e=$('mapw');if(e&&e.scrollIntoView)e.scrollIntoView({block:'start'});window.scrollBy(0,-70)}}
 /* ── 小测验 ── */
 var QZ=null;
 function quiz(){var u=DOC&&DOC.o;if(!u||!u.q||!u.q.length)return;stopSpeak();QZ={i:0,ok:0,n:u.q.length};qShow()}

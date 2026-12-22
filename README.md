@@ -28,3 +28,8 @@
 
 - 小測驗：`src/quizNN.txt`，每篇故事五題，格式 `題目|正確答案|錯誤一|錯誤二`（App 會打亂選項）。答對四題算通過。
 - 使用手冊：`manual.html`（繁）、`sc/manual.html`（簡），由 `tools/manual.py` 產生；截圖由 `tools/manshots.py` 產生（先在專案根目錄開 `python3 -m http.server 8765`）。畫面有改動時，重跑這兩支。
+
+## 歷史地圖（1.4 版起）
+
+- 內容在 `src/maps_src.py`（點的座標、路線、每一站的說明）。入口在首頁「歷史地圖」。
+- 海岸線 `src/mapland.json` 由 `tools/mapland.py <放 land-50m.geojson、land-110m.geojson 的資料夾>` 產生（資料是 Natural Earth，公有領域；需要 `pip install shapely`）。只有改了某張地圖的範圍 `bb` 才要重跑，平常建置不必。

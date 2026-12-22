@@ -17,6 +17,8 @@ SH = [
  ('tree', "shut();go('tree')", 700),
  ('line', "go('line',5)", 600),
  ('card', "go('c','5-9')", 900),
+ ('maps', "go('maps')", 1200),
+ ('map', "go('map','roads')", 1200),
  ('me', "META.units.slice(0,10).forEach(function(u){ST.done['u'+u.id]=1});META.cards.filter(function(c){return c.l===1}).forEach(function(c){ST.done['c'+c.id]=1});go('me');window.scrollTo(0,0)", 600),
  ('set', "(function(){var h=document.querySelectorAll('#app h3'),i;for(i=0;i<h.length;i++)if(/設定|设置|设定/.test(h[i].textContent)){h[i].scrollIntoView({block:'start'});window.scrollBy(0,-70)}})()", 400),
  ('search0', "go('search')", 500),

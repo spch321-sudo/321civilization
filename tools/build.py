@@ -201,7 +201,7 @@ try:
     h = cc.convert(tpl).replace('@@LANGBTN@@', '繁').replace('@@LANGURL@@', '../')
     for x, y in [('lang="zh-TW"', 'lang="zh-CN"'), ('href="favicon.png"', 'href="../favicon.png"'), ('href="apple-touch-icon.png"', 'href="../apple-touch-icon.png"'),
                  ('href="spk.css', 'href="../spk.css'), ('src="tts321.js', 'src="../tts321.js'), ('src="bgm321.js', 'src="../bgm321.js'),
-                 ('img/cover.jpg', '../img/cover.jpg'), ("icon:'icon-512.png'", "icon:'../icon-512.png'"), ("'version.json?t='", "'../version.json?t='"),
+                 ('img/cover.jpg', '../img/cover-sc.jpg'), ("icon:'icon-512.png'", "icon:'../icon-512.png'"), ("'version.json?t='", "'../version.json?t='"),
                  ("register('sw.js')", "register('../sw.js')"), ("REF321.init({lang:'tc'})", "REF321.init({lang:'sc'})"), ("script:'tc'", "script:'sc'"), ("lang:'zh-TW'", "lang:'zh-CN'")]:
         if x not in h: print('!! 簡體版樣板找不到', x)
         h = h.replace(x, y)

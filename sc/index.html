@@ -16,8 +16,8 @@
 <meta name="apple-mobile-web-app-title" content="321文明史">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta property="og:title" content="321人类文明史">
-<meta property="og:image" content="../img/cover.jpg">
-<link rel="stylesheet" href="../spk.css?v=1.3.202612221016">
+<meta property="og:image" content="../img/cover-sc.jpg">
+<link rel="stylesheet" href="../spk.css?v=1.3.202612221121">
 <style>
 :root{--bg:#faf6ee;--card:#fff;--ink:#2b2118;--sub:#7a6a58;--line:#e6dcc8;--navy:#0c1a46;--gold:#b8860b;
 --s:#b8860b;--c:#1f6fb5;--leaf:#2f7d4f;--fs:19px;
@@ -125,11 +125,11 @@ body.dark .ms[class*=hl-]{color:#1a1a1a}
 </div>
 <div id="ov" onclick="if(event.target===this)shut()"><div id="sheet"></div></div>
 <div id="toast"></div>
-<script src="../tts321.js?v=1.3.202612221016"></script>
-<script src="../bgm321.js?v=1.3.202612221016"></script>
+<script src="../tts321.js?v=1.3.202612221121"></script>
+<script src="../bgm321.js?v=1.3.202612221121"></script>
 <script>
 "use strict";
-var APPVER='1.3.202612221016',KEY='cv321',APPNAME='321人类文明史';
+var APPVER='1.3.202612221121',KEY='cv321',APPNAME='321人类文明史';
 var CFG={tts:'https://azure-tts.spch321.workers.dev',bible:'https://spch321-sudo.github.io/bible/',hist:'https://spch321-sudo.github.io/321history/',world:'https://spch321-sudo.github.io/321worldhistory/'};
 var KN={s:'救恩主轴',c:'人类文明'};
 var TG={'经':['圣经记载','t1'],'史':['历史事实','t2'],'思':['信仰省思','t3'],'考':['传说待考','t4']};
@@ -166,7 +166,7 @@ function lineOf(n){return META.lines[n-1]}
 function todayUnit(){var us=META.units;if(!us.length)return null;var d=new Date(),n=Math.floor((Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())-Date.UTC(d.getFullYear(),0,0))/864e5);return us[n%us.length]}
 function vHome(){var u=todayUnit(),dn=META.units.filter(function(x){return ST.done['u'+x.id]}).length,dc=META.cards.filter(function(x){return ST.done['c'+x.id]}).length,hn=0,k,s;
  for(k in ST.hl)for(s in ST.hl[k])hn++;
- var h='<div class="hero"><img src="../img/cover.jpg" alt="321人类文明史"><div>在人的发明里看见神的恩典，在历史的脚步里看见神的国度。</div></div>';
+ var h='<div class="hero"><img src="../img/cover-sc.jpg" alt="321人类文明史"><div>在人的发明里看见神的恩典，在历史的脚步里看见神的国度。</div></div>';
  h+='<div class="grid5">';
  if(u)h+='<button class="gb w" onclick="go(\'u\',\''+u.id+'\')"><b>📖</b><div><small>今日故事 · '+esc(era(u.e).t)+'</small><span>'+esc(u.t)+'</span><small>'+esc(u.one)+'</small></div></button>';
  h+='<button class="gb" onclick="go(\'river\')"><b>🌊</b><span>时代长河</span><small>左看救恩，右看文明</small></button>';

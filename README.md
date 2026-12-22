@@ -23,3 +23,8 @@
 - 簡體版放在 `sc/`，由 `tools/build.py` 用 `tools/sc321.py` 整份轉出（只轉字、不換詞，經文也只轉字）。建置需要 `pip install opencc-python-reimplemented`；沒有裝就只出繁體版。
 - 右上角「简／繁」按鈕在兩版之間切換，停在同一篇。兩版共用同一份閱讀進度。
 - 「我的」分頁有讀書獎章：每個時代、每條文明線各一枚，另有起步、走完長河、文明樹、得勝者四枚。
+
+## 小測驗與使用手冊（1.3 版起）
+
+- 小測驗：`src/quizNN.txt`，每篇故事五題，格式 `題目|正確答案|錯誤一|錯誤二`（App 會打亂選項）。答對四題算通過。
+- 使用手冊：`manual.html`（繁）、`sc/manual.html`（簡），由 `tools/manual.py` 產生；截圖由 `tools/manshots.py` 產生（先在專案根目錄開 `python3 -m http.server 8765`）。畫面有改動時，重跑這兩支。

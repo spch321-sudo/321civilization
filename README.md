@@ -27,6 +27,7 @@
 ## 小測驗與使用手冊（1.3 版起）
 
 - 小測驗：`src/quizNN.txt`，每篇故事五題，格式 `題目|正確答案|錯誤一|錯誤二`（App 會打亂選項）。答對四題算通過。
+- 英文版放在 `en/`，由 `tools/build_en.py` 產生（`build.py` 最後會自動執行）。介面字串在 `tools/en_ui.py`；內容在 `src/en/`：`meta_en.py`（時代、文明線）、`events.txt`（長河，行數與順序要和中文相同）、`maps_en.py`、`uNN.json`（故事）、`lNN.json`（發明卡）、`quizNN.txt`。英文檔只放翻譯的文字欄位，年代、連結、分類都取自中文來源。還沒翻譯的故事和發明卡不會出現在英文版。英文經文用 World English Bible（公有領域），寫成 `{{Gen 1:1}}` 或 `{{Gen 4:9|片段}}`，建置時自動帶入並核對。
 - 使用手冊：`manual.html`（繁）、`sc/manual.html`（簡），由 `tools/manual.py` 產生；截圖由 `tools/manshots.py` 產生（先在專案根目錄開 `python3 -m http.server 8765`）。畫面有改動時，重跑這兩支。
 
 ## 歷史地圖（1.4 版起）

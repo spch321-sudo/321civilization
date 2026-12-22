@@ -17,7 +17,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta property="og:title" content="321人类文明史">
 <meta property="og:image" content="../img/cover-sc.jpg">
-<link rel="stylesheet" href="../spk.css?v=1.4.202612221206">
+<link rel="stylesheet" href="../spk.css?v=1.4.202612221219">
 <style>
 :root{--bg:#faf6ee;--card:#fff;--ink:#2b2118;--sub:#7a6a58;--line:#e6dcc8;--navy:#0c1a46;--gold:#b8860b;
 --s:#b8860b;--c:#1f6fb5;--leaf:#2f7d4f;--fs:19px;
@@ -90,7 +90,7 @@ summary{font-weight:700;color:var(--gold);min-height:40px;display:flex;align-ite
 .mapw{border:2px solid var(--line);border-radius:14px;overflow:auto;-webkit-overflow-scrolling:touch;background:#cfe3ee}.mapw svg{display:block;width:100%;height:auto}.mapw.zm svg{width:220%}.mapw.zm{max-height:70vh}
 .mapw text{font-family:inherit;paint-order:stroke;stroke:#fff;stroke-width:4px;stroke-linejoin:round}.mapw .pn{font-size:16px;font-weight:700;fill:#1b2140}.mapw .ar{font-size:14px;fill:#6b7f8f;stroke-width:3px;font-style:italic}.mapw .nb{font-size:12px;font-weight:700;fill:#fff;stroke:none}.mapw g.pt{cursor:pointer}.mapw g.pt circle{fill:#0c1a46;stroke:#fff;stroke-width:2}.mapw g.pt.on circle{fill:#b8860b;stroke:#fff;stroke-width:3}
 .mst{display:flex;gap:10px;align-items:flex-start;width:100%;text-align:left;border:0;border-bottom:1px dashed var(--line);background:none;color:inherit;padding:10px 2px;font:inherit}.mst i{flex:0 0 30px;height:30px;line-height:30px;border-radius:50%;background:#0c1a46;color:#fff;text-align:center;font-style:normal;font-weight:700}.mst.on i{background:var(--gold)}.mst.on b{color:var(--gold)}
-.bdg{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:10px 0}.bdg div{text-align:center;padding:8px 2px;border-radius:12px;border:1px solid var(--line,#ddd);opacity:.42}.bdg div.on{opacity:1;border-color:var(--gold,#c9a227);background:rgba(201,162,39,.1)}.bdg i{display:block;font-style:normal;font-size:1.6em;line-height:1.3}.bdg b{display:block;font-size:.78em;line-height:1.25}.bdg small{font-size:.7em;opacity:.75}
+.bdg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:10px 0}.bdg div{text-align:center;padding:8px 2px;border-radius:12px;border:1px solid var(--line,#ddd);opacity:.42}.bdg div.on{opacity:1;border-color:var(--gold,#c9a227);background:rgba(201,162,39,.1)}.bdg i{display:block;font-style:normal;font-size:1.6em;line-height:1.3}.bdg b{display:block;font-size:.78em;line-height:1.25;overflow-wrap:break-word}.bdg small{font-size:.7em;opacity:.75}
 .hero img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
 .hero div{padding:10px 16px 14px;font-size:.92em;color:#f0d68a}
 .tree{background:linear-gradient(#e9f3ff,#f4efe0);border-radius:16px;border:2px solid var(--line)}
@@ -118,7 +118,7 @@ body.dark .ms[class*=hl-]{color:#1a1a1a}
 </style>
 </head>
 <body>
-<div id="top"><h1 id="ttl">321人类文明史</h1><button onclick="go('search')" aria-label="搜寻">🔍</button><button onclick="fsz()" aria-label="字级">Aa</button><button onclick="swLang()" aria-label="繁简切换">繁</button></div>
+<div id="top"><h1 id="ttl">321人类文明史</h1><button onclick="go('search')" aria-label="搜寻">🔍</button><button onclick="fsz()" aria-label="字级">Aa</button><button onclick="swLang()" aria-label="繁简切换">🌐</button></div>
 <div id="app"></div>
 <div id="nav">
 <button data-t="home" onclick="go('home')"><b>🏠</b>首页</button>
@@ -129,11 +129,11 @@ body.dark .ms[class*=hl-]{color:#1a1a1a}
 </div>
 <div id="ov" onclick="if(event.target===this)shut()"><div id="sheet"></div></div>
 <div id="toast"></div>
-<script src="../tts321.js?v=1.4.202612221206"></script>
-<script src="../bgm321.js?v=1.4.202612221206"></script>
+<script src="../tts321.js?v=1.4.202612221219"></script>
+<script src="../bgm321.js?v=1.4.202612221219"></script>
 <script>
 "use strict";
-var APPVER='1.4.202612221206',KEY='cv321',APPNAME='321人类文明史';
+var APPVER='1.4.202612221219',KEY='cv321',APPNAME='321人类文明史';
 var CFG={tts:'https://azure-tts.spch321.workers.dev',bible:'https://spch321-sudo.github.io/bible/',hist:'https://spch321-sudo.github.io/321history/',world:'https://spch321-sudo.github.io/321worldhistory/'};
 var KN={s:'救恩主轴',c:'人类文明'};
 var TG={'经':['圣经记载','t1'],'史':['历史事实','t2'],'思':['信仰省思','t3'],'考':['传说待考','t4']};
@@ -422,7 +422,8 @@ function vMe(){var tu=META.units.length,du=META.units.filter(function(u){return 
 function expHl(){var out=APPNAME+' · 我的领受\n\n',id,s,r;for(id in ST.hl)for(s in ST.hl[id]){r=ST.hl[id][s];out+='【'+r.u+'】'+r.t+(r.n?'\n　✎ '+r.n:'')+'\n\n'}
  if(navigator.share)navigator.share({title:'我的领受',text:out}).catch(function(){});else if(navigator.clipboard)navigator.clipboard.writeText(out).then(function(){toast('已复制')});else toast('这台装置不支援分享')}
 /* ── 自动更新（防回圈）── */
-function swLang(){location.href='../index.html'+(location.hash||'')}
+var LANGS=[["繁體中文", "../"], ["English", "../en/"]];
+function swLang(){sheet('<button class="x" onclick="shut()">✕</button><h3>🌐 Language</h3><div class="acts">'+LANGS.map(function(l){return '<a class="btn g" href="'+l[1]+'index.html'+(location.hash||'')+'">'+l[0]+'</a>'}).join('')+'</div>')}
 function chkUpd(manual){var x=new XMLHttpRequest();x.open('GET','../version.json?t='+Date.now());x.onload=function(){var v='';try{v=JSON.parse(x.responseText).v}catch(e){}
  if(!v){if(manual)toast('现在连不上，稍后再试');return}
  if(v===APPVER){if(manual)toast('已经是最新版');return}

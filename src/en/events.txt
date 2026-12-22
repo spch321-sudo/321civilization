@@ -1,0 +1,210 @@
+# English titles and notes for src/events.txt, in the same line order. Format: title|note
+God creates the heavens and the earth|The root of all civilization is a wise Creator who loves order.
+People are entrusted with the earth|Made in God’s image, people are told to “subdue” the earth. This is where civilization starts.
+The seventh day of rest|The seven-day week comes from here.
+The fall and the promise|People wanted to rule themselves and were cut off from God; yet God promised that the woman’s offspring would come.
+Farming and herding|Cain worked the ground; Abel kept sheep.
+A city, music, bronze and iron|Cain’s descendants built a city, made harps and pipes, and forged tools of bronze and iron. Those who left God still had the gifts God gave.
+Noah builds the ark|In judgment God kept grace alive; the ark is also the first great engineering work in the Bible.
+The tower of Babel|People used brick and tar to build a tower and make a name for themselves.
+Enoch, who walked with God|Among all the tolling of “and he died”, one man passed beyond death.
+The covenant of the rainbow|The seasons will not cease and human life is precious; that is why civilization can exist.
+God scatters the nations|God confused their language and scattered them; he would choose one man and bless all families through him.
+The potter’s wheel and the cart wheel|In Mesopotamia the wheel was first used to make pots, and later fitted to carts.
+The Sumerians invent writing|The earliest writing was for keeping accounts.
+The Egyptians make papyrus|
+The Great Pyramid of Giza|A pharaoh’s tomb about 146 meters high, the tallest building in the world for 3,800 years.
+Cities of the Indus|Mohenjo-daro had straight streets and drains.
+The Code of Ur-Nammu|The oldest written law code known so far.
+The call of Abraham|God told him to leave the most cultured place of his day and promised that all families would be blessed through him. The date is reckoned in different ways.
+God’s covenant with Abraham|He believed the LORD, and it was credited to him as righteousness.
+Abraham buys the cave of Machpelah|All he ever owned in the promised land was a burial plot.
+Isaac gives up his wells|
+The clay letters of Assyrian merchants|One of the earliest business archives in the world.
+Jacob dreams of a stairway|
+Joseph is sold into Egypt|
+Joseph governs Egypt|Through a man who had been sold, and a plan for storing grain, God saved many lives.
+Joseph’s charge about his bones|
+The earliest alphabet|
+Babylonian mathematical tablets|They counted in sixties; our sixty-minute hour comes from them.
+The Code of Hammurabi|The king of Babylon had more than 280 laws carved on a stone pillar.
+An Egyptian surgical papyrus|Treatments for forty-eight kinds of injury.
+The exodus|God brought his people out of the land of slavery. Another view dates it about 1260 BC.
+The law given at Sinai|God himself spoke, and wrote his words on tablets of stone.
+The tabernacle and Bezalel the craftsman|God filled a craftsman with his Spirit. Skill, too, is a gift of the Holy Spirit.
+Chariots of New Kingdom Egypt|The light two-horse chariot was the most fearsome weapon of its day.
+Brickmakers on an Egyptian wall painting|
+Crossing the Red Sea|
+Laws of cleanness and quarantine|
+Moses tells the people to write God’s words on their doorposts|
+Israel enters Canaan|
+Oracle bones of the Shang|Cut on turtle shell and ox bone: the earliest full system of Chinese writing we have.
+The Iron Age begins|Across the Near East people learned to work iron; tools and weapons both changed.
+Ruth comes to Bethlehem|A foreign woman entered the family line of the Messiah.
+The Phoenician alphabet takes shape|Twenty-two letters, carried everywhere by merchant ships.
+The people ask for a king|“Like all the nations.”
+David becomes king|God promised that his descendant would reign forever.
+Rites and music of Western Zhou|The Zhou used ritual and music to bring order to the realm.
+Solomon builds the temple|Craftsmen from Tyre and cedar from Lebanon were used to build God’s house.
+The proverbs of Solomon|The fear of the LORD is the beginning of knowledge.
+Elijah on Mount Carmel|
+Jonah goes to Nineveh|
+The library of Ashurbanipal|More than thirty thousand clay tablets.
+The Book of the Law is found in the temple|
+The Greeks adopt the alphabet|They added vowels, and Homer’s epics could be written down.
+The first ancient Olympic Games|This is the traditional date.
+Isaiah foretells the Messiah|
+Hezekiah’s tunnel|Cut more than five hundred meters through rock to bring spring water inside Jerusalem.
+The earliest coins|The Lydians of Asia Minor struck coins of gold and silver alloy.
+Jerusalem falls and the temple is destroyed|The people were carried off to Babylon.
+Daniel is educated in Babylon|
+Solon gives Athens its laws|He ended slavery for debt.
+Thales and the beginning of Greek philosophy|Tradition says he predicted an eclipse of the sun.
+Confucius is born|
+Cyrus’s decree: the Jews return|
+The second temple is completed|
+Ezra teaches the Law|
+Hippocrates and medicine|He taught doctors to observe the patient and not to blame spirits for disease.
+The death of Socrates|
+Alexander’s conquests spread common Greek|
+The first Roman road|The Appian Way.
+Euclid’s Elements|
+The Library of Alexandria|
+The Septuagint|The Bible translated into another language for the first time.
+Eratosthenes measures the earth|Using the sun’s shadow in two cities, he came remarkably close.
+Qin unifies writing, weights and measures|
+Parchment from Pergamum|
+The Maccabees cleanse the temple|
+Zhang Qian opens the way to the West|The Silk Road joined East and West.
+Caesar reforms the calendar|A year of 365 days, with a leap year every fourth year.
+Augustus and the Roman peace|Roads, a language and peace were all ready.
+Jesus is born in Bethlehem|When the time had fully come, God sent his Son.
+Jesus begins his ministry|Before this he worked as a carpenter in Nazareth.
+Jesus is crucified|
+Jesus rises from the dead|
+The Holy Spirit comes at Pentecost|The church is born.
+Paul takes the gospel into Europe|
+Paul writes to the Romans|
+The great fire of Rome|Nero put the blame on the Christians.
+The temple in Jerusalem is destroyed|
+The Colosseum opens|It could seat fifty thousand.
+John writes Revelation on Patmos|
+The codex appears|
+Cai Lun improves papermaking|
+The Pantheon in Rome|A great concrete dome forty-three meters across, still standing.
+Ptolemy’s Almagest|His earth-centered system was used for fourteen hundred years.
+Galen practices and writes|
+Love in a time of plague|
+The great persecution under Diocletian|
+The Edict of Milan|Everyone may worship freely.
+Sunday becomes a day of rest|
+The Council of Nicaea|The church confesses that Jesus Christ is of one being with the Father.
+Basil takes in the sick|His buildings outside Caesarea are seen by many as the beginning of the hospital.
+The Council of Carthage lists the twenty-seven books of the New Testament|
+Jerome completes the Latin Bible|
+Augustine finishes The City of God|After Rome fell, he said there is a city that will not fall.
+Dionysius begins counting years “in the year of the Lord”|
+Benedict founds his monastery|Prayer and work.
+The Code of Justinian|
+Hagia Sophia is completed|
+The monastery scriptorium|
+An Indian mathematician writes the rules for zero|Brahmagupta treated zero as a number to calculate with.
+The Church of the East reaches Chang’an|As far as we know, the first time the gospel entered China.
+Al-Khwarizmi’s algebra|The words “algebra” and “algorithm” both come from him.
+Cyril makes an alphabet for the Slavs|
+The earliest dated printed book|
+Charlemagne orders schools at every monastery|
+Guido’s staff notation|From now on music could be written down exactly.
+Bi Sheng invents movable type|
+East and West divide|
+The University of Bologna|The oldest university in Europe; this is the traditional date.
+Su Song’s astronomical clock tower|
+The compass used at sea|Recorded in the Song dynasty.
+Work begins on Notre-Dame in Paris|
+Waldo takes the Bible to the people|
+Fibonacci’s Book of Calculation|Arabic numerals come into Europe.
+Francis and his little brothers|
+Magna Carta|The king too must keep the law.
+Guo Shoujing’s calendar|
+The mechanical clock and spectacles|Both appeared in Europe at the end of the thirteenth century.
+The Black Death reaches Europe|About a third of the people died in three years.
+The first quarantine order|
+Wycliffe’s English Bible|
+Hus is martyred|
+Gutenberg prints the Bible|
+Columbus crosses the Atlantic|
+Montesinos preaches for the Indians|“Are they not human beings?”
+Erasmus prints the Greek New Testament|
+Luther’s Ninety-five Theses|
+Luther’s German New Testament is published|
+Tyndale’s English New Testament|
+Calvin comes to Geneva|
+Copernicus, On the Revolutions|
+Vesalius, On the Fabric of the Human Body|
+The Gregorian calendar|The day after 4 October was 15 October.
+Matteo Ricci enters China|
+Euclid’s Elements translated into Chinese|Ricci dictated; Xu Guangqi wrote it down.
+Kepler finds that planets move in ellipses|
+Galileo turns the telescope to the sky|
+The King James Bible|
+Harvey explains the circulation of the blood|
+Roger Williams writes for freedom of conscience|
+Pascal’s night of “fire”|
+Leeuwenhoek sees microbes|
+Spener and Pietism|
+Newton’s Principia|
+Watts publishes Hymns and Spiritual Songs|
+Newcomen’s steam engine|
+Inoculation tried in Boston|The method was taught by an African slave.
+Revival at Herrnhut|The Moravian Brethren began a prayer watch that ran for a hundred years.
+Bach’s St Matthew Passion is first performed|
+Wesley’s heart is strangely warmed|
+Handel writes Messiah|
+Harrison’s sea clock passes its trial|
+Watt improves the steam engine|
+Raikes starts Sunday schools|
+William Carey and the start of modern missions|
+Jenner tries cowpox vaccination|
+Robert Morrison arrives in Canton|
+Britain abolishes the slave trade|Wilberforce and his friends had worked for twenty years.
+The first public railway opens|
+Faraday discovers electromagnetic induction|
+Parliament votes to abolish slavery|Wilberforce died three days later.
+Britain bans children from working underground|
+The first long-distance telegram|“What hath God wrought!”
+Ether anesthesia is first shown in public|
+Nightingale arrives at the war hospital|
+Darwin’s On the Origin of Species is published|
+Pasteur shows that microbes cause disease|
+The Geneva Convention is signed|To protect the wounded on the battlefield.
+Mendel reads his paper on peas|
+Hudson Taylor founds the China Inland Mission|
+Lister publishes his antiseptic method|
+Mendeleev draws up the periodic table|
+The Fisk Jubilee Singers set out|They sang the spirituals to the world.
+Mackay arrives at Tamsui|
+Bell patents the telephone|
+Edison’s electric light|
+The Wright brothers fly|
+The Edinburgh Missionary Conference|
+Ford’s assembly line|
+The Chinese Union Version Bible is published|
+Fleming discovers penicillin|
+Wycliffe Bible translation work begins|
+The atomic bomb|For the first time people held enough power to destroy themselves.
+The first general-purpose electronic computer is unveiled|
+The Dead Sea Scrolls are found|
+The Universal Declaration of Human Rights is adopted|
+The double helix of DNA is discovered|
+The first container ship sails|
+Dwarf wheat reaches India and Pakistan|The great famine that had been predicted did not happen.
+Apollo 8 circles the moon|On Christmas Eve the astronauts read Genesis 1 to the whole earth.
+People land on the moon; computers are linked in a network|
+The Lausanne Congress on World Evangelization|
+The world declares smallpox eradicated|
+The World Wide Web|
+The human genome is fully sequenced|
+The smartphone becomes common|
+Artificial intelligence enters daily life|
+The whole Bible in nearly eight hundred languages|
+The Lord will come again|The kingdom of the world has become the kingdom of our Lord and of his Christ.

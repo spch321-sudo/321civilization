@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="zh-TW">
 <head>
+<script>/* xc321-native：裝置語音，中文優先曉辰 */(function(){try{var ss=window.speechSynthesis;if(!ss||ss.__xc)return;var sp=ss.speak.bind(ss);ss.__xc=1;ss.speak=function(u){try{if(u&&!u.voice&&/^zh/i.test(u.lang||'')){var vs=ss.getVoices()||[];for(var i=0;i<vs.length;i++){if(/曉辰|晓辰|Xiaochen/i.test(vs[i].name||'')){u.voice=vs[i];u.lang=vs[i].lang||u.lang;break;}}}}catch(e){}return sp(u);};}catch(e){}})();</script>
+
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>321人類文明史</title>
@@ -17,7 +19,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta property="og:title" content="321人類文明史">
 <meta property="og:image" content="img/cover.jpg">
-<link rel="stylesheet" href="spk.css?v=1.4.202612221854">
+<link rel="stylesheet" href="spk.css?v=1.4.202612221854-xc1224">
 <style>
 :root{--bg:#faf6ee;--card:#fff;--ink:#2b2118;--sub:#7a6a58;--line:#e6dcc8;--navy:#0c1a46;--gold:#b8860b;
 --s:#b8860b;--c:#1f6fb5;--leaf:#2f7d4f;--fs:19px;
@@ -129,11 +131,11 @@ body.dark .ms[class*=hl-]{color:#1a1a1a}
 </div>
 <div id="ov" onclick="if(event.target===this)shut()"><div id="sheet"></div></div>
 <div id="toast"></div>
-<script src="tts321.js?v=1.4.202612221854"></script>
-<script src="bgm321.js?v=1.4.202612221854"></script>
+<script src="tts321.js?v=1.4.202612221854-xc1224"></script>
+<script src="bgm321.js?v=1.4.202612221854-xc1224"></script>
 <script>
 "use strict";
-var APPVER='1.4.202612221854',KEY='cv321',APPNAME='321人類文明史';
+var APPVER='1.4.202612221854-xc1224',KEY='cv321',APPNAME='321人類文明史';
 var CFG={tts:'https://azure-tts.spch321.workers.dev',bible:'https://spch321-sudo.github.io/bible/',hist:'https://spch321-sudo.github.io/321history/',world:'https://spch321-sudo.github.io/321worldhistory/'};
 var KN={s:'救恩主軸',c:'人類文明'};
 var TG={'經':['聖經記載','t1'],'史':['歷史事實','t2'],'思':['信仰省思','t3'],'考':['傳說待考','t4']};

@@ -1,0 +1,28 @@
+{
+ "id": "3-4",
+ "t": "Mengapa Itu Benar?",
+ "one": "Orang Yunani mengajukan pertanyaan baru: bagaimana membuktikannya?",
+ "when": "sekitar 600–400 SM",
+ "where": "Ionia; Italia selatan",
+ "who": "Thales, Pythagoras dan para pengikutnya",
+ "need": "Orang Babel dan orang Mesir dapat menghitung banyak hal, tetapi hanya dengan aturan demi aturan, yang dari pengalaman diketahui berhasil. Adakah cara untuk mengetahui dengan pasti bahwa suatu aturan benar bukan hanya kali ini, melainkan selalu?",
+ "break": "Orang Yunani mulai menuntut “bukti”: berangkat dari beberapa pernyataan yang diakui semua orang, lalu melangkah setapak demi setapak sampai ke kesimpulan, sehingga tidak seorang pun dapat tidak setuju. Hubungan antara ketiga sisi segitiga siku-siku sudah lama dikenal orang Babel, dan juga orang Tiongkok. Orang Yunani ingin membuktikan bahwa hubungan itu berlaku untuk setiap segitiga siku-siku. Mazhab Pythagoras percaya bahwa bilangan adalah akar segala sesuatu. Mereka mendapati bahwa bila panjang dawai-dawai berbanding secara sederhana, nada-nadanya selaras.",
+ "bless": "Bukti adalah langkah besar dalam pemikiran manusia. Bukti membuat pengetahuan tidak bergantung pada wibawa atau pada banyaknya pendukung, tetapi pada nalar saja. Ilmu pengetahuan di kemudian hari, dan juga cara berargumen dalam hukum, sama-sama dibentuk olehnya.",
+ "shadow": "Kaum Pythagoras memuja bilangan sebagai sesuatu yang ilahi dan membentuk perkumpulan rahasia. Kemudian mereka mendapati bahwa diagonal sebuah persegi tidak dapat dinyatakan sebagai perbandingan bilangan bulat. Hal ini berbenturan dengan kepercayaan mereka, dan konon mereka merahasiakannya. Manusia lebih mementingkan teorinya sendiri daripada kenyataan, dahulu maupun sekarang.",
+ "kingdom": "Bahwa dunia dapat dilukiskan dengan bilangan sudah merupakan alasan untuk takjub. Bilangan bukan Allah. Bilangan menunjuk kepada Sang Pencipta yang berhikmat. Alkitab berkata bahwa dengan hikmat Ia meletakkan dasar bumi dan dengan pengertian Ia menetapkan langit. Seperti kata Paulus, {{1 Cor 14:33|Allah bukanlah Allah dari kekacauan, melainkan damai sejahtera}}",
+ "steward": "Hari ini, ketika Anda mendengar suatu pernyataan, bertanyalah dahulu: bagaimana hal ini diketahui? Tanyakanlah hal yang sama tentang pendapat Anda sendiri.",
+ "notes": [
+  [
+   "史",
+   "Isi dalil segitiga siku-siku terdapat pada lempeng-lempeng Babel dan dalam kitab Tiongkok Zhoubi Suanjing. Dari tangan siapa bukti umum yang pertama berasal tidak dapat diketahui lagi."
+  ],
+  [
+   "考",
+   "Pythagoras sendiri tidak meninggalkan tulisan. Cerita bahwa pengikutnya, Hippasus, dilemparkan ke laut karena membocorkan bilangan irasional berasal dari legenda yang lebih kemudian."
+  ]
+ ],
+ "src": [
+  "Heath, A History of Greek Mathematics (Sejarah Matematika Yunani)",
+  "Burkert, Lore and Science in Ancient Pythagoreanism (Tradisi dan Ilmu dalam Pythagoreanisme Kuno)"
+ ]
+}

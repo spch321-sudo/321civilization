@@ -176,9 +176,9 @@ else:
                  ("verseBox('創 1:28')", "verseBox('Gen 1:28')"), ('href="manual.html"', 'href="../manual.html"')]:
         if x not in h: print('!! EN template missing', x)
         h = h.replace(x, y)
-    h = h.replace('@@LANGS@@', json.dumps([['繁體中文', '../'], ['简体中文', '../sc/']], ensure_ascii=False))
+    h = h.replace('@@LANGS@@', json.dumps([['繁體中文', '../'], ['简体中文', '../sc/']], ensure_ascii=False)) if 'LCODE' in dir() else h.replace('@@LANGS@@', json.dumps([['繁體中文', '../'], ['简体中文', '../sc/']] + XL('../'), ensure_ascii=False))
     body = re.sub(r'/\*.*?\*/', '', h, flags=re.S)
-    left = sorted(set(re.findall(r'[\u3400-\u9fff]+', body)) - set(['經', '史', '思', '考', '繁體中文', '简体中文']))
+    left = sorted(set(re.findall(r'[\u3400-\u9fff]+', body)) - set(['經', '史', '思', '考', '繁體中文', '简体中文', '日本語', '曉辰', '晓辰']))
     if left: print('!! EN template still has Chinese:', left[:40])
     h = h.replace('<h1 id="ttl">321 Human Civilization History</h1>', '<h1 id="ttl">321 Civilization</h1>')
     h = h.replace('</style>', '.unit p,.one,.card p{text-align:left}\n</style>', 1)

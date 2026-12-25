@@ -1,0 +1,28 @@
+{
+ "id": "4-11",
+ "t": "Listrik, Magnet, dan Cahaya",
+ "one": "Seorang magang penjilid buku menemukan bahwa magnet dapat menghasilkan listrik. Seorang profesor yang juga penatua gereja menghitung bahwa cahaya adalah gelombang listrik dan magnet.",
+ "when": "1831; 1865",
+ "where": "London dan Cambridge, Inggris",
+ "who": "Faraday, Maxwell",
+ "need": "Listrik dan magnet mula-mula adalah dua keanehan yang tidak berhubungan: batu ambar yang digosok menarik sobekan-sobekan kertas, dan batu magnet menunjuk ke selatan dan utara. Pada tahun 1820 seseorang mendapati bahwa kawat yang dialiri arus membuat jarum kompas bergoyang. Listrik dapat menghasilkan magnet. Kalau begitu, dapatkah magnet menghasilkan listrik?",
+ "break": "Faraday mencoba selama sepuluh tahun. Pada tahun 1831 ia mendapati bahwa selama magnet diam tidak terjadi apa-apa, tetapi begitu magnet bergerak, muncullah arus di dalam kumparan. Ia tidak menguasai matematika tinggi, dan ia membayangkan ruang dipenuhi “garis-garis gaya”. Tiga puluhan tahun kemudian Maxwell menuliskan gambaran Faraday itu sebagai beberapa persamaan. Dari persamaan-persamaan itu ia menghitung bahwa gangguan listrik dan magnet merambat ke luar seperti gelombang, tepat dengan kecepatan cahaya. Cahaya adalah gelombang elektromagnetik.",
+ "bless": "Generator, motor listrik, dan transformator berasal dari Faraday. Radio, televisi, radar, telepon seluler, dan jaringan nirkabel berasal dari Maxwell. Peradaban masa kini dibangun di atas karya kedua orang ini.",
+ "shadow": "Tenaga listrik dan gelombang radio membuat dunia terang dan dekat, tetapi juga membuat manusia tidak dapat hidup tanpanya. Kegelapan dan keheningan telah menjadi barang langka.",
+ "kingdom": "Keduanya orang yang saleh. Faraday adalah penatua dan berkhotbah di sebuah gereja yang sangat kecil. Maxwell juga penatua, dan dapat mengucapkan mazmur-mazmur utuh di luar kepala. Di atas pintu besar laboratorium yang kemudian dipimpinnya terpahat satu ayat dari kitab Mazmur: perbuatan-perbuatan TUHAN besar, diselidiki oleh semua orang yang menyukainya. Firman pertama yang diucapkan Allah pada mulanya adalah: {{Gen 1:3|Jadilah terang.}} Baru pada titik inilah manusia mulai mengerti sedikit tentang apa cahaya itu.",
+ "steward": "Malam ini, matikanlah lampu dan layar selama sepuluh menit dan berdiam dirilah di hadapan Allah.",
+ "notes": [
+  [
+   "史",
+   "Orang Denmark bernama Hans Christian Ørsted-lah yang menemukan bahwa arus menghasilkan magnet. Makalah Maxwell “A Dynamical Theory of the Electromagnetic Field” (Teori Dinamis Medan Elektromagnetik) terbit pada tahun 1865. Hertz meneguhkan adanya gelombang elektromagnetik dengan percobaan pada tahun 1887."
+  ],
+  [
+   "史",
+   "Tulisan Latin di atas pintu Laboratorium Cavendish yang lama di Cambridge adalah Mazmur 111:2, dan umumnya dianggap dipahat pada masa Maxwell. Tentang hidup Faraday, lihat kisah “Anak Pandai Besi” pada zaman ke-11."
+  ]
+ ],
+ "src": [
+  "Maxwell, “A Dynamical Theory of the Electromagnetic Field” (Teori Dinamis Medan Elektromagnetik)",
+  "Campbell dan Garnett, The Life of James Clerk Maxwell (Riwayat Hidup James Clerk Maxwell)"
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "4-6",
+ "t": "Bola Perunggu di Bidang Miring",
+ "one": "Galileo tidak bertanya “mengapa benda jatuh”. Ia mengukur “bagaimana benda jatuh”.",
+ "when": "1604–1638",
+ "where": "Italia",
+ "who": "Galileo",
+ "need": "Aristoteles berkata bahwa benda berat jatuh dengan cepat dan benda ringan dengan lambat, dan bahwa suatu benda hanya bergerak selama ada yang mendorongnya dan berhenti ketika dorongan itu berhenti. Selama dua ribu tahun semua orang mengajarkan hal ini. Sebenarnya, sudah pada abad ke-6 seorang cendekiawan Kristen dari Aleksandria mengatakan bahwa hal itu tidak cocok dengan apa yang terlihat. Namun, belum ada yang mengukurnya dengan teliti.",
+ "break": "Benda jatuh terlalu cepat untuk diukur. Galileo menemukan satu cara: biarkan sebuah bola perunggu menggelinding menuruni papan miring yang beralur, dan dengan demikian jatuhnya “diperlambat”. Ia mengukur waktu dengan berat air yang menetes. Hasilnya sangat teratur: jarak yang ditempuh sebanding dengan kuadrat waktu, entah bola itu ringan atau berat. Ia menalar lebih jauh bahwa benda yang bergerak, jika tidak ada yang menghambatnya, akan terus bergerak selamanya.",
+ "bless": "Inilah pola ilmu pengetahuan eksperimental modern: persempitlah pertanyaan sampai dapat diukur, tuliskan hasilnya dengan matematika, dan biarkan orang lain mengulanginya. Hukum pertama dan kedua Newton melanjutkan dari sini.",
+ "shadow": "Bukunya ditulis ketika ia dikenai tahanan rumah, dan naskahnya diselundupkan ke Belanda untuk dicetak. Sejak itu ilmu pengetahuan hanya bertanya “bagaimana” dan tidak bertanya “untuk apa”. Hal itu membuatnya maju sangat cepat, tetapi juga membuat orang-orang kemudian berpikir bahwa “untuk apa” adalah pertanyaan yang tidak bermakna.",
+ "kingdom": "Galileo berkata bahwa kitab besar alam ditulis dalam bahasa matematika. Ia percaya bahwa Alkitab dan alam berasal dari Pengarang yang sama dan tidak mungkin saling bertentangan. Kitab Amsal berkata: {{Prov 25:2}} Menyelidiki adalah kehormatan yang diberikan Allah kepada manusia. Untuk tujuan apa segala sesuatu dijadikan, kita harus mendengarnya dari Sang Pencipta sendiri.",
+ "steward": "Hari ini, selain bertanya “bagaimana ini harus dikerjakan”, bertanyalah juga: mengapa Allah memberikan hal ini kepada saya?",
+ "notes": [
+  [
+   "史",
+   "Buku itu adalah Discorsi (Percakapan dan Pembuktian Matematis tentang Dua Ilmu Baru), terbit di Leiden pada tahun 1638. Kertas-kertas kerjanya untuk percobaan bidang miring masih ada. Cendekiawan abad ke-6 itu adalah Yohanes Filoponus."
+  ],
+  [
+   "考",
+   "Cerita bahwa ia menjatuhkan dua bola dari Menara Miring Pisa berasal dari biografi yang ditulis muridnya, Viviani, pada masa tuanya, dan kebanyakan sejarawan meragukannya."
+  ]
+ ],
+ "src": [
+  "Galileo, Dua Ilmu Baru",
+  "Drake, Galileo at Work (Galileo Bekerja)"
+ ]
+}

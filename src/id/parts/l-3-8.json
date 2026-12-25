@@ -1,0 +1,28 @@
+{
+ "id": "3-8",
+ "t": "Aljabar",
+ "one": "Seorang cendekiawan Bagdad, demi membagi harta warisan, menulis buku tentang cara menyelesaikan persamaan.",
+ "when": "sekitar 820 M",
+ "where": "Bagdad",
+ "who": "Al-Khwarizmi",
+ "need": "Bagdad adalah salah satu kota terbesar di dunia. Dalam perdagangan, dalam pembagian warisan, dalam mengukur tanah dan menggali saluran, setiap hari ada “bilangan yang belum diketahui” yang harus dicari. Hukum waris di sana sangat rumit, karena masing-masing dari beberapa kerabat menerima bagian pecahan yang berbeda, dan sangat sulit dihitung.",
+ "break": "Khalifah mendirikan di Bagdad sebuah “Rumah Kebijaksanaan”, tempat buku-buku Yunani, Persia, dan India dikumpulkan dan diterjemahkan. Salah seorang cendekiawannya adalah al-Khwarizmi. Ia menulis buku yang mengajarkan cara mencari bilangan yang belum diketahui setapak demi setapak: pindahkan suku-suku dari satu ruas pernyataan ke ruas yang lain sampai bilangan yang belum diketahui itu berdiri sendirian di satu ruas. Satu kata dalam judulnya berarti “memulihkan apa yang patah”. Setelah dibawa ke dalam bahasa Latin, kata itu menjadi “aljabar”.",
+ "bless": "Ia juga menulis buku yang memperkenalkan angka-angka India dan cara menghitungnya. Orang Eropa mempelajarinya dari terjemahan Latinnya, dan namanya, yang diucapkan keliru, menjadi kata “algoritma”. Setiap program yang berjalan di setiap komputer sekarang mengambil nama itu darinya.",
+ "shadow": "Rumah Kebijaksanaan dan buku-bukunya dihancurkan pada tahun 1258 ketika orang Mongol menjarah kota itu. Ilmu suatu peradaban bisa berkembang sangat subur lalu terputus. Selain itu, orang Eropa menerima manfaat ini dan untuk waktu yang lama tidak ingat dari siapa asalnya.",
+ "kingdom": "Geometri Yunani, angka India, aljabar Arab: bangsa demi bangsa meneruskan nyala api itu. Banyak dari mereka yang mengerjakan penerjemahan di tengah-tengahnya adalah orang Kristen berbahasa Siria. Karunia-karunia Allah tersebar di antara segala bangsa. Yakobus berkata: {{Jas 1:17}}",
+ "steward": "Siapa yang meneruskan kepada saya satu pengetahuan yang saya pakai hari ini? Berterimakasihlah kepada seseorang yang pernah mengajar saya.",
+ "notes": [
+  [
+   "史",
+   "Al-Khwarizmi (sekitar 780–850) menulis buku aljabarnya antara kira-kira tahun 820 dan 830. Kata pengantarnya menjelaskan bahwa buku itu dimaksudkan untuk urusan warisan, perkara hukum, perdagangan, dan pengukuran tanah. Ia menulis seluruhnya dengan kata-kata, tanpa satu pun lambang masa kini."
+  ],
+  [
+   "史",
+   "Hunayn ibn Ishaq, penerjemah paling terkenal dari Rumah Kebijaksanaan, adalah seorang Kristen dari Gereja Timur."
+  ]
+ ],
+ "src": [
+  "Al-Khwarizmi, Buku Ringkas tentang Perhitungan dengan Pelengkapan dan Penyeimbangan",
+  "Gutas, Greek Thought, Arabic Culture (Pemikiran Yunani, Kebudayaan Arab)"
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "3-9",
+ "t": "Ilmu Hitung Para Saudagar",
+ "one": "Anak seorang pegawai pabean membawa pulang sepuluh angka ke Eropa.",
+ "when": "1202",
+ "where": "Pisa, Italia",
+ "who": "Fibonacci",
+ "need": "Pada abad ke-12 negara-negara kota di Italia menjadi kaya karena perdagangan laut. Para saudagar harus menukar mata uang banyak negeri, menghitung bunga, dan membagi keuntungan. Mereka masih memakai angka Romawi dan papan hitung, yang lambat dan tidak meninggalkan catatan pengerjaan untuk diperiksa.",
+ "break": "Ada seorang anak laki-laki dari Pisa yang ayahnya mengurus pabean bagi para saudagar Pisa di sebuah pelabuhan di Afrika Utara. Di sana ia belajar dari seorang guru setempat tentang “sembilan angka orang India” dan angka nol. Setelah pulang, ia berkeliling ke seluruh Laut Tengah untuk berguru kepada para ahli di setiap tempat. Pada tahun 1202 ia menyelesaikan sebuah buku tebal yang mengajarkan cara mengerjakan setiap hitungan dagang dengan sepuluh angka ini.",
+ "bless": "Para saudagar segera melihat keuntungannya. Dalam dua atau tiga ratus tahun, kota-kota Italia telah membuka banyak “sekolah berhitung” bagi anak-anak saudagar. Pembukuan berpasangan, bank, asuransi, dan surat wesel semuanya tumbuh dari sini. Pada tahun 1494 terbit buku cetakan pertama tentang pembukuan berpasangan, dan penulisnya adalah seorang biarawan Fransiskan.",
+ "shadow": "Orang yang dapat berhitung dengan teliti dapat pula menjadi tamak dengan lihai. Pada zaman yang sama, meminjamkan uang dengan bunga tinggi menjadi masalah besar dalam masyarakat Eropa. Kekayaan bertambah, tetapi hati menjauh dari Allah. Di kota semacam itulah Fransiskus, anak saudagar kain, menanggalkan pakaiannya yang indah.",
+ "kingdom": "Membuat pembukuan berarti membentangkan keluar masuknya uang di dalam terang. Kitab Amsal berkata: {{Prov 16:11}} Pembukuan yang jelas adalah kewajiban seorang penatalayan. Tuhan Yesus berkata bahwa siapa pun yang setia dalam hal-hal yang kecil, ia juga setia dalam hal-hal yang besar.",
+ "steward": "Tulislah pemasukan dan pengeluaran bulan ini dan pandanglah di hadapan Tuhan: ke mana perginya uang saya?",
+ "notes": [
+  [
+   "史",
+   "Buku itu adalah Liber Abaci. Nama Fibonacci yang sebenarnya adalah Leonardo dari Pisa, dan ayahnya bertugas di Béjaïa, di Aljazair sekarang. Pada tahun 1299 serikat penukar uang di Firenze melarang angka Arab dalam buku kas karena takut diubah-ubah."
+  ],
+  [
+   "史",
+   "Buku tahun 1494 itu adalah Summa de arithmetica karya Luca Pacioli."
+  ]
+ ],
+ "src": [
+  "Fibonacci, Liber Abaci",
+  "Devlin, The Man of Numbers: Fibonacci’s Arithmetic Revolution (Manusia Angka: Revolusi Ilmu Hitung Fibonacci)"
+ ]
+}

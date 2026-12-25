@@ -1,0 +1,57 @@
+{
+ "id": "12-9",
+ "t": "Mesin yang Berbicara",
+ "one": "Manusia telah membuat mesin yang dapat menulis karangan dan menjawab pertanyaan. Mesin itu bukan manusia. Hal itu harus selalu diingat.",
+ "story": [
+  "Pada tahun 1950 Turing menulis satu makalah lagi. Kalimat pertamanya berbunyi: Saya mengusulkan untuk mempertimbangkan pertanyaan, “Dapatkah mesin berpikir?”",
+  "Ia memikirkan sebuah permainan. Anda duduk di sebuah ruangan dan bercakap-cakap dengan mengetik dengan seseorang atau sesuatu di ruangan lain. Anda tidak tahu apakah itu orang atau mesin. Kalau sesudah percakapan yang panjang Anda tetap tidak dapat membedakannya, bolehkah kita berkata bahwa mesin itu berpikir?",
+  "Komputer pada masa itu hanya dapat menambah, mengurangi, mengali, dan membagi. Pertanyaan itu terdengar seperti lelucon.",
+  "Enam tahun kemudian sekelompok ilmuwan mengadakan lokakarya musim panas dan memberi nama kepada bidang kajian ini: “kecerdasan buatan”. Mereka sangat penuh harapan dan mengira bahwa satu musim panas saja akan menghasilkan kemajuan besar.",
+  "Mereka menganggapnya terlalu sederhana. Ternyata jauh lebih sulit daripada yang mereka bayangkan. Selama beberapa dasawarsa bidang itu naik dan turun lebih dari sekali.",
+  "Mereka menemukan satu hal yang menarik. Hal-hal yang sangat sulit bagi manusia, seperti bermain catur atau menyelesaikan persamaan, cepat dipelajari mesin. Hal-hal yang sangat mudah bagi manusia, seperti mengenali kucing, mengerti lelucon, atau melipat pakaian, tidak dapat dipelajari mesin bagaimanapun dicoba.",
+  "Pada tahun 1997 sebuah komputer mengalahkan juara dunia catur. Pada tahun 2016 sebuah komputer mengalahkan seorang pemain papan atas dalam permainan Go. Go jauh lebih rumit daripada catur, dan banyak orang mengira hal itu masih puluhan tahun lagi.",
+  "Lalu seseorang memakai pendekatan baru. Mesin tidak lagi diajari aturan satu per satu. Mesin itu diberi hampir semua yang pernah ditulis manusia untuk dibaca, dan disuruh menebak berulang-ulang: Apa kata berikutnya? Kalau tebakannya salah, mesin itu disetel, lagi dan lagi, triliunan kali.",
+  "Tebakannya menjadi makin baik. Begitu baiknya sampai mesin itu dapat menulis karangan yang lancar, menerjemahkan, menulis program komputer, dan menjawab segala macam pertanyaan.",
+  "Pada akhir tahun 2022 mesin seperti itu dibuka untuk umum. Dalam dua bulan lebih dari seratus juta orang memakainya.",
+  "Orang yang bercakap-cakap dengannya sering lupa bahwa di ujung sana ada mesin. Permainan Turing hampir menjadi kenyataan.",
+  "Aplikasi yang sedang Anda baca ini pun ditulis dengan bantuan mesin seperti itu.",
+  "Jadi, apakah mesin itu berpikir? Apakah ia mengerti apa yang dikatakannya? Apakah ia mempunyai hati?",
+  "Orang-orang yang membuatnya sendiri masih memperdebatkan hal ini dan belum sampai pada jawaban yang disepakati.",
+  "Satu hal yang jelas. Mesin itu belajar dari kata-kata yang telah dituliskan manusia. Hikmat yang dapat diucapkannya adalah hikmat yang pernah diucapkan manusia. Dusta dan prasangka yang dapat diucapkannya juga hal-hal yang pernah diucapkan manusia. Ia seperti cermin raksasa, dan yang diperlihatkannya adalah diri kita sendiri."
+ ],
+ "world": "Mesin-mesin ini maju dengan sangat cepat. Mesin-mesin itu sudah menolong para dokter membaca hasil pemindaian, menolong para ilmuwan menemukan bentuk protein, menolong para penerjemah Alkitab menyiapkan draf pertama, dan menolong orang yang tidak dapat melihat untuk “membaca” apa yang ada di depan mereka. Mesin-mesin itu juga dipakai untuk membuat gambar dan suara yang dikira asli, dan untuk menulis surat-surat yang menipu. Banyak orang takut pekerjaan mereka akan direbut. Mesin-mesin itu memakai listrik dalam jumlah yang sangat besar. Pemerintah-pemerintah, perusahaan-perusahaan pembuat mesin itu, dan banyak orang yang bijak sedang membahas aturan apa yang perlu dibuat. Segala sesuatu berubah dengan cepat, dan belum ada yang pasti.",
+ "civ": "Kecerdasan buatan mungkin merupakan satu lagi perubahan yang sangat dalam, sesudah tulisan, percetakan, dan komputer. Kecerdasan buatan menyerahkan kepada mesin sesuatu yang dahulu hanya dapat dilakukan manusia: mengolah pengetahuan dengan sarana bahasa. Hal ini dapat mendatangkan manfaat besar. Tetapi hal ini juga menghadapkan kita pada beberapa pertanyaan lama dalam bentuk baru. Makin berkuasa suatu alat, makin banyak yang bergantung pada tangan siapa yang memegangnya dan untuk tujuan apa. Kalau orang menjadi terbiasa menanyakan segala sesuatu kepada mesin, masihkah mereka mau berpikir sendiri, mengerjakan pekerjaan yang sulit, dan saling bertanya? Pengetahuan dapat diserahkan kepada mesin untuk diingat. Hikmat dan kasih tidak dapat dikerjakan oleh mesin untuk kita.",
+ "god": "Alkitab berbicara dengan sangat jelas tentang “apakah manusia itu”. Allah menjadikan manusia menurut rupa-Nya sendiri dan mengembuskan napas kehidupan ke dalam lubang hidungnya. Manusia berpikir dan berbicara karena Allah yang menjadikan mereka adalah Allah yang berpikir dan berbicara. Tetapi martabat manusia tidak terletak pada seberapa pintar mereka. Seandainya martabat itu terletak pada kepintaran, begitu muncul mesin yang lebih pintar daripada manusia, manusia tidak akan bernilai lagi. Martabat manusia terletak pada kenyataan bahwa mereka dijadikan oleh Allah, dikasihi oleh Allah, dan bahwa bagi merekalah Anak Allah menyerahkan nyawa-Nya. Hal ini tidak dapat diambil alih oleh mesin, dan hal ini tidak akan berubah. Alkitab berkata: {{Gen 1:27}}",
+ "word": "Yakobus membedakan dua macam hikmat: {{Jas 3:17}} Hikmat yang datang dari atas pertama-tama murni, kemudian suka damai, lemah lembut, penuh belas kasihan. Ini adalah mutu kehidupan, bukan kemampuan menghitung. Kitab Amsal berkata bahwa takut akan TUHAN adalah permulaan hikmat.",
+ "light": "Mesin itu belajar dari kata-kata manusia, maka ia memperlihatkan seperti apa manusia itu. Hal itu mengarahkan pikiran kita kepada diri sendiri: Hal-hal yang kubaca dan kudengar setiap hari sedang menjadikan aku seperti apa? Mesin itu memudahkan banyak hal, maka kita harus berjaga-jaga supaya tidak menjadi malas. Membaca Alkitab, berdoa, merenung, dan saling memperhatikan adalah hal-hal yang lambat, dan tidak ada yang dapat mengerjakannya untuk kita. Bersandar pada Roh Kudus dari dalam hati adalah sesuatu yang tidak dapat dilakukan mesin menggantikan kita. Roh Kudus tinggal di dalam hati, bukan di dalam mesin. Mesin itu boleh dipakai untuk mencari keterangan dan menata pikiran kita, seperti kita memakai kamus atau buku tafsiran. Apa yang dikatakannya harus diuji; mesin itu bisa salah. Alkitab adalah patokanku, Roh Kudus adalah penuntunku, Yesus adalah teladanku. Tidak ada hal lain yang dapat ditaruh menggantikan ketiganya.",
+ "practice": "Hari ini, ketika Anda mempunyai pertanyaan yang ingin Anda tanyakan kepada mesin, pikirkanlah dahulu sendiri, lalu tanyakan kepada seorang saudara atau saudari seiman, dan baru sesudah itu carilah jawabannya. Perhatikan apa beda ketiganya.",
+ "ask": "Hal-hal apa yang tidak boleh sekali-kali kuserahkan kepada orang mana pun atau mesin mana pun untuk dikerjakan menggantikan aku?",
+ "discuss": [
+  "Kalau martabat manusia tidak terletak pada kepintaran, pada apakah letaknya?",
+  "Mesin itu belajar dari kata-kata manusia dan seperti cermin. Apa yang diperlihatkan cermin ini?",
+  "Dalam hidup beriman, dalam hal-hal apa suatu alat boleh menolong, dan hal-hal apa yang harus kita kerjakan sendiri?"
+ ],
+ "pray": "Tuhan, Engkau menjadikan aku menurut rupa-Mu sendiri dan memberikan Roh Kudus untuk tinggal di dalam hatiku. Berilah aku hikmat yang datang dari atas, supaya aku memakai alat-alat dengan baik dan tidak bersandar padanya, dan supaya aku sendiri datang ke hadapan-Mu dan aku sendiri mengasihi orang lain.",
+ "notes": [
+  [
+   "史",
+   "Makalah Turing, “Computing Machinery and Intelligence” (Mesin Hitung dan Kecerdasan), diterbitkan dalam jurnal Mind pada tahun 1950. Istilah “kecerdasan buatan” berasal dari lokakarya Dartmouth tahun 1956. Pertandingan tahun 1997 adalah Deep Blue melawan Garry Kasparov, dan pertandingan tahun 2016 adalah AlphaGo melawan Lee Sedol."
+  ],
+  [
+   "思",
+   "Apakah mesin-mesin ini “berpikir” atau “mengerti”, dan apakah mereka mempunyai pengalaman batin dalam bentuk apa pun, adalah hal yang dipandang berbeda-beda oleh mereka yang menelitinya. Aplikasi ini tidak menarik kesimpulan. Kisah ini memberikan uraian yang sangat disederhanakan tentang cara mesin-mesin itu dilatih."
+  ],
+  [
+   "思",
+   "Kisah ini menyangkut pokok yang masih berubah dengan cepat, dan beberapa tahun lagi mungkin harus ditulis ulang. Di sini kami hanya berpegang pada apa yang dikatakan Alkitab dengan jelas: manusia dijadikan menurut gambar Allah, dan nilainya tidak terletak pada kemampuan; alat-alat harus diuji dan dipakai dengan baik dan tidak boleh dijadikan sandaran."
+  ],
+  [
+   "思",
+   "Naskah aplikasi ini ditulis dengan bantuan kecerdasan buatan, dan edisi bahasa Indonesia ini diterjemahkan dengan cara yang sama. Bagian-bagian Kitab Suci diambil oleh program dari Alkitab Yang Terbuka (AYT). Kalau ada kesalahan dalam isinya, koreksi sangat kami harapkan."
+  ]
+ ],
+ "src": [
+  "Turing, “Computing Machinery and Intelligence” (1950)",
+  "Genesis 1–2; James 3:13-18"
+ ]
+}

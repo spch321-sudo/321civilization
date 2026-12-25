@@ -1,0 +1,32 @@
+{
+ "id": "3-12",
+ "t": "Nol dan Satu",
+ "one": "Anak seorang tukang sepatu menuliskan “benar” dan “salah” sebagai persamaan. Komputer masa kini bekerja dengan persamaan itu.",
+ "when": "1854; 1937",
+ "where": "Cork di Irlandia; Amerika Serikat",
+ "who": "Boole, Shannon",
+ "need": "Sejak Aristoteles, “penalaran” adalah urusan para filsuf dan dikerjakan dengan kata-kata. Mungkinkah penalaran manusia juga dituliskan dengan lambang, dan dikerjakan seperti hitungan?",
+ "break": "George Boole adalah anak seorang tukang sepatu Inggris. Keluarganya miskin, ia tidak pernah kuliah di universitas, dan ia belajar matematika sendiri. Pada tahun 1854 ia menerbitkan sebuah buku yang di dalamnya, dengan hanya dua nilai, satu untuk “benar” dan nol untuk “salah”, serta tiga operasi, “dan”, “atau”, dan “bukan”, logika dituliskan sebagai aljabar. Waktu itu tidak seorang pun tahu apa gunanya. Lebih dari delapan puluh tahun kemudian Claude Shannon, mahasiswa pascasarjana Amerika berumur dua puluh satu tahun, mendapati bahwa “hidup” dan “mati” pada rangkaian listrik tepat sama dengan satu dan nol milik Boole. Operasi logika dapat dikerjakan dengan sakelar.",
+ "bless": "Setiap komputer dan setiap ponsel sekarang berisi miliaran sakelar mungil yang mengerjakan operasi-operasi Boole. Kata-kata, gambar, dan suara, juga bagian yang sedang Anda baca sekarang ini, semuanya telah diubah menjadi nol dan satu.",
+ "shadow": "Begitu segala sesuatu diubah menjadi angka, semuanya dapat disalin, dikirim, dan dianalisis tanpa batas. Perkataan, gerak-gerik, dan selera manusia pun telah menjadi data. Dan dalam pengubahan menjadi nol dan satu itu ada hal-hal yang tidak dapat diubah.",
+ "kingdom": "Seratus lima puluh tahun sebelum Boole, Leibniz sudah memikirkan cara berhitung dengan nol dan satu. Ia berkata bahwa hal itu mengingatkannya pada penciptaan: segala sesuatu dijadikan oleh “Yang Satu”, yaitu Allah, dari “nol”, yaitu ketiadaan. Itu asosiasi pikiran seorang yang percaya. Cara berbicara yang diajarkan Tuhan Yesus kepada murid-murid-Nya juga sangat sederhana: {{Matt 5:37}}",
+ "steward": "Dalam apa yang saya katakan hari ini, biarlah ya tetap ya dan tidak tetap tidak, tanpa menambah-nambah dan tanpa mengaburkan apa pun.",
+ "notes": [
+  [
+   "史",
+   "Buku Boole adalah An Investigation of the Laws of Thought (Penyelidikan tentang Hukum-hukum Pikiran). Ia menjadi profesor di Queen’s College, Cork, sejak 1849 dan meninggal pada tahun 1864. Tesis magister Shannon berjudul “A Symbolic Analysis of Relay and Switching Circuits” (Analisis Simbolik atas Rangkaian Relai dan Sakelar)."
+  ],
+  [
+   "史",
+   "Leibniz menjelaskan kemiripan antara bilangan biner dan penciptaan dalam sepucuk surat kepada Adipati Rudolph pada tahun 1697 dan menerbitkan sebuah makalah pada tahun 1703."
+  ],
+  [
+   "思",
+   "Boole sangat saleh, tetapi imannya condong kepada Unitarianisme dan tidak sejalan dengan iman ortodoks akan Tritunggal."
+  ]
+ ],
+ "src": [
+  "Boole, An Investigation of the Laws of Thought (Penyelidikan tentang Hukum-hukum Pikiran)",
+  "MacHale, George Boole: His Life and Work (George Boole: Hidup dan Karyanya)"
+ ]
+}

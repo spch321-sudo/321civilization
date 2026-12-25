@@ -1,0 +1,210 @@
+# Judul dan catatan bahasa Indonesia untuk src/events.txt, dengan urutan baris yang sama. Format: judul|catatan
+Allah menciptakan langit dan bumi|Akar segala peradaban adalah Sang Pencipta yang berhikmat dan mengasihi keteraturan.
+Manusia dipercaya mengelola bumi|Manusia diciptakan menurut gambar Allah dan diperintahkan untuk “menguasai” bumi. Di sinilah peradaban bermula.
+Hari ketujuh, hari perhentian|Minggu yang tujuh hari lamanya berasal dari sini.
+Kejatuhan dan janji|Manusia ingin memerintah dirinya sendiri dan terpisah dari Allah; namun Allah berjanji bahwa keturunan perempuan itu akan datang.
+Bertani dan beternak|Kain menggarap tanah; Habel menggembalakan domba.
+Kota, musik, perunggu, dan besi|Keturunan Kain membangun kota, membuat kecapi dan seruling, serta menempa perkakas dari perunggu dan besi. Orang yang meninggalkan Allah pun masih memiliki karunia pemberian Allah.
+Henokh, yang berjalan dengan Allah|Di tengah bunyi “lalu ia mati” yang terus berulang, ada satu orang yang melewati kematian.
+Nuh membangun bahtera|Di dalam penghakiman, Allah tetap memelihara anugerah; bahtera itu juga karya teknik besar yang pertama dalam Alkitab.
+Perjanjian pelangi|Musim tidak akan berhenti dan nyawa manusia berharga; karena itulah peradaban dapat ada.
+Menara Babel|Manusia memakai batu bata dan ter untuk membangun menara dan membuat nama bagi diri mereka.
+Allah mencerai-beraikan bangsa-bangsa|Allah mengacaukan bahasa mereka dan mencerai-beraikan mereka; Dia akan memilih satu orang dan melalui dia memberkati semua kaum.
+Roda tembikar dan roda kereta|Di Mesopotamia roda mula-mula dipakai untuk membuat periuk, dan kemudian dipasang pada kereta.
+Orang Sumeria menciptakan tulisan|Tulisan yang paling awal dipakai untuk mencatat perhitungan dagang.
+Orang Mesir membuat papirus|
+Piramida Agung Giza|Makam seorang firaun setinggi kira-kira 146 meter, bangunan tertinggi di dunia selama 3.800 tahun.
+Kota-kota di Lembah Indus|Mohenjo-daro memiliki jalan-jalan yang lurus dan saluran pembuangan air.
+Kitab Hukum Ur-Nammu|Kitab hukum tertulis tertua yang diketahui sampai sekarang.
+Panggilan Abraham|Allah menyuruhnya meninggalkan tempat yang paling maju pada zamannya dan berjanji bahwa melalui dia semua kaum akan diberkati. Tahunnya dihitung dengan beberapa cara yang berbeda.
+Perjanjian Allah dengan Abraham|Ia percaya kepada TUHAN, dan hal itu diperhitungkan kepadanya sebagai kebenaran.
+Abraham membeli Gua Makhpela|Yang pernah ia miliki di tanah perjanjian hanyalah sebidang tanah pekuburan.
+Ishak merelakan sumur-sumurnya|
+Surat-surat tanah liat para pedagang Asyur|Salah satu arsip dagang yang paling awal di dunia.
+Yakub bermimpi melihat sebuah tangga|
+Yusuf dijual ke Mesir|
+Yusuf memerintah Mesir|Melalui seorang yang pernah dijual, dan melalui rencana penyimpanan gandum, Allah menyelamatkan banyak nyawa.
+Pesan Yusuf tentang tulang-tulangnya|
+Abjad yang paling awal|
+Lempeng matematika Babel|Mereka berhitung dengan kelipatan enam puluh; satu jam kita yang enam puluh menit berasal dari mereka.
+Kitab Hukum Hammurabi|Raja Babel menyuruh orang memahat lebih dari 280 hukum pada sebuah tugu batu.
+Papirus bedah dari Mesir|Cara mengobati empat puluh delapan macam luka.
+Keluaran dari Mesir|Allah membawa umat-Nya keluar dari tanah perbudakan. Pandangan lain menempatkannya sekitar 1260 SM.
+Hukum Taurat diberikan di Sinai|Allah sendiri berfirman, dan menuliskan firman-Nya pada loh-loh batu.
+Kemah Suci dan Bezaleel sang pengrajin|Allah memenuhi seorang pengrajin dengan Roh-Nya. Keterampilan pun adalah karunia Roh Kudus.
+Kereta perang Kerajaan Baru Mesir|Kereta ringan yang ditarik dua ekor kuda adalah senjata yang paling ditakuti pada zamannya.
+Para pembuat batu bata pada lukisan dinding Mesir|
+Menyeberangi Laut Merah|
+Hukum tentang ketahiran dan pengasingan orang sakit|
+Musa menyuruh umat menuliskan firman Allah pada tiang pintu rumah mereka|
+Israel memasuki Kanaan|
+Tulang ramalan Dinasti Shang|Diukir pada tempurung kura-kura dan tulang lembu: sistem tulisan Tionghoa yang lengkap dan paling awal yang kita miliki.
+Zaman Besi dimulai|Di seluruh Timur Dekat orang belajar mengolah besi; perkakas dan senjata sama-sama berubah.
+Rut tiba di Betlehem|Seorang perempuan asing masuk ke dalam garis keturunan Mesias.
+Abjad Fenisia terbentuk|Dua puluh dua huruf, dibawa ke mana-mana oleh kapal-kapal dagang.
+Umat meminta seorang raja|“Sama seperti semua bangsa lainnya.”
+Daud menjadi raja|Allah berjanji bahwa keturunannya akan memerintah untuk selama-lamanya.
+Tata upacara dan musik Zhou Barat|Dinasti Zhou memakai upacara dan musik untuk menertibkan negeri.
+Salomo membangun Bait Allah|Para pengrajin dari Tirus dan kayu aras dari Lebanon dipakai untuk membangun rumah Allah.
+Amsal-amsal Salomo|Takut akan TUHAN adalah permulaan pengetahuan.
+Elia di Gunung Karmel|
+Yunus pergi ke Niniwe|
+Perpustakaan Asyurbanipal|Lebih dari tiga puluh ribu lempeng tanah liat.
+Kitab Taurat ditemukan di Bait Allah|
+Orang Yunani memakai abjad|Mereka menambahkan huruf hidup, dan syair-syair kepahlawanan Homeros pun dapat dituliskan.
+Olimpiade kuno yang pertama|Ini tahun menurut tradisi.
+Yesaya menubuatkan Mesias|
+Terowongan Hizkia|Dipahat menembus batu sepanjang lebih dari lima ratus meter untuk mengalirkan air dari mata air ke dalam Yerusalem.
+Uang logam yang paling awal|Orang Lidia di Asia Kecil mencetak uang logam dari campuran emas dan perak.
+Yerusalem jatuh dan Bait Allah dihancurkan|Umat diangkut ke Babel.
+Daniel dididik di Babel|
+Solon memberi Atena hukum-hukumnya|Ia mengakhiri perbudakan karena utang.
+Thales dan awal filsafat Yunani|Menurut tradisi, ia meramalkan gerhana matahari.
+Konfusius lahir|
+Titah Koresh: orang Yahudi pulang|
+Bait Allah yang kedua selesai dibangun|
+Ezra mengajarkan Hukum Taurat|
+Hippokrates dan ilmu pengobatan|Ia mengajar para tabib untuk mengamati orang sakit dan tidak mempersalahkan roh-roh sebagai penyebab penyakit.
+Kematian Sokrates|
+Penaklukan Aleksander menyebarkan bahasa Yunani umum|
+Jalan raya Romawi yang pertama|Jalan Appia.
+Elemen karya Euklides|
+Perpustakaan Aleksandria|
+Septuaginta|Untuk pertama kalinya Alkitab diterjemahkan ke dalam bahasa lain.
+Eratosthenes mengukur bumi|Dengan memakai bayangan matahari di dua kota, hasilnya sangat mendekati ukuran yang sebenarnya.
+Qin menyeragamkan tulisan, timbangan, dan takaran|
+Perkamen dari Pergamus|
+Kaum Makabe menahirkan Bait Allah|
+Zhang Qian membuka jalan ke Barat|Jalur Sutra menghubungkan Timur dan Barat.
+Kaisar Julius memperbarui penanggalan|Satu tahun 365 hari, dengan tahun kabisat setiap tahun keempat.
+Agustus dan kedamaian Romawi|Jalan, bahasa, dan kedamaian, semuanya sudah siap.
+Yesus lahir di Betlehem|Ketika hari penggenapan tiba, Allah mengutus Anak-Nya.
+Yesus memulai pelayanan-Nya|Sebelum itu Ia bekerja sebagai tukang kayu di Nazaret.
+Yesus disalibkan|
+Yesus bangkit dari antara orang mati|
+Roh Kudus turun pada hari Pentakosta|Gereja lahir.
+Paulus membawa Injil masuk ke Eropa|
+Paulus menulis surat kepada jemaat di Roma|
+Kebakaran besar di Roma|Nero menimpakan kesalahan kepada orang Kristen.
+Bait Allah di Yerusalem dihancurkan|
+Koloseum dibuka|Dapat menampung lima puluh ribu orang.
+Yohanes menulis kitab Wahyu di Patmos|
+Kodeks muncul|
+Cai Lun menyempurnakan pembuatan kertas|
+Pantheon di Roma|Kubah beton raksasa dengan garis tengah empat puluh tiga meter, yang masih berdiri sampai sekarang.
+Almagest karya Ptolemaios|Sistemnya yang menempatkan bumi di pusat dipakai selama seribu empat ratus tahun.
+Galenus mengobati orang dan menulis|
+Kasih pada masa wabah|
+Penganiayaan besar di bawah Diokletianus|
+Maklumat Milan|Setiap orang boleh beribadah dengan bebas.
+Karel Agung memerintahkan agar setiap biara membuka sekolah|
+Hari Minggu menjadi hari perhentian|
+Konsili Nicea|Gereja mengaku bahwa Yesus Kristus sehakikat dengan Bapa.
+Basilius menampung orang sakit|Bangunan-bangunannya di luar kota Kaisarea dipandang banyak orang sebagai awal mula rumah sakit.
+Konsili Kartago mendaftarkan dua puluh tujuh kitab Perjanjian Baru|
+Hieronimus menyelesaikan Alkitab bahasa Latin|
+Agustinus menyelesaikan Kota Allah|Setelah Roma jatuh, ia berkata bahwa ada sebuah kota yang tidak akan jatuh.
+Dionisius mulai menghitung tahun “pada tahun Tuhan”|
+Benediktus mendirikan biaranya|Berdoa dan bekerja.
+Kitab Hukum Yustinianus|
+Hagia Sophia selesai dibangun|
+Ruang penyalinan naskah di biara|
+Seorang ahli matematika India menuliskan aturan tentang nol|Brahmagupta memperlakukan nol sebagai bilangan yang dapat dipakai untuk berhitung.
+Gereja Timur tiba di Chang’an|Sejauh yang kita ketahui, inilah pertama kalinya Injil masuk ke Tiongkok.
+Aljabar karya Al-Khwarizmi|Kata “aljabar” dan “algoritma” sama-sama berasal dari dia.
+Kirilus membuat abjad bagi bangsa Slavia|
+Buku cetak bertanggal yang paling awal|
+Notasi garis paranada karya Guido|Sejak saat itu musik dapat dituliskan dengan tepat.
+Bi Sheng menciptakan huruf cetak lepas|
+Timur dan Barat berpisah|
+Universitas Bologna|Universitas tertua di Eropa; ini tahun menurut tradisi.
+Menara jam astronomi Su Song|
+Kompas dipakai di laut|Tercatat pada masa Dinasti Song.
+Pembangunan Notre-Dame di Paris dimulai|
+Waldo membawa Alkitab kepada orang banyak|
+Kitab Perhitungan karya Fibonacci|Angka Arab masuk ke Eropa.
+Fransiskus dan saudara-saudara kecilnya|
+Magna Carta|Raja pun harus menaati hukum.
+Penanggalan Guo Shoujing|
+Jam mekanis dan kacamata|Keduanya muncul di Eropa pada akhir abad ke-13.
+Maut Hitam tiba di Eropa|Kira-kira sepertiga penduduk meninggal dalam tiga tahun.
+Perintah karantina yang pertama|
+Alkitab bahasa Inggris Wycliffe|
+Hus mati syahid|
+Gutenberg mencetak Alkitab|
+Kolumbus menyeberangi Samudra Atlantik|
+Montesinos berkhotbah membela orang Indian|“Bukankah mereka manusia?”
+Erasmus mencetak Perjanjian Baru bahasa Yunani|
+Sembilan Puluh Lima Dalil Luther|
+Perjanjian Baru bahasa Jerman karya Luther terbit|
+Perjanjian Baru bahasa Inggris karya Tyndale|
+Calvin datang ke Jenewa|
+Kopernikus, Tentang Peredaran Benda-Benda Langit|
+Vesalius, Tentang Susunan Tubuh Manusia|
+Penanggalan Gregorian|Hari sesudah 4 Oktober adalah 15 Oktober.
+Matteo Ricci masuk ke Tiongkok|
+Elemen karya Euklides diterjemahkan ke dalam bahasa Tionghoa|Ricci mendiktekan; Xu Guangqi menuliskannya.
+Kepler menemukan bahwa planet bergerak dalam lintasan elips|
+Galileo mengarahkan teleskop ke langit|
+Alkitab King James|
+Harvey menjelaskan peredaran darah|
+Roger Williams menulis untuk membela kebebasan hati nurani|
+Malam “api” Pascal|
+Leeuwenhoek melihat mikroba|
+Spener dan Pietisme|
+Principia karya Newton|
+Watts menerbitkan Himne dan Nyanyian Rohani|
+Mesin uap Newcomen|
+Inokulasi dicoba di Boston|Cara itu diajarkan oleh seorang budak dari Afrika.
+Kebangunan rohani di Herrnhut|Persaudaraan Moravia memulai doa berjaga yang berlangsung selama seratus tahun.
+Pasion Santo Matius karya Bach dipentaskan untuk pertama kali|
+Hati Wesley dihangatkan secara ajaib|
+Handel menulis Messiah|
+Jam laut Harrison lulus ujian|
+Watt menyempurnakan mesin uap|
+Raikes memulai sekolah Minggu|
+William Carey dan awal misi modern|
+Jenner mencoba vaksinasi cacar sapi|
+Jalur perakitan Ford|
+Robert Morrison tiba di Kanton|
+Inggris menghapus perdagangan budak|Wilberforce dan kawan-kawannya telah berjuang selama dua puluh tahun.
+Jalur kereta api umum yang pertama dibuka|
+Faraday menemukan induksi elektromagnetik|
+Parlemen memutuskan untuk menghapus perbudakan|Wilberforce meninggal tiga hari kemudian.
+Inggris melarang anak-anak bekerja di bawah tanah|
+Telegram jarak jauh yang pertama|“Apa yang telah Allah lakukan!”
+Pembiusan dengan eter diperagakan di depan umum untuk pertama kali|
+Nightingale tiba di rumah sakit perang|
+Asal Usul Spesies karya Darwin terbit|
+Pasteur membuktikan bahwa mikroba menyebabkan penyakit|
+Konvensi Jenewa ditandatangani|Untuk melindungi orang-orang yang terluka di medan perang.
+Mendel membacakan makalahnya tentang kacang kapri|
+Hudson Taylor mendirikan China Inland Mission|
+Lister menerbitkan cara antiseptiknya|
+Mendeleev menyusun tabel periodik|
+Fisk Jubilee Singers berangkat|Mereka menyanyikan lagu-lagu rohani kaum budak bagi dunia.
+Mackay tiba di Tamsui|
+Bell mematenkan telepon|
+Lampu listrik Edison|
+Wright bersaudara terbang|
+Konferensi Misi Edinburgh|
+Alkitab Chinese Union Version terbit|
+Fleming menemukan penisilin|
+Pekerjaan penerjemahan Alkitab Wycliffe dimulai|
+Bom atom|Untuk pertama kalinya manusia memegang kuasa yang cukup untuk memusnahkan dirinya sendiri.
+Komputer elektronik serbaguna yang pertama diperkenalkan|
+Gulungan Laut Mati ditemukan|
+Deklarasi Universal Hak Asasi Manusia disahkan|
+Heliks ganda DNA ditemukan|
+Kapal peti kemas yang pertama berlayar|
+Gandum kerdil tiba di India dan Pakistan|Kelaparan besar yang telah diramalkan itu tidak terjadi.
+Apollo 8 mengelilingi bulan|Pada malam Natal para astronaut membacakan Kejadian 1 bagi seluruh bumi.
+Manusia mendarat di bulan; komputer dihubungkan dalam satu jaringan|
+Kongres Lausanne untuk Penginjilan Dunia|
+Dunia menyatakan cacar telah diberantas|
+World Wide Web|
+Genom manusia selesai diurutkan seluruhnya|
+Ponsel pintar menjadi barang umum|
+Kecerdasan buatan memasuki kehidupan sehari-hari|
+Alkitab lengkap dalam hampir delapan ratus bahasa|
+Tuhan akan datang kembali|Pemerintahan dunia telah menjadi pemerintahan Tuhan kita dan Dia Yang Diurapi-Nya.

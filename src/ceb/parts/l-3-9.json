@@ -1,0 +1,28 @@
+{
+ "id": "3-9",
+ "t": "Ang Aritmetika sa Negosyante",
+ "one": "Ang anak sa usa ka opisyal sa aduwana ang nagdala ug napulo ka digit pauli sa Europe.",
+ "when": "1202",
+ "where": "Pisa, Italy",
+ "who": "Fibonacci",
+ "need": "Sa ikanapulog-duha nga siglo ang mga siyudad-estado sa Italy nadato tungod sa patigayon sa dagat. Ang mga negosyante kinahanglang mag-ilis sa mga sensilyo sa daghang nasod, mokuwenta sa tubo ug mobahin sa ginansiya. Migamit gihapon sila sa mga numerong Romano ug sa counting board, nga hinay ug walay mabiling talaan sa pagkuwenta nga masusi.",
+ "break": "May usa ka batang lalaki sa Pisa kansang amahan nagdumala sa aduwana alang sa mga negosyanteng taga-Pisa sa usa ka pantalan sa Amihanang Africa. Didto nakat-onan niya gikan sa usa ka lokal nga magtutudlo “ang siyam ka numero sa mga taga-India” ug ang zero. Human siya mopauli, mibiyahe siya libot sa Mediteranyo aron mokonsulta sa mga hanas sa matag dapit. Niadtong 1202 nahuman niya ang usa ka baga nga basahon nga nagtudlo kon unsaon paghimo ang matag kalkulasyon sa patigayon pinaagi niining napulo ka digit.",
+ "bless": "Nakita dayon sa mga negosyante ang mga bintaha niini. Sulod sa duha o tulo ka gatos ka tuig ang mga siyudad sa Italy nakaabli ug daghang “tunghaan sa aritmetika” alang sa mga anak nga lalaki sa mga negosyante. Ang double-entry bookkeeping, mga bangko, insurance ug mga bill of exchange mitubo tanan gikan dinhi. Niadtong 1494 migula ang unang inimprentang basahon bahin sa double-entry bookkeeping, ug ang tagsulat niini usa ka prayleng Franciscano.",
+ "shadow": "Kadtong makamaong mokuwenta sa eksakto makamao usab nga maibog sa maabtik nga paagi. Sa samang panahon ang pagpautang nga taas ug tubo nahimong dakong problema sa katilingban sa Europe. Midaghan ang bahandi, ug ang mga kasingkasing mipalayo sa Dios. Sa ingon niini nga siyudad gihukas ni Francisco, ang anak sa negosyante ug panapton, ang iyang maanindot nga mga bisti.",
+ "kingdom": "Ang paglista sa mga kuwenta mao ang pagbutang sa pagsulod ug paggawas sa salapi diha sa kahayag. Ang Panultihon nag-ingon: {{Prov 16:11}} Ang tin-aw nga mga kuwenta katungdanan sa usa ka piniyalan. Ang Ginoong Jesus miingon nga siya nga matinud-anon sa gagmay nga mga butang, matinud-anon usab sa mga dagkong butang.",
+ "steward": "Isulat ang kita ug gasto niining bulana ug tan-awa kini atubangan sa Ginoo: Asa man naadto ang akong kuwarta?",
+ "notes": [
+  [
+   "史",
+   "Ang basahon mao ang Liber Abaci. Ang tinuod nga ngalan ni Fibonacci mao si Leonardo sa Pisa, ug ang iyang amahan nadestino sa Béjaïa sa Algeria karon. Niadtong 1299 ang gremyo sa mga tig-ilis ug salapi sa Florence nagdili sa mga numerong Arabiko sa mga libro sa kuwenta kay nahadlok nga usbon kini."
+  ],
+  [
+   "史",
+   "Ang basahon sa 1494 mao ang Summa de arithmetica ni Luca Pacioli."
+  ]
+ ],
+ "src": [
+  "Fibonacci, Liber Abaci",
+  "Devlin, The Man of Numbers: Fibonacci’s Arithmetic Revolution"
+ ]
+}

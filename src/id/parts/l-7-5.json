@@ -1,0 +1,28 @@
+{
+ "id": "7-5",
+ "t": "Mesin Uap",
+ "one": "Untuk pertama kalinya, tanpa otot dan tanpa angin atau air, manusia menarik tenaga dari setumpuk batu bara.",
+ "when": "1712; 1769",
+ "where": "Britania",
+ "who": "Newcomen, Watt",
+ "need": "Pohon-pohon di Britania hampir habis ditebang, dan orang beralih membakar batu bara. Lubang-lubang tambang makin lama makin dalam, dan makin banyak air merembes di dasarnya. Pompa yang digerakkan kuda bekerja siang malam dan tetap tidak sanggup mengimbanginya. Kalau airnya tidak dapat dipompa keluar, batu baranya tidak dapat digali.",
+ "break": "Pada tahun 1712 Thomas Newcomen, seorang pedagang barang besi dan pengkhotbah awam Baptis, membuat pompa uap pertama yang dapat dipakai. Uap dimasukkan ke dalam sebuah silinder, lalu air dingin disemprotkan ke dalamnya untuk mengembunkan uap itu. Terbentuklah ruang hampa di dalam silinder, dan udara di luar menekan torak ke bawah. Mesin itu menghabiskan sangat banyak batu bara. Lima puluh tahun kemudian James Watt, pembuat alat-alat untuk Universitas Glasgow, diminta memperbaiki sebuah model mesin semacam itu. Ia melihat di mana letak kelemahannya: silinder itu didinginkan dan dipanaskan berganti-ganti, dan panasnya terbuang semua. Ia menambahkan sebuah bejana terpisah untuk pengembunan, sehingga silinder itu tetap panas sepanjang waktu. Batu bara yang dipakai berkurang tiga perempat. Kemudian ia membuat mesin itu dapat memutar roda.",
+ "bless": "Sejak itu tenaga dapat dibawa ke mana saja, sebanyak yang diinginkan. Tambang, pabrik tekstil, pabrik besi, kereta api, dan kapal uap semuanya memakainya. Untuk pertama kalinya produksi manusia lepas dari batas-batas tenaga manusia, tenaga hewan, angin, dan air. Mitra usaha Watt berkata kepada seorang tamu: Di sini, Tuan, saya menjual apa yang diinginkan seluruh dunia: tenaga.",
+ "shadow": "Mesin tidak mengenal lelah, sehingga orang yang menjaganya pun tidak diizinkan merasa lelah. Di pabrik-pabrik satu hari kerja lamanya empat belas atau enam belas jam, sama saja bagi laki-laki, perempuan, dan anak-anak. Kota-kota diselimuti asap batu bara. Batu bara yang dibakar selama dua ratus tahun lebih telah mengubah atmosfer seluruh bumi.",
+ "kingdom": "Sekarang manusia mempunyai kuasa yang belum pernah dikenal sebelumnya. Firman Alkitab berbunyi: {{Ps 62:11}} Kuasa itu titipan. Allah sendiri bekerja selama enam hari dan pada hari ketujuh berhenti dari pekerjaan-Nya, dan Dia memerintahkan supaya manusia, hewan, dan para hamba beristirahat juga. Mesin tidak memerlukan Sabat. Tetapi manusia bukan mesin.",
+ "steward": "“Kuasa” di tangan saya, yaitu kedudukan, uang, pengaruh: milik siapakah itu? Hari ini pakailah untuk menopang satu orang yang lemah. Dan pada hari Tuhan ini, matikanlah mesin-mesin.",
+ "notes": [
+  [
+   "史",
+   "Watt memikirkan kondensor terpisah itu pada tahun 1765, mematenkannya pada tahun 1769, dan pada tahun 1776, bermitra dengan Matthew Boulton, membuat mesin-mesin pertama untuk dijual. Kata-kata Boulton diucapkan kepada James Boswell, yang berkunjung pada tahun 1776."
+  ],
+  [
+   "史",
+   "Watt sendiri berkata bahwa gagasan itu datang kepadanya ketika ia berjalan-jalan pada suatu hari Minggu sore."
+  ]
+ ],
+ "src": [
+  "Boswell, The Life of Samuel Johnson",
+  "Rolt dan Allen, The Steam Engine of Thomas Newcomen"
+ ]
+}

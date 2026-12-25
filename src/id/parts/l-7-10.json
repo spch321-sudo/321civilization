@@ -1,0 +1,28 @@
+{
+ "id": "7-10",
+ "t": "Tenaga Nuklir",
+ "one": "Orang-orang yang telah membuat bom itu berkata bahwa tenaga ini harus dipakai untuk tujuan damai. Ternyata tidak sesederhana yang mereka kira.",
+ "when": "1942; 1954",
+ "where": "Chicago, Amerika Serikat; Obninsk, Uni Soviet",
+ "who": "Fermi dan para insinyur dari banyak negara",
+ "need": "Setelah bom-bom atom itu, banyak ilmuwan merasa gelisah di dalam hati. Mungkinkah tenaga sebesar itu hanya dipakai untuk menghancurkan? Batu bara dan minyak suatu hari akan habis, dan asap batu bara di kota-kota membuat orang sakit.",
+ "break": "Pada bulan Desember 1942, di bawah tribun sebuah lapangan olahraga di Universitas Chicago, Enrico Fermi dan timnya menyusun balok-balok grafit dan bongkah-bongkah uranium menjadi sebuah “tumpukan”. Mereka menarik keluar batang-batang kendali sedikit demi sedikit, dan angka pada alat-alat ukur terus naik: untuk pertama kalinya pembelahan inti atom berlangsung terus dengan sendirinya di bawah kendali manusia. Setelah perang, panas dari reaksi ini dipakai untuk mendidihkan air, dan uapnya memutar turbin untuk membangkitkan listrik. Pada tahun 1954 sebuah pembangkit listrik tenaga nuklir kecil di Uni Soviet untuk pertama kalinya menyalurkan listrik ke jaringan.",
+ "bless": "Sepotong kecil bahan bakar memberi listrik sebanyak beberapa ribu ton batu bara, dan tanpa asap. Kira-kira sepersepuluh listrik dunia saat ini berasal dari tenaga nuklir. Isotop radioaktif dipakai di rumah sakit untuk diagnosis dan pengobatan.",
+ "shadow": "Pada mulanya ada yang berkata bahwa listrik suatu hari akan begitu murah sehingga tidak perlu diukur dengan meteran. Hal itu tidak menjadi kenyataan. Kecelakaan di Chernobyl pada tahun 1986 dan di Fukushima pada tahun 2011 mengusir ratusan ribu orang dari rumah mereka. Bahan bakar bekas harus disimpan terasing selama puluhan ribu tahun, dan sampai hari ini belum ada cara membuangnya yang memuaskan semua orang. Teknologi yang dapat membangkitkan listrik dan teknologi yang dapat membuat bom letaknya sangat berdekatan.",
+ "kingdom": "Apa yang dikira manusia sudah sepenuhnya dikuasainya sering kali ternyata tidak demikian. Tentang para pembangun Babel yang sedang bekerja, Alkitab mencatat perkataan TUHAN: {{Gen 11:6|Lihat! Mereka ini adalah satu bangsa dan mereka memakai bahasa yang sama, dan ini baru awal dari yang dapat mereka lakukan. Mulai sekarang, segala yang mereka rencanakan untuk dilakukan, tidak ada yang tidak terlaksana.}} Kemampuan manusia itu nyata, dan keterbatasan manusia juga nyata. Kata-kata Paulus sangat tepat: {{1 Cor 10:23}}",
+ "steward": "Di tangan saya ada sesuatu yang “bisa dilakukan”. Hari ini bertanyalah dahulu: Apakah hal itu membangun orang?",
+ "notes": [
+  [
+   "史",
+   "Chicago Pile-1 mencapai keadaan kritis pada tanggal 2 Desember 1942. Pembangkit listrik Obninsk disambungkan ke jaringan pada bulan Juni 1954. “Terlalu murah untuk diukur dengan meteran” diucapkan pada tahun 1954 oleh Lewis Strauss, ketua Komisi Tenaga Atom Amerika Serikat."
+  ],
+  [
+   "思",
+   "Apakah tenaga nuklir patut dikembangkan dipandang secara berbeda oleh bangsa dan orang yang berbeda. Aplikasi ini hanya menuturkan fakta dan tidak memberi komentar."
+  ]
+ ],
+ "src": [
+  "Rhodes, The Making of the Atomic Bomb",
+  "Higginbotham, Midnight in Chernobyl"
+ ]
+}

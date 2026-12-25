@@ -1,0 +1,32 @@
+{
+ "id": "3-7",
+ "t": "Nol",
+ "one": "Menuliskan “tidak ada” sebagai sebuah bilangan adalah hadiah India bagi dunia.",
+ "when": "Abad ke-5 sampai ke-7 M",
+ "where": "India",
+ "who": "Para ahli matematika India; Brahmagupta",
+ "need": "Menulis tiga ribu delapan ratus delapan puluh delapan dengan angka Romawi memerlukan lima belas huruf, dan mengalikan dengan angka itu sungguh menyiksa. Orang Babel mempunyai nilai tempat tetapi tidak mempunyai “nol” yang sesungguhnya, sehingga seratus satu dan sebelas kadang-kadang tidak dapat dibedakan.",
+ "break": "Para cendekiawan India menulis bilangan dengan sembilan angka dan sebuah titik kecil, yang kemudian menjadi lingkaran. Di mana pun lingkaran itu berdiri, tempat itu “kosong”. Pada tahun 628 Brahmagupta melangkah lebih jauh. Ia memperlakukan nol sebagai sebuah bilangan dan menuliskan aturan-aturannya. Suatu bilangan ditambah nol tetap bilangan itu. Suatu bilangan dikurangi dirinya sendiri adalah nol. Ia juga menulis aturan untuk bilangan negatif, yang disebutnya “utang”.",
+ "bless": "Dengan nol dan nilai tempat, bilangan sebesar apa pun dapat ditulis dengan sepuluh lambang, dan seorang anak pun dapat mempelajari keempat operasi hitung. Tanpa itu tidak akan ada aljabar, pembukuan, ilmu pengetahuan, atau komputer di kemudian hari. Angka-angka ini sampai ke Eropa melalui orang Arab sehingga disebut “angka Arab”. Tanah asalnya sebenarnya India.",
+ "shadow": "Orang Eropa mula-mula sangat gelisah. Bagaimana mungkin “tidak ada” menjadi sebuah bilangan? Lagi pula, angka nol mudah diubah menjadi enam atau sembilan, sehingga beberapa kota melarang pemakaiannya dalam buku kas. Ketika sesuatu yang baru datang dari kebudayaan lain, orang sering mulai dengan menolaknya.",
+ "kingdom": "Manusia memakai sebuah lingkaran untuk menandai “tidak ada”, dan mereka mulai berhitung dari “tidak ada”. Alkitab berbicara tentang Allah {{Rom 4:17|yang memberi hidup kepada yang mati dan yang memanggil sesuatu yang belum ada menjadi ada.}} Angka nol yang ditempatkan di belakang suatu bilangan membuat bilangan itu sepuluh kali lebih besar. Angka nol yang berdiri sendirian di depan tidak berarti apa-apa. Orang yang telah menanggalkan keakuannya berdiri di belakang Kristus.",
+ "steward": "Hari ini, dalam satu hal, saya akan membiarkan Kristus berjalan di depan dan saya sendiri di belakang.",
+ "notes": [
+  [
+   "史",
+   "Buku Brahmagupta adalah Brahmasphutasiddhanta. Prasasti paling awal di India yang memuat angka nol dan bertanggal pasti terdapat di Gwalior dan dipahat pada tahun 876. Naskah Bakhshali memakai titik untuk nol, dan usianya masih diperdebatkan."
+  ],
+  [
+   "史",
+   "Orang Maya di Amerika Tengah juga menciptakan tanda untuk nol secara mandiri."
+  ],
+  [
+   "思",
+   "Perbandingan antara nol dan menanggalkan keakuan adalah renungan iman dari aplikasi ini sendiri dan bukan pernyataan matematika."
+  ]
+ ],
+ "src": [
+  "Plofker, Mathematics in India (Matematika di India)",
+  "Kaplan, The Nothing That Is: A Natural History of Zero (Ketiadaan yang Ada: Riwayat Alami Angka Nol)"
+ ]
+}

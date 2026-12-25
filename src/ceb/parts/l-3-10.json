@@ -1,0 +1,28 @@
+{
+ "id": "3-10",
+ "t": "Usa ka Pangutana Gikan sa Lamesa sa Sugal",
+ "one": "Duha ka tawo ang nagbinayloay ug pipila ka sulat, ug sukad niadto nahibalo na ang katawhan unsaon pagkuwenta sa “purohan”.",
+ "when": "1654",
+ "where": "France",
+ "who": "Pascal, Fermat",
+ "need": "Usa ka halangdong tawo nga mahiligon sa sugal ang nangutana kang Pascal: Kon ang duha ka magdudula mohunong sa dula sa wala pa kini mahuman, unsaon pagbahin nga patas ang kuwarta nga anaa sa lamesa? Ang maong pangutana nakapalibog sa mga tawo sulod sa duha ka gatos ka tuig. Ang mga tawo kaniadto nagtuo nga ang wala pa mahitabo iya sa kapalaran ug dili makuwenta.",
+ "break": "Sa ting-init sa 1654 si Pascal ug si Fermat nagbinayloay ug pipila ka sulat. Ang ilang paagi mao kini: ilista ang matag posibleng paagi nga magpadayon ang dula, tan-awa kon unsang bahin niini ang madaog sa matag magdudula, ug bahina sumala niana nga proporsiyon. Mao kadto ang unang higayon nga may migamit ug matematika aron sukdon ang “probability”.",
+ "bless": "Pipila ka tuig sa ulahi usa ka negosyante ug panapton sa London ang mikuha sa mga talaan sa parokya bahin sa mga namatay, giihap kini, ug nakaplagan niya nga ang kinabuhi ug kamatayon sa tawo nagsunod usab ug mga lagda nga masubay. Ang insurance, panglawas sa publiko, quality control, pagtagna sa panahon ug ang pagsulay sa mga tambal naggikan tanan dinhi. Sa ulahi usa ka ministrong Presbyterian ang misulat sa theorem alang sa pag-usab sa usa ka paghukom pinasikad sa bag-ong ebidensiya.",
+ "shadow": "Sa dihang makuwenta na ang probability, ang mga sugalan gipadagan usab sa mas maabtik nga paagi, ug ang tag-iya sa sugalan mao ang kanunayng modaog. Ang mga tawo mahimo usab nga maghunahuna nga sanglit makuwenta man ang risgo sa tanan, dili na kinahanglang mosalig sa Dios.",
+ "kingdom": "Sa Nobyembre nianang tuiga mismo nahimamat ni Pascal ang Dios, ug ang papel nga iyang gisulat niadto nagpabiling gitahi sulod sa iyang kupo. Nasabtan niya nga ang labing dakong walay kasegurohan sa kinabuhi sa tawo dili makuwenta. Si Santiago nag-ingon: {{Jas 4:14-15}}",
+ "steward": "Kon maghimo ka ug plano, idugang ang mga pulong “kon kini maoy kabubut-on sa Ginoo”, ug tinud-a kini.",
+ "notes": [
+  [
+   "史",
+   "Ang nangutana mao si Chevalier de Méré. Ang tawo nga miihap sa mga talaan sa mga namatay mao si John Graunt, nga nagpatik niadtong 1662. Ang ministro mao si Thomas Bayes, kansang papel gipatik niadtong 1763 human sa iyang kamatayon."
+  ],
+  [
+   "思",
+   "Alang sa pagkakabig ni Pascal, tan-awa ang sugilanon nga “Ang Papel nga Gitahi sa Usa ka Kupo” sa panahon 10."
+  ]
+ ],
+ "src": [
+  "Ang mga sulat ni Pascal ug Fermat sa 1654",
+  "Hacking, The Emergence of Probability"
+ ]
+}

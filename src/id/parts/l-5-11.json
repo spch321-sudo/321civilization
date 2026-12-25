@@ -1,0 +1,28 @@
+{
+ "id": "5-11",
+ "t": "Mencuci Tangan",
+ "one": "Seorang dokter mendapati bahwa mencuci tangan dapat menyelamatkan nyawa para ibu. Tidak ada yang percaya kepadanya.",
+ "when": "1847; 1867",
+ "where": "Wina, Austria; Glasgow, Skotlandia",
+ "who": "Semmelweis, Lister",
+ "need": "Rumah sakit besar di Wina mempunyai dua bangsal bersalin. Di bangsal yang satu persalinan ditolong oleh dokter dan mahasiswa kedokteran, di bangsal yang lain oleh bidan. Di bangsal para dokter kadang-kadang sampai satu dari sepuluh ibu meninggal, karena demam tinggi setelah melahirkan. Di bangsal para bidan jauh lebih sedikit. Para perempuan berlutut di lantai sambil menangis dan memohon supaya tidak dikirim ke bangsal para dokter.",
+ "break": "Dokter muda Ignaz Semmelweis tidak habis pikir. Pada tahun 1847 seorang rekannya tersayat jarinya ketika membedah jenazah lalu meninggal, dengan gejala yang persis sama seperti para ibu itu. Tiba-tiba ia mengerti: para dokter dan mahasiswa berjalan langsung dari ruang bedah mayat ke bangsal, dengan membawa “partikel mayat” pada tangan mereka. Ia menetapkan bahwa setiap orang harus mencuci tangan dengan larutan kapur klor sebelum masuk ke bangsal. Angka kematian langsung turun menjadi satu atau dua dari seratus. Dua puluh tahun kemudian ahli bedah Inggris Joseph Lister membaca karya Pasteur dan mulai membasmi kuman pada luka dan peralatan dengan larutan kimia, dan kematian setelah pembedahan turun dengan tajam.",
+ "bless": "Mencuci tangan, membasmi kuman, ruang bedah yang steril: semuanya dianggap sudah sewajarnya pada masa kini. Semua itu telah menyelamatkan lebih banyak nyawa daripada obat mana pun.",
+ "shadow": "Rekan-rekan Semmelweis tidak mau menerimanya. Mengakui bahwa ia benar berarti mengakui bahwa tangan mereka sendirilah yang telah membunuh pasien-pasien mereka. Ia disingkirkan dan kehilangan jabatannya. Perangainya menjadi kasar, dan ia menulis surat-surat yang mengecam para dokter kebidanan di seluruh Eropa sebagai pembunuh. Pada tahun 1865 ia dimasukkan ke rumah sakit jiwa, dan dua minggu kemudian ia meninggal di sana.",
+ "kingdom": "Hal yang paling sulit diakui manusia ialah bahwa tangannya sendiri tidak bersih. Hati yang sombong lebih suka membiarkan orang terus mati daripada mengaku salah. Orang yang rendah hati bersedia berkata: Sayalah orangnya. Pemazmur bertanya siapa yang boleh naik ke gunung TUHAN, dan jawabannya: orang yang bersih tangannya dan murni hatinya. Yakobus berkata: {{Jas 4:8}}",
+ "steward": "Ketika mencuci tangan hari ini, berdoalah: Tuhan, basuhlah juga hatiku. Kalau ada kesalahan yang seharusnya saya akui, pergilah dan akuilah hari ini.",
+ "notes": [
+  [
+   "史",
+   "Semmelweis (1818–1865) tidak tahu tentang bakteri. Ia berbicara tentang “partikel mayat”. Bukunya baru terbit pada tahun 1861. Makalah Lister terbit dalam The Lancet pada tahun 1867."
+  ],
+  [
+   "史",
+   "Semmelweis meninggal di rumah sakit jiwa, sangat mungkin karena luka yang terinfeksi setelah dipukuli oleh para penjaga."
+  ]
+ ],
+ "src": [
+  "Semmelweis, The Etiology, Concept and Prophylaxis of Childbed Fever",
+  "Nuland, The Doctors’ Plague"
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "2-5",
+ "t": "Penanggalan Kaisar",
+ "one": "Penanggalan yang dipakai ketika Yesus lahir baru diperbarui oleh Julius Caesar kira-kira empat puluh tahun sebelumnya.",
+ "when": "46 SM",
+ "where": "Roma",
+ "who": "Julius Caesar dan astronom Sosigenes",
+ "need": "Penanggalan Romawi yang lama hanya mempunyai tiga ratus lima puluh lima hari setahun dan bergantung pada para imam untuk menambahkan satu bulan dari waktu ke waktu. Para imam sering menambahkannya atau melewatkannya demi keuntungan politik: supaya seorang kawan menjabat beberapa hari lebih lama, atau supaya seorang lawan lebih cepat turun. Pada zaman Caesar penanggalan sudah tiga bulan mendahului musim, dan pesta panen jatuh pada waktu tidak ada panen.",
+ "break": "Caesar pernah melihat penanggalan matahari di Mesir. Ia memanggil seorang astronom dari Aleksandria dan menetapkan penanggalan baru: tiga ratus enam puluh lima hari setahun, dengan satu hari tambahan setiap tahun keempat. Untuk mengembalikan hari-hari ke tempatnya, tahun 46 SM dibuat sepanjang empat ratus empat puluh lima hari. Orang menyebutnya “tahun kekacauan”.",
+ "bless": "Penanggalan ini sederhana dan stabil, dan tidak dapat dipermainkan lagi. Ia menyebar ke mana-mana mengikuti jalan-jalan Romawi dan dipakai selama seribu enam ratus tahun. Nama-nama bulan kita dan panjangnya masih merupakan warisannya: Juli adalah nama Julius Caesar dan Agustus adalah nama Kaisar Agustus.",
+ "shadow": "Caesar menuliskan namanya sendiri ke dalam penanggalan, dan dua tahun kemudian ia mati ditikam. Manusia ingin meninggalkan namanya pada waktu. Selain itu, penanggalan ini masih terlalu panjang sebelas menit setiap tahun, dan dalam jangka panjang hal itu akan menimbulkan masalah lagi.",
+ "kingdom": "Kekaisaran menyatukan waktu, sebagaimana ia menyatukan jalan dan mata uang. Di bawah penanggalan inilah Alkitab mencatat: {{Luke 2:1}} Kaisar mengira waktu itu miliknya. Nabi Daniel sudah lama mengatakan siapa yang sungguh-sungguh berkuasa atas waktu: {{Dan 2:21|Dialah yang mengubah waktu dan masa; Dia memecat raja dan mengangkat raja.}}",
+ "steward": "Hari ini, ketika Anda menulis tanggal, pikirkanlah: siapa yang memberikan hari ini?",
+ "notes": [
+  [
+   "史",
+   "Penanggalan Julian mulai berlaku pada 1 Januari 45 SM. Mula-mula para imam keliru menghitung “setiap tahun keempat” sebagai setiap tahun ketiga sehingga terlalu sering menambahkan hari kabisat. Hal ini diperbaiki pada masa Agustus."
+  ],
+  [
+   "史",
+   "Nama bulan Juli diganti pada 44 SM dan Agustus pada 8 SM."
+  ]
+ ],
+ "src": [
+  "Suetonius, Riwayat Dua Belas Kaisar",
+  "Plinius Tua, Naturalis Historia (Sejarah Alam), buku 18"
+ ]
+}

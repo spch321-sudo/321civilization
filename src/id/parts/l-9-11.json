@@ -1,0 +1,28 @@
+{
+ "id": "9-11",
+ "t": "Saluran Pembuangan",
+ "one": "Satu sumur, satu peta, dan satu musim panas yang berbau busuk membuat orang London membangun sebuah kota lain di bawah kaki mereka.",
+ "when": "1854–1875",
+ "where": "London, Inggris",
+ "who": "Dokter Snow, pendeta pembantu Whitehead, insinyur Bazalgette",
+ "need": "Revolusi Industri membuat penduduk London bertambah lebih dari dua kali lipat dalam lima puluh tahun, menjadi dua setengah juta orang. Kotoran manusia mengalir ke selokan-selokan jalan dan ke Sungai Thames, dan air sungai itu dipompa naik lagi untuk diminum orang. Ketika kolera datang, puluhan ribu orang mati dalam beberapa minggu. Para dokter pada masa itu percaya bahwa penyakit disebabkan oleh udara busuk.",
+ "break": "Pada akhir musim panas tahun 1854 kolera berjangkit di Soho, dan lebih dari lima ratus orang mati dalam sepuluh hari. Dokter John Snow pergi dari rumah ke rumah menanyakan di mana orang-orang yang mati itu mengambil air, dan menandai kasus-kasus itu satu per satu pada sebuah peta. Kasus-kasus itu mengelompok di sekitar satu pompa air di jalan. Henry Whitehead, pendeta pembantu di gereja setempat, mula-mula tidak percaya. Ia mengenal setiap rumah tangga di daerah itu, dan ia melakukan penyelidikan sendiri dengan maksud membuktikan bahwa Snow keliru. Hasilnya, justru dialah yang menemukan kasus pertama: seorang bayi di sebuah rumah di samping sumur itu, yang ibunya membuang air bekas cucian popoknya ke dalam lubang kakus yang jaraknya kurang dari satu meter dari sumur. Musim panas tahun 1858 luar biasa panas, dan Sungai Thames berbau begitu busuk sehingga Parlemen, yang gedungnya di tepi sungai itu, tidak dapat bersidang. Para anggotanya mengesahkan sebuah undang-undang dalam delapan belas hari. Insinyur Joseph Bazalgette membangun seribu delapan ratus kilometer saluran pembuangan di bawah seluruh kota, yang mencegat air kotor dan membawanya ke hilir.",
+ "bless": "Sesudah seluruh jaringan itu tersambung, London tidak pernah lagi dilanda kolera. Kota-kota besar di seluruh dunia melakukan hal yang sama. Air minum yang bersih dan saluran pembuangan telah menyelamatkan lebih banyak nyawa daripada obat apa pun. Ketika Bazalgette sudah menghitung garis tengah pipa yang diperlukan, ia melipatduakannya, sambil berkata: Kita hanya akan mengerjakan ini satu kali, dan selalu ada hal yang tidak terduga. Pipa-pipa itu masih dipakai sampai hari ini.",
+ "shadow": "Air kotor itu hanya dikirim ke hilir, dan penduduk serta sungai di sanalah yang menanggung akibatnya. Sampai hari ini miliaran orang di dunia tidak mempunyai jamban yang aman dan air yang bersih.",
+ "kingdom": "Pendeta pembantu itu mau pergi dan bertanya-tanya karena ia mengenal domba-dombanya. Mengasihi sesama kadang-kadang berarti membangun sebuah selokan yang tidak dilihat siapa pun. Kepada orang-orang yang diangkut ke negeri asing Allah berfirman: {{Jer 29:7|Usahakanlah kesejahteraan kota tempat Aku telah mengirimmu ke pembuangan, dan berdoalah kepada TUHAN untuk kota itu karena dalam kesejahteraan kota itulah kamu akan memperoleh kesejahteraan.}}",
+ "steward": "Kebutuhan apa yang tidak terlihat di kota tempat saya tinggal? Hari ini, mohonkanlah kesejahteraan bagi kota ini, dan lakukan satu hal kecil yang berguna bagi seorang tetangga.",
+ "notes": [
+  [
+   "史",
+   "Wabah di sekitar pompa air Broad Street terjadi pada akhir Agustus dan pada bulan September 1854. Snow menerbitkan edisi kedua On the Mode of Communication of Cholera (Tentang Cara Penularan Kolera), yang memuat peta itu, pada tahun 1855. Whitehead adalah pendeta pembantu di gereja St Luke, dan laporan penyelidikannya terdapat dalam laporan panitia paroki tahun 1855."
+  ],
+  [
+   "史",
+   "“Bau Busuk Besar” berlangsung dari bulan Juni sampai Agustus 1858. Saluran-saluran pencegat utama panjangnya sekitar seratus tiga puluh kilometer, dan bersama saluran-saluran di jalan-jalan sekitar seribu delapan ratus kilometer. Pekerjaan itu sebagian besar selesai pada tahun 1875."
+  ]
+ ],
+ "src": [
+  "Johnson, The Ghost Map",
+  "Halliday, The Great Stink of London"
+ ]
+}

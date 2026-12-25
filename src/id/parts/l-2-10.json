@@ -1,0 +1,32 @@
+{
+ "id": "2-10",
+ "t": "Sepuluh Hari yang Hilang",
+ "one": "Hari sesudah 4 Oktober 1582 adalah 15 Oktober.",
+ "when": "1582",
+ "where": "Roma",
+ "who": "Paus Gregorius XIII, tabib Lilius, dan Clavius dari Serikat Yesus",
+ "need": "Penanggalan Caesar terlalu panjang sebelas menit setiap tahun. Selama seribu enam ratus tahun, selisih itu sudah menumpuk menjadi sepuluh hari. Titik musim semi sudah lama tidak lagi jatuh pada 21 Maret, dan perhitungan Paskah makin lama makin jauh meleset.",
+ "break": "Paus mengumpulkan para cendekiawan untuk memperbarui penanggalan. Ada dua langkah. Pertama, sepuluh hari yang berlebih itu dicoret begitu saja: hari sesudah Kamis, 4 Oktober 1582, adalah Jumat, 15 Oktober. Kedua, aturan tahun kabisat diubah: tahun penutup abad bukan tahun kabisat kecuali habis dibagi empat ratus. Jadi, tahun 1900 bukan tahun kabisat, sedangkan tahun 2000 kabisat. Dengan aturan ini, diperlukan lebih dari tiga ribu tahun untuk meleset satu hari.",
+ "bless": "Inilah penanggalan yang sekarang dipakai di seluruh dunia. Clavius, yang memimpin perhitungannya, adalah ahli matematika dari Serikat Yesus, dan muridnya, Matteo Ricci, membawa ilmu ini ke Tiongkok.",
+ "shadow": "Penanggalan baru itu dikeluarkan oleh paus, sehingga negara-negara Protestan tidak mau memakainya. Inggris bertahan sampai 1752 dan Rusia sampai 1918. Selama lebih dari seratus tahun, orang Eropa yang melintasi perbatasan mendapati tanggalnya berbeda sepuluh hari. Astronom Kepler konon mengeluh bahwa mereka lebih suka tidak cocok dengan matahari daripada sepakat dengan paus. Ketika orang percaya terpecah, hari-hari pun ikut terpecah.",
+ "kingdom": "Penanggalan harus dikoreksi berulang-ulang karena alat ukur manusia tidak pernah sepenuhnya dapat mengukur apa yang dijadikan Allah. Musa berdoa: {{Ps 90:12}} Yang penting bukanlah seberapa tepat kita menghitung hari-hari kita, melainkan bahwa kita menjalaninya menurut kehendak-Nya.",
+ "steward": "Adakah sesuatu yang hari ini tidak mau saya dengar hanya karena “orang itu yang mengatakannya”? Tuhan, berilah aku hati yang rendah.",
+ "notes": [
+  [
+   "史",
+   "Hanya Italia, Spanyol, Portugal, Polandia, dan beberapa tempat lain yang langsung berganti. Ketika Inggris berganti pada tahun 1752, sebelas hari harus dihapus."
+  ],
+  [
+   "考",
+   "Ucapan Kepler itu banyak diulang dan sering ditemukan dalam buku-buku sejarah ilmu pengetahuan, tetapi sumber persisnya disebutkan berbeda-beda di berbagai tempat. Di sini ucapan itu dilaporkan dari tangan kedua."
+  ],
+  [
+   "考",
+   "Cerita bahwa orang banyak di Inggris turun ke jalan sambil berteriak “Kembalikan sebelas hari kami” menurut para sejarawan sebagian besar berasal dari sebuah gambar cetak sindiran yang lebih kemudian dan tidak dapat diandalkan."
+  ]
+ ],
+ "src": [
+  "Coyne dkk., penyunting, Gregorian Reform of the Calendar (Pembaruan Penanggalan Gregorian)",
+  "Duncan, The Calendar (Kalender)"
+ ]
+}

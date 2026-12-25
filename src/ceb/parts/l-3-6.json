@@ -1,0 +1,32 @@
+{
+ "id": "3-6",
+ "t": "Pi",
+ "one": "Pila ka pilo sa diametro niini ang sirkumperensiya sa usa ka lingin? Upat na ka libo ka tuig nga gikuwenta kini sa mga tawo ug wala pa sila mahuman.",
+ "when": "mga 250 BC; mga AD 480",
+ "where": "Syracuse sa Sicily; Jiankang sa China",
+ "who": "Archimedes, Zu Chongzhi",
+ "need": "Aron makahimo ug ligid, makatukod ug lingin nga kamalig o makahulma ug sudlanang bronse, kinahanglang mahibalo ang tawo kon unsay relasyon sa sirkumperensiya sa lingin ngadto sa diametro niini. Nahibalo ang mga karaang tawo nga kapin gamay kini sa tulo ka pilo. Pila man gayod sa eksakto?",
+ "break": "Si Archimedes nakahunahuna ug paagi: pagdrowing ug usa ka polygon sulod sa lingin ug lain sa gawas niini, ug ipita ang lingin taliwala kanila. Kon mas daghan ang mga kilid, mas hugot ang pagkaipit. Miabot siya hangtod sa mga polygon nga may kasiyaman ug unom ka kilid ug nakaplagan niya nga ang numero anaa tali sa tulo ug napulo sa kapitoag-usa ug sa tulo ug usa sa pito. Pito ka gatos ka tuig sa ulahi si Zu Chongzhi, sa Habagatang mga Dinastiya sa China, mihimo niini nga mas pino: tali sa 3.1415926 ug 3.1415927. Kini nga rekord wala malabwi sulod sa halos usa ka libo ka tuig.",
+ "bless": "Ang paagi ni Archimedes sa “pagduol sa walay kinutoban pinaagi sa may kinutoban” usa ka mag-uuna sa ulahing calculus. Naghatag usab si Zu Chongzhi ug fraction nga sayon kaayong hinumdoman: tulo ka gatos kalim-an ug lima sa usa ka gatos ug napulog-tulo. Ang mga artesano, mga tighimo ug kalendaryo ug mga tiglawig makagamit tanan niini.",
+ "shadow": "Sa dihang nakasulod ang kasundalohan sa Roma sa Syracuse, si Archimedes nagdrowing ug mga hulagway sa balas ug gipatay siya sa usa ka sundalo. Ang basahon ni Zu Chongzhi lalom kaayo nga sa ulahi wala nay nakasabot niini, ug nawala kini. Ang kahibalo nga walay mopadayon maputol.",
+ "kingdom": "Kini nga numero dili gayod masulat sa hingpit. Ang mga decimal niini walay kataposan ug dili gayod mausab. Sa labing yano nga mga lingin natago ang butang nga walay makahuman sa pag-ihap. Si Pablo mipatugbaw: {{Rom 11:33}}",
+ "steward": "Karong adlawa pangitaa, diha sa usa ka ordinaryong butang, ang usa ka kamatuoran nga makapahibulong kanako, ug dayga ang Dios tungod niini.",
+ "notes": [
+  [
+   "史",
+   "Ang resulta ni Archimedes anaa sa iyang Measurement of a Circle. Ang resulta ni Zu Chongzhi natala sa Basahon sa Sui, sa bahin mahitungod sa kalendaryo. Ang paagi nga iyang gigamit wala makaabot kanato."
+  ],
+  [
+   "考",
+   "Nga ang kataposang mga pulong ni Archimedes mao ang “Ayaw tandoga ang akong mga lingin” usa ka ulahing leyenda."
+  ],
+  [
+   "思",
+   "Ang 1 Hari 7:23 nag-ingon nga ang dagatdagat nga bronse may “napulo ka cubits gikan sa ngilit niini ngadto sa laing ngilit” ug “30 ka cubits” ang kalinginon. Mga linibot nga numero kini sa usa ka artesano ug dili pahayag bahin sa pi. Dili kinahanglang gamiton kini aron kuwestiyonon ang Bibliya, ni pugson ug pagpatin-aw."
+  ]
+ ],
+ "src": [
+  "Archimedes, Measurement of a Circle",
+  "Basahon sa Sui, bahin mahitungod sa kalendaryo"
+ ]
+}

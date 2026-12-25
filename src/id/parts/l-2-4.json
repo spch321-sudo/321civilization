@@ -1,0 +1,32 @@
+{
+ "id": "2-4",
+ "t": "Mengukur Bumi dengan Sebatang Tongkat",
+ "one": "Seorang pustakawan mengukur besarnya bumi dengan bayangan dan langkah unta.",
+ "when": "sekitar 240 SM",
+ "where": "Aleksandria di Mesir",
+ "who": "Eratosthenes",
+ "need": "Para cendekiawan Yunani sudah tahu bahwa bumi itu bulat. Pada waktu gerhana bulan, bayangan bumi yang jatuh pada bulan selalu bulat. Ketika kapal berlayar ke laut, lambungnya menghilang lebih dahulu dan tiangnya kemudian. Akan tetapi, seberapa besar bola ini?",
+ "break": "Eratosthenes, kepala perpustakaan di Aleksandria, mendengar bahwa di kota Siene di selatan, pada tengah hari tepat pada titik balik matahari musim panas, matahari menyinari lurus sampai ke dasar sebuah sumur. Pada saat yang sama, sebatang tongkat di Aleksandria menghasilkan bayangan. Ia mengukur sudut bayangan itu: kira-kira seperlima puluh lingkaran. Jarak antara kedua kota itu lima ribu stadia. Jadi, keliling bumi adalah dua ratus lima puluh ribu stadia.",
+ "bless": "Ia tidak pernah meninggalkan Mesir, tetapi ia mengukur seluruh bumi, dan hasilnya cukup dekat. Inilah teladan mengenal dunia dengan akal dan pengukuran. Ia juga menggambar peta dengan garis bujur dan garis lintang.",
+ "shadow": "Pengetahuan bisa hilang. Di kemudian hari seseorang memperoleh angka yang jauh lebih kecil, dan Ptolemeus memakai angka itu. Seribu tujuh ratus tahun sesudahnya, justru karena Kolumbus percaya pada angka yang lebih kecil itulah ia berani berlayar ke barat.",
+ "kingdom": "Kebanyakan orang terpelajar pada zaman kuno tahu bahwa bumi itu bulat, demikian pula para pengajar gereja. Alkitab berkata dalam bahasa puisi: {{Isa 40:22|Dia yang duduk di atas bulatan bumi, yang penduduknya seperti belalang}} Manusia dapat mengukur bumi karena dunia yang dijadikan Allah itu teratur, dan karena Ia memberi mereka akal budi yang sanggup mengerti. Dan setelah mengukurnya, mereka seharusnya tahu betapa kecilnya mereka.",
+ "steward": "Hari ini, ketika Anda menjumpai sesuatu yang “tidak mungkin diketahui”, bertanyalah dahulu: adakah cara sederhana untuk mengukurnya atau mencarinya?",
+ "notes": [
+  [
+   "史",
+   "Tulisan Eratosthenes sendiri sudah hilang. Caranya dicatat kemudian oleh Kleomedes. Berapa meter panjang satu stadion masih diperdebatkan, sehingga belum dapat dipastikan apakah kesalahannya satu persen atau lebih dari sepuluh persen."
+  ],
+  [
+   "思",
+   "“Bulatan” dalam Yesaya 40:22 adalah bahasa puisi. Aplikasi ini tidak memperlakukannya sebagai bukti bahwa Alkitab sudah lebih dahulu menyatakan bumi berbentuk bola."
+  ],
+  [
+   "史",
+   "“Orang Abad Pertengahan mengira bumi itu datar” adalah anggapan yang baru populer pada abad ke-19. Anggapan itu tidak sesuai dengan kenyataan."
+  ]
+ ],
+ "src": [
+  "Kleomedes, Tentang Gerak Melingkar Benda-benda Langit",
+  "Russell, Inventing the Flat Earth (Mereka-reka Bumi Datar)"
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": "7-11",
+ "t": "Ang Transistor",
+ "one": "Usa ka switch nga hinimo gikan sa usa ka lugas nga balas, gamay ra kaayo aron makita sa mata. Ang usa ka chip nga sama ka dako sa kuko naglangkob ug tinagpulo ka bilyon niini.",
+ "when": "1947; 1958",
+ "where": "Estados Unidos",
+ "who": "Si Bardeen, si Brattain, si Shockley; si Kilby, si Noyce",
+ "need": "Ang unang mga computer ug mga sentro sa telepono migamit ug mga vacuum tube: mga tubong bildo nga sama sa mga bombilya, dagko, init, kusog mokaon ug kuryente, ug kanunayng mapupos. Ang usa ka computer adunay napulo ug walo ka libo niini ug kinahanglang pahunongon matag karon ug unya aron ilisan ang mga tubo.",
+ "break": "Niadtong Disyembre 1947 duha ka tigdukiduki sa Bell Laboratories ang mipilit ug duha ka bulawang tumoy ngadto sa usa ka gamayng kristal nga germanium ug nakaplagan nila nga makapakusog kini ug senyas sa kuryente. Ang galamiton sa ulahi ginganlag transistor. Buhaton niini ang ginabuhat sa vacuum tube, ug gamay kini, bugnaw, daginot sa kuryente ug dugay madaot. Napulo ka tuig sa ulahi adunay nakahunahuna nga ang mga transistor dili kinahanglang himoon tagsa-tagsa ug unya sumpayon pinaagi sa mga alambre. Daghan niini, uban sa ilang mga sumpay, mahimong himoon sa usa ka higayon diha sa samang piraso sa silicon. Mao kini ang integrated circuit, nga kasagarang gitawag ug chip. Ang silicon gipino gikan sa balas.",
+ "bless": "Sulod sa kan-uman ka tuig human niadto ang gidaghanon sa mga transistor sa usa ka chip nadoble sa mga matag duha ka tuig. Ang computer migamay gikan sa usa ka lawak ngadto sa usa ka bulsa. Walay telepono, awto, instrumento sa medisina o galamiton sa balay nga walay chip sa sulod niini.",
+ "shadow": "Ang paghimo ug mga chip nagkinahanglan ug dako kaayong gidaghanon sa tubig ug kuryente ug talagsaong mga mineral nga gimina sa tibuok kalibotan. Ang daang mga telepono ug mga computer nahimong mga bukid sa makahilong basura, nga kasagaran ipadala sa kabos nga mga nasod. Paspas kaayong ilisan ang mga butang nga ang mga tawo nakakat-on na sa padayong paglabay ug padayong pagpalit.",
+ "kingdom": "Ang nakapausab sa kalibotan usa ka butang nga mas gamay pa kay sa tinabas sa kuko, nga sa sinugdan walay nakamatikod. Ang mga buhat sa Dios kasagaran magsugod niining paagiha: usa ka liso sa mustasa, gamayng patubo, usa ka bata sa pakan-anan sa mga mananap. Ang propeta nangutana: {{Zech 4:10|Kinsa man ang nagtamay sa adlaw sa gamay nga mga butang?}}",
+ "steward": "Pagmatinud-anon karong adlawa sa usa ka gamayng butang nga walay nakakita.",
+ "notes": [
+  [
+   "史",
+   "Ang point-contact transistor unang miandar niadtong 16 Disyembre 1947 ug gipakita ngadto sa mga pangulo sa laboratoryo niadtong ika-23. Ang integrated circuit giimbento nga bulag ni Jack Kilby sa Texas Instruments (1958) ug ni Robert Noyce sa Fairchild Semiconductor (1959). Ang “pagdoble matag duha ka tuig” usa ka obserbasyon nga gihimo ni Gordon Moore niadtong 1965 ug giusab niadtong 1975."
+  ]
+ ],
+ "src": [
+  "Riordan ug Hoddeson, Crystal Fire",
+  "Miller, Chip War"
+ ]
+}

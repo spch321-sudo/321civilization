@@ -1,0 +1,28 @@
+{
+ "id": "2-7",
+ "t": "Tahun Masehi",
+ "one": "Untuk menghitung tanggal Paskah, seorang biarawan mengubah tahun-tahun sejarah sehingga dihitung dari kelahiran Kristus.",
+ "when": "525 M; 725 M",
+ "where": "Roma; biara Jarrow di Inggris",
+ "who": "Biarawan Dionisius dan Beda",
+ "need": "Paskah, tidak seperti Natal, tidak mempunyai tanggal yang tetap. Sesudah Konsili Nicea gereja-gereja sepakat merayakannya pada Hari Tuhan sesudah bulan purnama pertama setelah titik musim semi. Itu berarti memperhitungkan tiga hal sekaligus: matahari, bulan, dan minggu tujuh hari. Hal itu sama sekali tidak mudah, dan tempat-tempat yang berlainan sering sampai pada hari yang berbeda.",
+ "break": "Biarawan Dionisius di Roma diminta menyusun tabel tanggal Paskah. Waktu itu tahun dihitung dari naik takhtanya Diokletianus, kaisar yang pernah menganiaya gereja. Karena tidak mau menomori tahun menurut seorang penganiaya, ia menghitungnya dari “penjelmaan Tuhan kita Yesus Kristus”. Dua ratus tahun kemudian, biarawan Inggris bernama Beda menulis buku tentang cara menghitung waktu dan memakai tarikh ini di seluruh karyanya, Sejarah Gerejawi Bangsa Inggris, maka tarikh itu pun dipakai secara umum.",
+ "bless": "Demi menghitung Paskah, biara-biara memelihara dan mengembangkan astronomi dan ilmu hitung, yang termasuk segelintir cabang ilmu yang tidak terputus pada tahun-tahun yang gelap itu. Penomoran tahun yang kini dipakai di seluruh dunia berasal dari sini.",
+ "shadow": "Dionisius tidak menghitung dengan tepat. Menurut Alkitab, Raja Herodes masih hidup ketika Yesus lahir, dan Herodes mati sekitar tahun 4 SM, jadi Tuhan Yesus lahir beberapa tahun “sebelum Masehi”. Selain itu, gereja-gereja Timur dan Barat kemudian mengikuti penanggalan yang berbeda dan tidak merayakan Paskah pada hari yang sama, sebagaimana masih terjadi sekarang.",
+ "kingdom": "Cara menghitung tahun boleh berbeda-beda. Yang penting, sejarah mempunyai pusat. Paulus berkata: {{Gal 4:4}} Setiap kali suatu tahun dituliskan, entah orang tahu atau tidak, mereka sedang menghitung sudah berapa lama sejak Ia datang.",
+ "steward": "Angka tahun ini dihitung dari kelahiran Tuhan. Hari ini, ceritakanlah hal itu kepada satu orang.",
+ "notes": [
+  [
+   "史",
+   "Tabel Dionisius dimulai dengan tahun 532 M. Karya Beda, Perhitungan Waktu, selesai pada tahun 725 dan Sejarah Gerejawi pada tahun 731. Menghitung tahun “sebelum Masehi” juga mulai dipakai oleh Beda."
+  ],
+  [
+   "史",
+   "Kebanyakan ahli menempatkan kematian Raja Herodes pada tahun 4 SM. Sebagian berpendapat tahun 1 SM."
+  ]
+ ],
+ "src": [
+  "Beda, Perhitungan Waktu",
+  "Beda, Sejarah Gerejawi Bangsa Inggris"
+ ]
+}

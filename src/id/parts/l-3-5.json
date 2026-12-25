@@ -1,0 +1,32 @@
+{
+ "id": "3-5",
+ "t": "Elemen",
+ "one": "Lima postulat, dan darinya lebih dari empat ratus dalil. Selama dua ribu tahun para pelajar belajar berpikir dari buku ini.",
+ "when": "sekitar 300 SM",
+ "where": "Aleksandria di Mesir",
+ "who": "Euklides",
+ "need": "Dalam tiga ratus tahun orang Yunani telah membuktikan banyak dalil, dan dalil-dalil itu berserakan. Ada yang bergantung pada dalil lain, dan ada yang tidak diketahui asal-usulnya. Mana yang menjadi dasar, dan mana yang diturunkan dari dasar itu? Harus ada orang yang menyusunnya menjadi sebuah bangunan.",
+ "break": "Di Aleksandria Euklides menulis tiga belas buku. Ia mulai dengan menetapkan definisi-definisi dan beberapa postulat yang tidak dapat disederhanakan lagi, misalnya “sebuah garis lurus dapat ditarik di antara dua titik mana pun”. Kemudian menyusul dalil demi dalil, dan setiap langkah hanya memakai apa yang sudah dibuktikan. Seluruh karya itu memuat lebih dari empat ratus proposisi, masing-masing bersambung dengan yang sebelumnya.",
+ "bless": "Inilah buku pelajaran yang paling lama dipakai sepanjang sejarah. Newton ketika menulis fisika dan Spinoza ketika menulis filsafat sama-sama meniru bentuknya. Lincoln, ketika masih menjadi pengacara, membaca enam buku pertamanya sampai benar-benar menguasainya, supaya ia mengerti apa artinya “membuktikan”. Pada tahun 1607 Matteo Ricci dan Xu Guangqi menerjemahkan enam buku pertama ke dalam bahasa Tionghoa. Kata-kata Tionghoa untuk “geometri”, “titik”, “garis”, “bidang”, dan “sejajar” semuanya ditetapkan oleh mereka.",
+ "shadow": "Selama dua ribu tahun orang menganggap geometri Euklides sebagai satu-satunya kebenaran tentang ruang. Baru pada abad ke-19 seseorang menemukan bahwa jika salah satu postulatnya diganti, muncullah geometri lain yang sama ketatnya. Jenis itulah yang kemudian dipakai Einstein. Bahkan apa yang dianggap manusia paling pasti pun hanyalah sebagian.",
+ "kingdom": "Yang dibawa Ricci ke Tiongkok adalah Injil di satu tangan dan Elemen di tangan yang lain. Xu Guangqi berkata bahwa buku ini membuat pikiran orang menjadi halus dan cermat. Ia kemudian menjadi salah satu tiang gereja di Tiongkok. Allah memakai sebuah buku geometri untuk membuka pintu bagi Injil. Paulus berkata: {{1 Cor 9:22|Aku sudah menjadi segala sesuatu bagi semua orang supaya dengan segala cara aku dapat menyelamatkan beberapa orang.}}",
+ "steward": "Keterampilan khusus apa yang saya miliki yang dapat menjadi jembatan kepada seorang sahabat yang belum percaya?",
+ "notes": [
+  [
+   "史",
+   "Hampir tidak ada catatan yang dapat diandalkan tentang kehidupan Euklides."
+  ],
+  [
+   "考",
+   "Ucapannya kepada raja, “Tidak ada jalan raja menuju geometri”, berasal dari Proklus, lebih dari tujuh ratus tahun kemudian. Bahwa Elemen “hanya kalah dari Alkitab dalam jumlah edisi” sering dikatakan dan sulit dipastikan."
+  ],
+  [
+   "史",
+   "Sembilan buku terakhir Elemen baru diterjemahkan ke dalam bahasa Tionghoa pada tahun 1857, oleh Alexander Wylie dan Li Shanlan."
+  ]
+ ],
+ "src": [
+  "Euklides, Elemen",
+  "Xu Guangqi, kata pengantar Elemen edisi bahasa Tionghoa"
+ ]
+}

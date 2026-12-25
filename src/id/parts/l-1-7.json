@@ -1,0 +1,33 @@
+{
+ "id": "1-7",
+ "t": "Kodeks",
+ "one": "Dari “digulung” menjadi “dibalik”: buku mendapat bentuknya yang sekarang.",
+ "when": "Abad ke-1 sampai ke-4 M",
+ "where": "Di seluruh Kekaisaran Romawi",
+ "who": "Para penyalin tanpa nama, terutama orang Kristen",
+ "need": "Gulungan hanya dapat ditulisi pada satu sisi, lagi pula panjang dan besar. Untuk mencari satu bagian, orang harus menggulungnya terus sampai ke sana. Menjajarkan beberapa kitab untuk dibandingkan lebih merepotkan lagi.",
+ "break": "Orang Romawi mempunyai papan-papan kayu kecil untuk mencatat, beberapa keping dirangkai menjadi satu. Kemudian seseorang mengganti kayunya dengan perkamen atau papirus, melipat lembaran-lembarannya, menumpuk dan menjahitnya, maka jadilah buku yang halamannya dapat dibalik. Pada akhir abad pertama, penyair Romawi Martialis sudah menganjurkan buku kecil ini karena mudah dibawa dalam perjalanan.",
+ "bless": "Kodeks dapat ditulisi pada kedua sisi sehingga menghemat bahan. Muatannya banyak: keempat Injil dapat dijilid menjadi satu buku. Kodeks dapat dibuka pada halaman mana pun, sehingga mudah untuk mencari. Dari buku-buku Kristen abad ke-2 yang masih ada, sebagian besar adalah kodeks, sedangkan sebagian besar buku lain dari masa yang sama masih berupa gulungan. Menjelang abad ke-4 kodeks sudah menjadi bentuk buku yang lazim, dan tetap demikian sampai hari ini.",
+ "shadow": "Buku yang mudah dibawa dan mudah disembunyikan juga mudah digeledah dan dibakar. Dalam penganiayaan besar tahun 303 M, kaisar memerintahkan orang percaya menyerahkan Kitab Suci untuk dibakar. Ada yang menyerahkannya. Ada pula yang lebih rela mati daripada berbuat demikian.",
+ "kingdom": "Mengapa orang Kristen begitu menyukai kodeks? Para ahli mengajukan beberapa dugaan, dan belum ada yang pasti. Yang pasti adalah ini: suatu persekutuan yang ingin membawa Kitab Suci ke mana-mana dan menyelidikinya setiap hari paling memerlukan buku semacam itu. Orang-orang Berea seperti itu: {{Acts 17:11|mereka menerima firman dengan penuh semangat, sambil menyelidiki Kitab Suci setiap hari untuk mengetahui jika hal-hal itu memang benar.}}",
+ "steward": "Sekarang ini membuka Alkitab sangatlah mudah. Apakah saya “menyelidikinya setiap hari”, atau membiarkannya tertutup? Hari ini, bukalah Alkitab dan bacalah satu perikop.",
+ "notes": [
+  [
+   "史",
+   "Kata-kata Martialis terdapat dalam karyanya Epigram, buku 1, nomor 2."
+  ],
+  [
+   "史",
+   "Untuk angka-angka tentang kegemaran orang Kristen akan kodeks, lihat Roberts dan Skeat, The Birth of the Codex (Lahirnya Kodeks)."
+  ],
+  [
+   "考",
+   "Mengapa orang Kristen lebih menyukai kodeks telah dijelaskan dengan beberapa cara: hemat, mudah untuk mencari rujukan, dan praktis untuk menjilid kitab-kitab Injil menjadi satu. Para ahli belum mencapai pandangan yang pasti."
+  ]
+ ],
+ "src": [
+  "Kisah Para Rasul 17:11",
+  "Roberts dan Skeat, The Birth of the Codex (Lahirnya Kodeks)",
+  "Eusebius, Sejarah Gereja 8.2"
+ ]
+}

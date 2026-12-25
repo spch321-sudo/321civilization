@@ -223,7 +223,11 @@ json.dump(MAPS, open(ROOT + '/data/maps.json', 'w', encoding='utf-8'), ensure_as
 json.dump(VERSES, open(ROOT + '/data/verses.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 open(ROOT + '/version.json', 'w').write('{"v":"%s"}' % VER)
 tpl = open(ROOT + '/tools/index.html', encoding='utf-8').read().replace('@@VER@@', VER)
-open(ROOT + '/index.html', 'w', encoding='utf-8').write(tpl.replace('@@LANGS@@', json.dumps([['简体中文', 'sc/'], ['English', 'en/']], ensure_ascii=False)))
+sys.path.insert(0, ROOT + '/tools')
+import langs as LG
+XLANGS = [x for x in LG.ORDER if os.path.exists(ROOT + '/src/%s/ui_%s.py' % (x, x)) and not os.environ.get('CV_NOX')]
+XL = lambda pre: [[LG.L[x]['name'], pre + x + '/'] for x in XLANGS]
+open(ROOT + '/index.html', 'w', encoding='utf-8').write(tpl.replace('@@LANGS@@', json.dumps([['简体中文', 'sc/'], ['English', 'en/']] + XL(''), ensure_ascii=False)))
 dfiles = ''.join("'data/%s'," % os.path.basename(f) for f in sorted(glob.glob(ROOT + '/data/[ul]*.json')))
 open(ROOT + '/sw.js', 'w', encoding='utf-8').write(open(ROOT + '/tools/sw.js', encoding='utf-8').read().replace('@@VER@@', VER).replace('@@DFILES@@', dfiles))
 # ── 簡體版：整份資料與介面只轉字（tools/sc321.py），放在 sc/ ──
@@ -233,7 +237,7 @@ try:
     for f in sorted(glob.glob(ROOT + '/data/*.json')):
         txt = cc.convert(open(f, encoding='utf-8').read()); json.loads(txt)
         open(ROOT + '/sc/data/' + os.path.basename(f), 'w', encoding='utf-8').write(txt)
-    h = cc.convert(tpl).replace('@@LANGS@@', json.dumps([['繁體中文', '../'], ['English', '../en/']], ensure_ascii=False))
+    h = cc.convert(tpl).replace('@@LANGS@@', json.dumps([['繁體中文', '../'], ['English', '../en/']] + XL('../'), ensure_ascii=False))
     for x, y in [('lang="zh-TW"', 'lang="zh-CN"'), ('href="favicon.png"', 'href="../favicon.png"'), ('href="apple-touch-icon.png"', 'href="../apple-touch-icon.png"'),
                  ('href="spk.css', 'href="../spk.css'), ('src="tts321.js', 'src="../tts321.js'), ('src="bgm321.js', 'src="../bgm321.js'),
                  ('img/cover.jpg', '../img/cover-sc.jpg'), ("icon:'icon-512.png'", "icon:'../icon-512.png'"), ("'version.json?t='", "'../version.json?t='"),
@@ -249,6 +253,7 @@ try:
 except ImportError:
     print('!! 沒有 opencc，略過簡體版（pip install opencc-python-reimplemented）')
 exec(open(ROOT + '/tools/build_en.py', encoding='utf-8').read())
+exec(open(ROOT + '/tools/build_lang.py', encoding='utf-8').read())
 print('版本', VER, '故事', len(units_idx), '發明卡', len(cards_idx), '長河', len(events), '經文', len(VERSES))
 print('外殼大小', os.path.getsize(ROOT + '/index.html'), 'bytes')
 if BAD: print('!! 取不到的出處：', sorted(set(BAD)))

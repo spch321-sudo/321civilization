@@ -1,0 +1,32 @@
+{
+ "id": "1-9",
+ "t": "Ruang Salin di Biara",
+ "one": "Kekaisaran runtuh, tetapi sekelompok orang menundukkan kepala dan terus menyalin kitab, goresan demi goresan.",
+ "when": "Abad ke-6 sampai ke-12 M",
+ "where": "Italia, Irlandia, wilayah bangsa Franka",
+ "who": "Para biarawan; Cassiodorus, Alcuin",
+ "need": "Kekaisaran Romawi di Barat runtuh pada tahun 476 M. Kota-kota merosot, sekolah-sekolah tutup, dan perang tidak kunjung berhenti. Buku yang tidak disalin siapa pun akan lenyap satu demi satu.",
+ "break": "Biara-biara memandang penyalinan kitab sebagai pekerjaan dalam pelayanan kepada Allah. Pada abad ke-6 Cassiodorus, seorang menteri negara yang sudah pensiun, mendirikan biara di Italia selatan dan mengajar para biarawan menyalin Kitab Suci dan buku-buku kuno dengan teliti. Para biarawan Irlandia menyeberangi laut membawa buku-buku mereka dan mendirikan biara di seluruh Eropa. Pada akhir abad ke-8 Karel Agung mengundang cendekiawan Alcuin untuk menata pendidikan, dan mulailah dipakai huruf kecil yang jelas dan mudah dibaca, nenek moyang huruf kecil kita sekarang. Memberi spasi di antara kata dan memulai kalimat dengan huruf besar juga lambat laun menjadi aturan pada tahun-tahun itu.",
+ "bless": "Alkitab sampai kepada kita melalui tangan-tangan ini. Banyak karya sastra Latin kuno masih dapat dibaca sekarang karena alasan yang sama: para biarawan menyalinnya. Biara sekaligus menjadi sekolah, perpustakaan, dan rumah sakit, dan universitas-universitas di kemudian hari tumbuh dari sekolah-sekolah gereja.",
+ "shadow": "Buku-buku itu terkunci di dalam biara dan ditulis dalam bahasa Latin. Orang biasa tidak dapat menjangkaunya dan tidak akan memahaminya. Alkitab menjadi buku di tangan segelintir orang. Para penyalin juga membuat kesalahan, dan kadang-kadang menyalin dengan sangat indah tanpa mengerti apa yang mereka salin.",
+ "kingdom": "Itu zaman yang tampaknya tidak berpengharapan, tetapi Allah memelihara suatu umat bagi diri-Nya di tempat-tempat yang sunyi. Menyalin adalah pekerjaan yang tidak dilihat orang. Dalam setahun seseorang mungkin hanya menyelesaikan satu buku. Yesus berkata: {{Matt 24:35}} Firman Allah tetap ada, dan Ia memakai orang-orang yang setia untuk memeliharanya.",
+ "steward": "Pada zaman yang serba cepat dan bising, masih dapatkah saya berdiam diri dan mengerjakan satu hal yang lambat? Hari ini, matikanlah ponsel Anda selama sepuluh menit dan bacalah satu mazmur perlahan-lahan.",
+ "notes": [
+  [
+   "史",
+   "Cassiodorus mendirikan biara Vivarium pada tahun 550-an M dan menulis Institutiones (Pengantar Ilmu Ilahi dan Ilmu Duniawi)."
+  ],
+  [
+   "史",
+   "Huruf kecil Karoling mulai dipakai secara umum setelah tahun 780-an M."
+  ],
+  [
+   "思",
+   "Menyebut awal Abad Pertengahan sebagai “Zaman Kegelapan” adalah cara bicara orang-orang di kemudian hari, dan kebanyakan sejarawan sekarang menganggapnya terlalu sederhana."
+  ]
+ ],
+ "src": [
+  "Cassiodorus, Institutiones (Pengantar Ilmu Ilahi dan Ilmu Duniawi)",
+  "Matius 24:35"
+ ]
+}

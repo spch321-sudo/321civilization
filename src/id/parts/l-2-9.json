@@ -1,0 +1,28 @@
+{
+ "id": "2-9",
+ "t": "Menempatkan Matahari di Tengah",
+ "one": "Seorang pejabat gereja memindahkan bumi dari pusat alam semesta.",
+ "when": "1543",
+ "where": "Frombork, Polandia",
+ "who": "Kopernikus",
+ "need": "Model Ptolemeus sudah dipakai lebih dari seribu tahun. Supaya cocok dengan pengamatan, orang-orang sesudahnya menambahkan tambalan demi tambalan, dan model itu menjadi makin rumit. Penanggalan pun makin tidak tepat. Kopernikus merasa bahwa karya Sang Pencipta tidak semestinya sekikuk itu.",
+ "break": "Ia mencoba menempatkan matahari di tengah dan membuat bumi serta planet-planet beredar mengelilinginya, dengan bumi sendiri berputar sekali sehari. Seketika itu juga menjadi jelas mengapa planet-planet tampak “berjalan mundur”: itulah yang terlihat ketika bumi menyalip mereka di lintasan dalam. Urutan planet-planet menurut jaraknya dari matahari juga untuk pertama kalinya ditetapkan.",
+ "bless": "Inilah titik awal ilmu pengetahuan modern. Kepler, Galileo, dan Newton semuanya melangkah maju dari sini. Ia mengajar orang bahwa apa yang dilihat mata, yaitu matahari yang bergerak, belum tentu demikian kenyataannya.",
+ "shadow": "Karena takut ditertawakan, ia menahan naskahnya selama lebih dari tiga puluh tahun dan baru menerbitkannya menjelang ajalnya. Setelah buku itu terbit, ada orang-orang di kalangan Protestan maupun Katolik yang mengutip Alkitab untuk menentangnya. Tujuh puluhan tahun kemudian buku itu dimasukkan ke dalam daftar buku terlarang.",
+ "kingdom": "Bumi tidak berada di pusat alam semesta, tetapi manusia tetap berada di pusat rencana Allah. Martabat manusia tidak bertumpu pada kedudukan. Martabat itu bertumpu pada perhatian Allah. Dalam kata pengantar bukunya Kopernikus berkata bahwa yang ia pelajari adalah dunia yang dibuat oleh Sang Pengrajin yang terbaik dan paling teratur dari semuanya. Paulus berkata: {{Col 1:17}}",
+ "steward": "Hari ini ada satu hal yang di dalamnya saya menganggap diri saya sebagai pusat. Tuhan, singkirkanlah aku ke pinggir dan tempatkanlah diri-Mu di tengah.",
+ "notes": [
+  [
+   "史",
+   "Tentang Peredaran Bola-bola Langit diterbitkan di Nürnberg pada tahun 1543. Kopernikus adalah kanonik pada kapitel katedral Frombork dan tidak ditahbiskan menjadi imam. Pada tahun 1616 buku itu dimasukkan ke dalam Indeks, dan hanya boleh dibaca “setelah dikoreksi”."
+  ],
+  [
+   "史",
+   "Model Kopernikus masih memakai orbit berbentuk lingkaran sehingga perhitungannya tidak lebih tepat daripada model Ptolemeus. Ketepatan baru tercapai ketika Kepler memakai elips."
+  ]
+ ],
+ "src": [
+  "Kopernikus, Tentang Peredaran Bola-bola Langit, kata pengantar",
+  "Gingerich, The Book Nobody Read (Buku yang Tidak Dibaca Siapa Pun)"
+ ]
+}

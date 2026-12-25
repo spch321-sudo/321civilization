@@ -1,0 +1,28 @@
+{
+ "id": "7-7",
+ "t": "Lampu Listrik dan Jaringan Listrik",
+ "one": "Pada suatu sore di bulan September 1882, beberapa ratus lampu di New York menyala serentak.",
+ "when": "1879–1896",
+ "where": "Amerika Serikat",
+ "who": "Edison, Tesla, Westinghouse, dan yang lain",
+ "need": "Setelah gelap orang menyalakan lilin, lampu minyak, dan lampu gas, yang redup, berasap, dan mudah menimbulkan kebakaran. Sudah lima puluh tahun berlalu sejak Faraday menemukan cara membangkitkan listrik, dan listrik masih dipakai hanya untuk mengirim telegram.",
+ "break": "Thomas Edison dan tim pembantunya mencoba ribuan bahan untuk kawat pijar. Pada bulan Oktober 1879 seutas benang katun yang dipanggang menjadi karbon berpijar selama lebih dari tiga belas jam. Ia mengerti bahwa bola lampu saja tidak cukup. Harus ada generator, kabel, sakelar, sekring, dan meteran, yaitu satu sistem yang utuh. Pada tanggal 4 September 1882 sebuah pusat pembangkit listrik di New York mulai menyalurkan arus, dengan delapan puluh sekian pelanggan dan empat ratus lampu pada hari pertama. Arus searah yang dipakainya tidak dapat dikirim jauh, dan sebuah pusat pembangkit harus dibangun setiap satu atau dua kilometer. Nikola Tesla dan George Westinghouse beralih ke arus bolak-balik, yang dapat dikirim dengan tegangan tinggi sejauh beberapa ratus kilometer. Pada tahun 1896 listrik yang dibangkitkan oleh air Air Terjun Niagara dikirim ke kota Buffalo, kira-kira empat puluh kilometer jauhnya.",
+ "bless": "Malam menjadi terang. Pabrik, rumah sakit, sekolah, dan rumah semuanya berubah. Mesin cuci dan lemari es sangat meringankan pekerjaan rumah tangga. Saat ini orang tidak dapat melewati satu hari pun tanpa listrik.",
+ "shadow": "Kedua pihak berebut usaha itu, dan perebutannya buruk rupa. Untuk membuktikan bahwa arus bolak-balik itu berbahaya, pihak Edison membunuh hewan dengan arus itu di depan umum dan ikut melahirkan kursi listrik, yang memakai arus itu. Malam manusia menjadi terang, tidur menjadi pendek, dan orang yang menengadah tidak dapat lagi melihat bintang. Sampai hari ini beberapa ratus juta orang di dunia masih belum mempunyai listrik.",
+ "kingdom": "Terang buatan manusia mengubah malam menjadi siang. Kegelapan di dalam hati manusia tidak dapat dijangkau oleh lampu listrik mana pun. Yang dikatakan Tuhan Yesus kepada murid-murid-Nya adalah: {{Matt 5:14-16|Kamu adalah terang dunia. Kota yang terletak di atas bukit tidak dapat disembunyikan. Orang-orang juga tidak menyalakan pelita dan meletakkannya di bawah gantang, melainkan di atas kaki pelita, dan ia menerangi semua yang ada di dalam rumah. Biarlah terangmu juga bercahaya dengan cara yang sama supaya mereka dapat melihat perbuatan-perbuatanmu yang baik dan memuliakan Bapamu yang di surga.}} Lampu tidak membangkitkan arusnya sendiri. Lampu bersinar karena terhubung dengan sumbernya.",
+ "steward": "Ketika menyalakan lampu malam ini, pikirkanlah: Apakah pelita saya ini terhubung dengan Tuhan? Apakah pelita ini menerangi semua yang ada di dalam rumah?",
+ "notes": [
+  [
+   "史",
+   "Joseph Swan di Inggris secara terpisah membuat lampu berkawat pijar karbon pada waktu yang hampir bersamaan. Pusat pembangkit Pearl Street di New York dibuka pada tanggal 4 September 1882. Pusat pembangkit Niagara membangkitkan listrik pada tahun 1895 dan mengirimkannya ke Buffalo pada bulan November 1896."
+  ],
+  [
+   "史",
+   "Kursi listrik pertama kali dipakai untuk hukuman mati pada tahun 1890."
+  ]
+ ],
+ "src": [
+  "Jonnes, Empires of Light: Edison, Tesla, Westinghouse, and the Race to Electrify the World",
+  "Hughes, Networks of Power"
+ ]
+}

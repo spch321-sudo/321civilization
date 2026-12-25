@@ -1,0 +1,28 @@
+{
+ "id": "3-10",
+ "t": "Pertanyaan dari Meja Judi",
+ "one": "Dua orang saling berkirim beberapa pucuk surat, dan sejak itu umat manusia tahu cara menghitung “peluang”.",
+ "when": "1654",
+ "where": "Prancis",
+ "who": "Pascal, Fermat",
+ "need": "Seorang bangsawan yang gemar berjudi bertanya kepada Pascal: jika dua pemain menghentikan permainan sebelum selesai, bagaimana uang di atas meja harus dibagi dengan adil? Pertanyaan itu sudah membingungkan orang selama dua ratus tahun. Orang-orang sebelumnya berpendapat bahwa apa yang belum terjadi adalah urusan takdir dan tidak dapat dihitung.",
+ "break": "Pada musim panas 1654 Pascal dan Fermat saling berkirim beberapa pucuk surat. Cara mereka begini: daftarlah setiap kemungkinan jalannya permainan selanjutnya, lihatlah pada berapa bagian dari semuanya itu masing-masing pemain menang, lalu bagilah menurut perbandingan itu. Itulah pertama kalinya orang memakai matematika untuk mengukur “kemungkinan”.",
+ "bless": "Beberapa tahun kemudian seorang saudagar kain di London mengambil daftar kematian dari paroki-paroki, menghitungnya, dan mendapati bahwa hidup dan mati manusia pun mengikuti aturan yang dapat ditelusuri. Asuransi, kesehatan masyarakat, pengendalian mutu, prakiraan cuaca, dan pengujian obat semuanya berasal dari sini. Kemudian seorang pendeta Presbiterian menuliskan dalil untuk memperbaiki suatu penilaian berdasarkan bukti baru.",
+ "shadow": "Begitu kemungkinan dapat dihitung, rumah-rumah judi pun dikelola dengan lebih lihai, dan bandarlah yang selalu menang. Orang juga bisa sampai berpikir bahwa karena risiko segala sesuatu dapat dihitung, tidak perlu lagi bergantung pada Allah.",
+ "kingdom": "Pada bulan November tahun itu juga Pascal berjumpa dengan Allah, dan kertas yang ditulisnya waktu itu tetap terjahit di dalam jubahnya. Ia mengerti bahwa ketidakpastian terbesar dalam hidup manusia tidak dapat dihitung. Yakobus berkata: {{Jas 4:14-15}}",
+ "steward": "Ketika Anda membuat rencana, tambahkanlah kata-kata “jika Tuhan menghendaki”, dan ucapkanlah dengan sungguh-sungguh.",
+ "notes": [
+  [
+   "史",
+   "Penanya itu adalah Chevalier de Méré. Orang yang menghitung daftar kematian itu adalah John Graunt, yang menerbitkan hasilnya pada tahun 1662. Pendeta itu adalah Thomas Bayes, yang makalahnya diterbitkan pada tahun 1763 setelah ia meninggal."
+  ],
+  [
+   "思",
+   "Tentang pertobatan Pascal, lihat kisah “Kertas yang Terjahit di Dalam Jubahnya” pada zaman ke-10."
+  ]
+ ],
+ "src": [
+  "Surat-menyurat Pascal–Fermat tahun 1654",
+  "Hacking, The Emergence of Probability (Munculnya Teori Peluang)"
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "id": "3-6",
+ "t": "Pi",
+ "one": "Berapa kali garis tengahnya keliling sebuah lingkaran? Orang sudah menghitungnya selama empat ribu tahun dan belum selesai.",
+ "when": "sekitar 250 SM; sekitar 480 M",
+ "where": "Sirakusa di Sisilia; Jiankang di Tiongkok",
+ "who": "Arkhimedes, Zu Chongzhi",
+ "need": "Untuk membuat roda, membangun lumbung bundar, atau menuang bejana perunggu, orang harus tahu bagaimana hubungan keliling lingkaran dengan garis tengahnya. Orang zaman dahulu tahu bahwa keliling itu sedikit lebih dari tiga kali garis tengah. Tepatnya berapa?",
+ "break": "Arkhimedes menemukan satu cara: gambarlah satu segi banyak di dalam lingkaran dan satu lagi di luarnya, lalu jepitlah lingkaran itu di antara keduanya. Makin banyak sisinya, makin rapat jepitannya. Ia sampai pada segi sembilan puluh enam dan mendapati bahwa bilangan itu terletak di antara tiga sepuluh per tujuh puluh satu dan tiga satu per tujuh. Tujuh ratus tahun kemudian Zu Chongzhi, pada zaman Dinasti-dinasti Selatan di Tiongkok, menghitung lebih halus lagi: di antara 3,1415926 dan 3,1415927. Rekor ini bertahan hampir seribu tahun.",
+ "bless": "Cara Arkhimedes “mendekati yang tak terhingga dengan yang terhingga” adalah perintis kalkulus di kemudian hari. Zu Chongzhi juga memberikan sebuah pecahan yang sangat mudah diingat: tiga ratus lima puluh lima per seratus tiga belas. Para perajin, pembuat penanggalan, dan pelaut semuanya dapat memakainya.",
+ "shadow": "Ketika tentara Romawi menerobos masuk ke Sirakusa, Arkhimedes sedang menggambar bangun-bangun di atas pasir dan dibunuh oleh seorang prajurit. Buku Zu Chongzhi begitu dalam sehingga kemudian tidak seorang pun dapat memahaminya, dan buku itu pun hilang. Ilmu yang tidak diteruskan siapa pun akan terputus.",
+ "kingdom": "Bilangan ini tidak pernah dapat dituliskan sampai habis. Angka-angka di belakang komanya tidak berakhir dan tidak pernah berulang. Di dalam lingkaran yang paling sederhana tersembunyi sesuatu yang tidak dapat selesai dihitung siapa pun. Paulus berseru: {{Rom 11:33}}",
+ "steward": "Hari ini, temukanlah dalam suatu hal yang biasa satu kenyataan yang membuat saya takjub, dan pujilah Allah karenanya.",
+ "notes": [
+  [
+   "史",
+   "Hasil Arkhimedes terdapat dalam karyanya Pengukuran Lingkaran. Hasil Zu Chongzhi tercatat dalam Kitab Sui (Suishu), pada risalah tentang penanggalan. Cara yang dipakainya tidak sampai kepada kita."
+  ],
+  [
+   "考",
+   "Bahwa kata-kata terakhir Arkhimedes adalah “Jangan ganggu lingkaran-lingkaranku” merupakan legenda yang lebih kemudian."
+  ],
+  [
+   "思",
+   "1 Raja-raja 7:23 mengatakan bahwa “laut” tuangan itu “10 hasta dari tepi ke tepi” dan kelilingnya “30 hasta”. Itu angka bulat seorang perajin dan bukan pernyataan tentang pi. Tidak perlu memakainya untuk meragukan Alkitab, dan tidak perlu pula memaksakan suatu penjelasan."
+  ]
+ ],
+ "src": [
+  "Arkhimedes, Pengukuran Lingkaran",
+  "Kitab Sui (Suishu), risalah tentang penanggalan"
+ ]
+}

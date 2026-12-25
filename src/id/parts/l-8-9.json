@@ -1,0 +1,24 @@
+{
+ "id": "8-9",
+ "t": "Jam Buatan Si Tukang Kayu",
+ "one": "Masalah paling sulit di laut dipecahkan oleh seorang tukang kayu yang tidak pernah bersekolah.",
+ "when": "1730–1773",
+ "where": "Inggris",
+ "who": "John Harrison",
+ "need": "Di laut, garis lintang itu mudah: ukurlah ketinggian matahari atau bintang kutub. Garis bujur tidak dapat diukur. Seorang nakhoda hanya dapat memperkirakan berapa cepat dan berapa lama kapalnya sudah berlayar. Pada tahun 1707 sebuah armada Britania salah mengira letaknya di tengah kabut dan menabrak karang. Empat kapal tenggelam, dan hampir dua ribu orang mati tenggelam. Parlemen menawarkan hadiah dua puluh ribu pound bagi cara untuk menentukan garis bujur.",
+ "break": "Asasnya tidak sulit. Bumi berputar lima belas derajat setiap jam. Kalau di kapal ada jam yang terus menunjukkan waktu pelabuhan keberangkatan, bandingkanlah jam itu dengan tengah hari setempat, maka Anda tahu berapa jauh Anda telah pergi ke timur atau ke barat. Kesulitannya adalah jamnya. Kapal terombang-ambing, dan panas, dingin, serta kelembapan terus berubah. Jam terbaik pada masa itu terlambat atau terlalu cepat beberapa menit sehari. Para ilmuwan besar semuanya berkata bahwa hal itu tidak mungkin dilakukan dan bahwa jawabannya harus dicari pada bulan dan bintang-bintang. John Harrison, seorang tukang kayu di sebuah desa di Yorkshire, belajar sendiri membuat jam. Ia menghabiskan tiga puluh tahun membuat jam demi jam. Pada tahun 1761 karyanya yang keempat, yang tidak lebih besar daripada telapak tangan, dibawa dengan kapal menyeberangi Samudra Atlantik. Ketika tiba di Jamaika delapan puluh satu hari kemudian, jam itu hanya terlambat lima detik.",
+ "bless": "Sejak itu kapal tahu di mana ia berada. Pelayaran menjadi jauh lebih aman, dan peta-peta laut digambar dengan tepat. Kapten Cook membawa sebuah tiruannya dan memetakan Samudra Pasifik.",
+ "shadow": "Dewan yang menilai hadiah itu terdiri atas para ahli astronomi. Mereka memandang rendah si tukang kayu, berkali-kali menambahkan syarat baru, dan tidak mau memberikan uang itu kepadanya. Harrison menunggu sampai berumur delapan puluh tahun, dan baru menerima haknya ketika raja sendiri turun tangan dalam perkara itu. Bahwa orang terpelajar memandang rendah mereka yang tidak berpendidikan resmi bukanlah hal yang langka.",
+ "kingdom": "Para ahli astronomi mencari jawabannya di langit, padahal jawabannya ada di tangan seorang tukang kayu. Allah suka memakai apa yang dipandang rendah orang. Ketika Anak-Nya sendiri berada di bumi, orang juga berkata demikian tentang Dia: Bukankah Dia ini tukang kayu? Paulus berkata: {{1 Cor 1:27|Allah sudah memilih yang bodoh dari dunia untuk mempermalukan yang bijaksana, dan Allah memilih apa yang lemah dari dunia untuk mempermalukan yang kuat.}}",
+ "steward": "Hari ini dengarkanlah dengan sungguh-sungguh seseorang yang biasanya tidak terlalu saya anggap.",
+ "notes": [
+  [
+   "史",
+   "Bencana tahun 1707 itu terjadi di lepas Kepulauan Scilly, dan laksamana armada itu adalah Sir Cloudesley Shovell. Undang-Undang Garis Bujur disahkan pada tahun 1714. Dalam pelayaran tahun 1761–1762 jam H4 buatan Harrison meleset 5,1 detik. Ia menerima sisa hadiahnya pada tahun 1773 melalui pemberian khusus dari Parlemen, setelah Raja George III turun tangan."
+  ]
+ ],
+ "src": [
+  "Sobel, Longitude",
+  "Andrewes, ed., The Quest for Longitude"
+ ]
+}

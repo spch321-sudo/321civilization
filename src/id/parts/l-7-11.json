@@ -1,0 +1,24 @@
+{
+ "id": "7-11",
+ "t": "Transistor",
+ "one": "Sebuah sakelar yang dibuat dari sebutir pasir, terlalu kecil untuk dilihat mata. Sebuah cip seukuran kuku memuat puluhan miliar sakelar itu.",
+ "when": "1947; 1958",
+ "where": "Amerika Serikat",
+ "who": "Bardeen, Brattain, Shockley; Kilby, Noyce",
+ "need": "Komputer dan sentral telepon yang mula-mula memakai tabung hampa: tabung kaca seperti bola lampu, besar, panas, boros arus listrik, dan sering putus. Satu komputer mempunyai delapan belas ribu tabung dan sebentar-sebentar harus dihentikan untuk mengganti tabung.",
+ "break": "Pada bulan Desember 1947 dua peneliti di Bell Laboratories menekankan dua kontak emas pada sebuah kristal germanium kecil dan mendapati bahwa kristal itu dapat menguatkan sinyal listrik. Alat itu kemudian diberi nama transistor. Alat ini mengerjakan apa yang dikerjakan tabung hampa, tetapi kecil, dingin, hemat arus, dan tahan lama. Sepuluh tahun kemudian ada orang yang terpikir bahwa transistor tidak perlu dibuat satu per satu lalu disambung dengan kawat. Banyak transistor, beserta sambungan-sambungannya, dapat dibuat sekaligus pada sekeping silikon yang sama. Inilah sirkuit terpadu, yang biasa disebut cip. Silikon dimurnikan dari pasir.",
+ "bless": "Selama enam puluh tahun sesudah itu jumlah transistor pada sebuah cip berlipat dua kira-kira setiap dua tahun. Komputer menyusut dari sebesar ruangan menjadi sebesar saku. Tidak ada telepon, mobil, alat kedokteran, atau peralatan rumah tangga yang tidak bercip di dalamnya.",
+ "shadow": "Membuat cip menghabiskan air dan listrik dalam jumlah yang sangat besar serta mineral langka yang ditambang di seluruh dunia. Telepon dan komputer bekas telah menjadi gunungan sampah beracun, yang sering dikapalkan ke negara-negara miskin. Barang-barang diganti begitu cepat sehingga orang terbiasa untuk terus membuang dan terus membeli.",
+ "kingdom": "Yang mengubah dunia adalah sebuah benda yang lebih kecil daripada potongan kuku, yang mula-mula tidak diperhatikan siapa pun. Pekerjaan Allah sering kali bermula seperti ini: sebutir biji sesawi, sedikit ragi, seorang bayi di dalam palungan. Sang nabi bertanya: {{Zech 4:10|siapa yang memandang hina hari dari hal-hal kecil?}}",
+ "steward": "Hari ini setialah dalam satu perkara kecil yang tidak dilihat siapa pun.",
+ "notes": [
+  [
+   "史",
+   "Transistor kontak-titik pertama kali bekerja pada tanggal 16 Desember 1947 dan diperagakan kepada para pemimpin laboratorium pada tanggal 23. Sirkuit terpadu ditemukan secara terpisah oleh Jack Kilby dari Texas Instruments (1958) dan Robert Noyce dari Fairchild Semiconductor (1959). “Berlipat dua setiap dua tahun” adalah pengamatan yang dibuat Gordon Moore pada tahun 1965 dan direvisinya pada tahun 1975."
+  ]
+ ],
+ "src": [
+  "Riordan dan Hoddeson, Crystal Fire",
+  "Miller, Chip War"
+ ]
+}

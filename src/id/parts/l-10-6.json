@@ -1,0 +1,28 @@
+{
+ "id": "10-6",
+ "t": "Menuliskan Bunyi",
+ "one": "Sebelum ini sebuah lagu hanya dapat hidup dalam ingatan orang-orang yang menyanyikannya.",
+ "when": "Abad ke-9 sampai sekitar 1025",
+ "where": "Biara-biara di Eropa",
+ "who": "Para biarawan yang tidak dikenal; Guido dari Arezzo",
+ "need": "Di sebuah biara orang bernyanyi tujuh atau delapan kali setiap hari, dan dalam setahun ada beberapa ribu melodi yang berbeda, semuanya diteruskan dari mulut ke mulut dan disimpan dalam ingatan. Seorang biarawan anggota paduan suara memerlukan sepuluh tahun untuk mempelajari semuanya. Sedikit demi sedikit apa yang dinyanyikan di tiap-tiap tempat bergeser. Pada abad ketujuh seorang uskup mengeluh bahwa bunyi akan lenyap kalau tidak disimpan dalam ingatan manusia, karena bunyi tidak dapat dituliskan.",
+ "break": "Sejak abad kesembilan para biarawan menggambar tanda-tanda kecil di atas kata-kata untuk mengingatkan diri mereka bahwa di sini suara naik dan di sana suara turun. Tetapi seberapa jauh naiknya dan seberapa jauh turunnya tidak dapat dilihat. Guido, seorang biarawan Italia, bertugas mengajar anak-anak paduan suara, dan itu pekerjaan yang berat. Ia memikirkan sebuah cara: tariklah beberapa garis sejajar, biarlah setiap garis dan setiap sela mewakili satu tinggi nada yang tetap, lalu letakkan tanda-tanda itu di atasnya. Ia juga mengambil suku kata pertama dari baris-baris sebuah nyanyian pujian sebagai nama not, dan itulah asal-usul do, re, mi yang kemudian. Ia berkata bahwa apa yang dahulu memerlukan sepuluh tahun untuk dipelajari kini dapat dipelajari dalam satu atau dua tahun, dan bahwa lagu yang belum pernah didengar pun dapat dinyanyikan dari kertas.",
+ "bless": "Sejak itu musik dapat ditulis, dibaca, dikirim ke tempat yang jauh, dan ditinggalkan bagi zaman-zaman kemudian. Lebih penting lagi, seorang penggubah dapat mengatur di atas kertas beberapa suara yang berjalan bersama-sama, masing-masing menyanyikan jalurnya sendiri dan semuanya selaras. Musik dengan banyak suara, dan simfoni, baru menjadi mungkin dengan adanya notasi tertulis.",
+ "shadow": "Ketika musik menjadi makin halus dan makin mendalam, jemaat makin lama makin hanya dapat mendengarkan dan tidak dapat ikut bernyanyi. Pada akhir Abad Pertengahan, nyanyian gereja adalah sesuatu yang dinyanyikan paduan suara terlatih dalam bahasa Latin, dan orang-orang percaya biasa tidak dapat ikut serta.",
+ "kingdom": "Guido bersusah payah seperti itu supaya anak-anak kecil dapat sedikit lebih cepat belajar menyanyikan pujian bagi Allah. Banyak penemuan besar berawal dari kasih sayang seorang guru kepada murid-muridnya. Beberapa suara, masing-masing dengan melodinya sendiri, tidak ada yang menenggelamkan yang lain, dan bersama-sama menjadi satu lagu: seperti itulah juga gereja. Tentang penahbisan Bait Allah, Alkitab mencatat: {{2 Chr 5:13|Secara serentak, para peniup nafiri dan penyanyi itu memperdengarkan paduan suaranya untuk menyanyikan puji-pujian dan syukur kepada TUHAN.}}",
+ "steward": "Di dalam persekutuan, apakah saya suara yang menenggelamkan suara-suara lain, atau satu suara yang berpadu? Hari ini, dengarkanlah “melodi” orang lain.",
+ "notes": [
+  [
+   "史",
+   "Uskup itu adalah Isidorus dari Sevilla. Guido (sekitar 991–sesudah 1033) menguraikan caranya dalam Surat tentang Nyanyian yang Belum Dikenal. Ia memakai paranada bergaris empat. Nama-nama not itu berasal dari sebuah nyanyian pujian untuk hari raya Yohanes Pembaptis; yang pertama semula adalah ut dan baru kemudian menjadi do."
+  ],
+  [
+   "思",
+   "Kisahnya diceritakan dalam “Empat Garis” pada zaman 8."
+  ]
+ ],
+ "src": [
+  "Guido dari Arezzo, Letter on an Unfamiliar Chant",
+  "Kelly, Capturing Music: The Story of Notation"
+ ]
+}

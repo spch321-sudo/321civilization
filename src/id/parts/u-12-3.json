@@ -1,0 +1,55 @@
+{
+ "id": "12-3",
+ "t": "Cawan yang Berjamur",
+ "one": "Ia pulang dari liburan dan melihat jamur tumbuh pada sebuah cawan biakan yang lupa ia cuci. Ia tidak membuangnya.",
+ "story": [
+  "September 1928, di laboratorium sebuah rumah sakit di London. Ahli bakteriologi Alexander Fleming baru kembali dari liburannya.",
+  "Laboratoriumnya selalu berantakan. Sebelum pergi ia menumpuk setumpuk cawan kaca berisi biakan bakteri di sudut meja kerja dan tidak membereskannya.",
+  "Sekarang ia mengambilnya satu per satu untuk dilihat sebelum memasukkannya ke dalam cairan disinfektan untuk dicuci. Seorang teman masuk untuk mengobrol, dan sambil berbicara ia sambil lalu mengambil cawan yang paling atas.",
+  "Tiba-tiba ia berhenti berbicara. Sejenak kemudian ia berkata: Aneh juga ini.",
+  "Sebercak jamur biru kehijauan menempel pada cawan itu, jenis jamur yang tumbuh pada roti yang dibiarkan terlalu lama. Tidak ada yang luar biasa di situ. Yang luar biasa adalah ini: di sekeliling jamur itu ada lingkaran yang benar-benar bening. Bakteri yang tadinya tumbuh di sana lenyap semuanya.",
+  "Ada sesuatu yang merembes keluar dari jamur itu dan membunuh bakteri.",
+  "Orang lain pasti sudah membuang cawan yang rusak itu. Fleming menyimpannya. Cawan itu sampai sekarang masih tersimpan di sebuah museum.",
+  "Ia membiakkan jamur itu dan mendapati bahwa cairan yang dikeluarkannya, biarpun diencerkan delapan ratus kali, masih dapat membunuh beberapa jenis kuman yang mengerikan, tetapi tidak merusak sel-sel manusia. Ia memberinya nama: penisilin.",
+  "Tetapi ia tidak menemukan cara untuk memisahkan zat aktifnya. Zat itu terlalu tidak stabil dan langsung rusak begitu ada yang mencoba memurnikannya. Ia menulis sebuah makalah, yang tidak banyak menarik perhatian. Dan di situlah perkara itu terhenti selama sepuluh tahun.",
+  "Pada tahun 1939 dua ilmuwan di Universitas Oxford, ketika membolak-balik jurnal-jurnal lama, menemukan makalah itu. Perang di Eropa sudah mulai, dan ribuan orang yang terluka mati karena luka yang terinfeksi. Mereka memutuskan untuk mencoba.",
+  "Mereka tidak punya uang dan tidak punya peralatan. Mereka membiakkan jamur itu di dalam bak mandi, kaleng susu, dan pispot rumah sakit. Perlu berbulan-bulan untuk mendapatkan sedikit sekali zat itu.",
+  "Pada bulan Februari 1941 mereka mendapat pasien pertama. Ia seorang polisi berumur empat puluh tiga tahun yang, menurut cerita, wajahnya tergores duri ketika memangkas mawar. Lukanya terinfeksi dan infeksi itu menjalar ke seluruh tubuhnya. Satu matanya sudah diangkat, dan ia sudah di ambang maut.",
+  "Mereka memberinya penisilin. Dalam sehari demamnya turun dan ia mulai ingin makan.",
+  "Pada hari kelima obat itu habis. Mereka menampung air seninya, memisahkan obat itu darinya dan menyuntikkannya lagi. Tetap saja tidak cukup.",
+  "Penyakitnya kambuh. Sebulan kemudian ia meninggal.",
+  "Mereka tahu obat itu manjur. Yang kurang hanyalah obatnya."
+ ],
+ "world": "Untuk membuatnya dalam jumlah besar, para ilmuwan Oxford membawa jamur itu ke Amerika. Mereka mencari ke mana-mana jamur yang dapat memberi hasil lebih banyak. Akhirnya seorang perempuan yang bekerja sebagai asisten laboratorium membeli sebuah blewah berjamur di pasar, dan galur jamur pada buah itu memberi hasil puluhan kali lipat. Menjelang tahun 1944 obat itu sudah cukup bagi semua prajurit Sekutu yang terluka. Sebelum itu, luka kecil, radang paru-paru, atau persalinan dapat merenggut nyawa. Sesudah penisilin, banyak antibiotik lain ditemukan. Inilah salah satu sebab rata-rata panjang umur manusia bertambah begitu banyak pada abad ke-20.",
+ "civ": "Antibiotik termasuk penemuan yang menyelamatkan paling banyak nyawa dalam sejarah kedokteran. Dalam kisah ini tiga hal semuanya diperlukan: suatu kebetulan; seorang yang mampu melihat bahwa hal itu tidak biasa; dan sekelompok orang yang bersedia bekerja keras mengubahnya menjadi obat. Fleming sendiri sejak awal sudah memberi peringatan. Ia berkata: Orang yang tidak mengerti dapat dengan mudah memakai dosis yang terlalu kecil, dan dengan memaparkan mikroba-mikrobanya pada kadar obat yang tidak mematikan, membuat mikroba itu kebal. Ia benar. Sekarang banyak bakteri tidak lagi takut kepada antibiotik, dan para dokter di seluruh dunia mencemaskan hal itu. Pemberian yang disalahgunakan akan hilang.",
+ "god": "Sebutir spora jamur melayang masuk dari jendela atau dari lantai bawah dan kebetulan jatuh pada cawan itu. Cuaca di London pada hari-hari itu kebetulan mula-mula sejuk lalu hangat, tepat bagi jamur untuk tumbuh lebih dahulu dan bakteri sesudahnya. Fleming kebetulan belum mencuci cawan-cawan itu dan kebetulan mengambil cawan yang itu. Sesudahnya ia sering berkata: Alamlah yang membuat penisilin; saya hanya menemukannya. Kitab Amsal berkata: {{Prov 16:33}} Apa yang disangka orang sebagai kebetulan ada di tangan Allah. Dia menyembunyikan kesembuhan dalam hal yang paling tidak dipandang orang, dalam sebercak jamur.",
+ "word": "Pemazmur berkata: {{Ps 103:2-4|Pujilah TUHAN, hai jiwaku, dan jangan melupakan semua kebaikan-Nya; yang mengampuni semua kesalahanmu, yang menyembuhkan semua penyakitmu, yang menebus hidupmu dari liang kubur, yang memahkotaimu dengan kasih setia dan belas kasih}} Jangan melupakan semua kebaikan-Nya. Setiap butir pil yang kita telan sekarang adalah salah satu dari kebaikan itu.",
+ "light": "“Aneh juga ini.” Itulah kata-kata orang yang mau memperhatikan. Anugerah Allah sering datang bercampur dengan hal-hal biasa, bahkan dengan hal-hal yang tidak kita sukai. Cawan yang rusak, sesuatu yang mengacaukan rencana kita, keadaan yang melawan kita. Kebiasaan kita adalah membuangnya atau mencucinya secepat mungkin. Berlatih mengucap syukur dalam segala hal berarti pertama-tama berhenti sejenak dan melihat: Tuhan, apa yang ada di dalam hal ini? Kisah polisi itu juga kisah yang menyedihkan. Obatnya ada. Hanya saja jumlahnya tidak cukup. Begitulah masih keadaan banyak orang di dunia sekarang. Apa yang kita terima dengan cuma-cuma haruslah kita berikan dengan cuma-cuma, dan terlebih lagi dalam hal-hal rohani.",
+ "practice": "Ketika ada sesuatu yang “mengacaukan rencana Anda” hari ini, jangan terburu-buru menyingkirkannya. Katakanlah: “Aneh juga ini. Tuhan, apa yang ada di dalam hal ini?”",
+ "ask": "Adakah sesuatu yang ingin cepat-cepat kusingkirkan, padahal mungkin melalui hal itu Allah hendak memberiku sesuatu?",
+ "discuss": [
+  "Cawan berjamur yang sama: mengapa orang lain pasti membuangnya, sedangkan Fleming tidak?",
+  "“Apa yang disangka orang sebagai kebetulan ada di tangan Allah.” Pernahkah Anda mengalaminya?",
+  "Antibiotik kehilangan kuasanya kalau disalahgunakan. Adakah saat-saat ketika kita menyalahgunakan anugerah yang Allah berikan?"
+ ],
+ "pray": "Tuhan, Engkau mengampuni kesalahanku dan menyembuhkan penyakitku, dan aku tidak boleh melupakan kebaikan-Mu. Berilah aku mata yang penuh perhatian, untuk melihat anugerah yang Engkau sembunyikan dalam hal-hal biasa dan dalam hal-hal yang melawan aku.",
+ "notes": [
+  [
+   "史",
+   "Penemuan Fleming (1881–1955) pada bulan September 1928 diterbitkan pada tahun 1929 dalam British Journal of Experimental Pathology. Kedua ilmuwan di Oxford itu adalah Howard Florey dan Ernst Chain, bersama Norman Heatley, yang merancang cara pemisahannya. Pasien pertama adalah polisi Albert Alexander, yang meninggal pada bulan Maret 1941. Blewah itu dibeli pada tahun 1943 di Peoria, Illinois."
+  ],
+  [
+   "考",
+   "Bahwa Alexander tergores duri mawar adalah cerita yang beredar luas. Beberapa orang yang belakangan menelitinya menduga ia mungkin terluka dalam suatu serangan udara. Ucapan Fleming “Aneh juga ini” (“That’s funny”) diingat oleh temannya, Merlin Pryce, yang hadir waktu itu. Asal spora itu dan pengaruh cuaca adalah rekonstruksi di kemudian hari."
+  ],
+  [
+   "史",
+   "Peringatan Fleming tentang kekebalan kuman terdapat dalam ceramah yang ia sampaikan ketika menerima Hadiah Nobel pada tahun 1945."
+  ]
+ ],
+ "src": [
+  "Fleming, “On the Antibacterial Action of Cultures of a Penicillium” (1929)",
+  "Lax, The Mold in Dr. Florey’s Coat",
+  "Macfarlane, Alexander Fleming: The Man and the Myth"
+ ]
+}
